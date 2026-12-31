@@ -17,71 +17,79 @@ ogImage: "/blog/images/av-quotes-portland-event-rental/cover.jpg"
 draft: false
 ---
 
-# How to Request an AV Quote and Compare What Comes Back
+# How to Request an AV Quote in Portland (Copy-and-Paste Template)
 
 ![Event planner reviewing AV rental quote documents at a desk with a laptop](/blog/images/av-quotes-portland-event-rental/cover.jpg)
 
-> What to send when you ask for an AV quote, and how to read two proposals that look similar but aren't.
+> What to put in an AV quote request, a template you can copy, and how to compare two quotes for the same event when the totals don't match.
 
-Most AV quotes are answers to an incomplete question. "How much for a projector and a microphone on the 14th?" produces a number that can't survive contact with the actual room, and the revision arrives at the worst moment — usually the week of the event. A good quote request takes five minutes to write and removes almost all of that risk.
+"How much for a projector and a mic on the 14th?" gets you a number quickly. It also gets you a second, higher number once somebody asks how big the room is.
 
-## What to Send
+The template below takes about five minutes to fill in. It works for us and for any other AV company you're asking.
 
-Six things are enough for a realistic number without a site visit:
+## The template
 
-- **Venue and room.** The name and room, if it has one. Suppliers who work in the area often know the space.
-- **Date and schedule.** Start and end, plus when the room is free for setup and when it must be cleared.
-- **Headcount.** And the seating shape if you know it — rows, rounds, U-shape.
-- **Who speaks.** One presenter, a panel, a moderator, questions from the floor. This sets the microphone count.
-- **Remote attendees.** Whether anyone joins by video call, and whether they need to be heard as well as hear.
-- **The room's own conditions.** Daylight and whether it can be blocked, ceiling height, and where the power outlets are if you know.
+- **Event:** what it is and what will happen (speeches, slides, video, music)
+- **Date:** start and end time
+- **Place:** venue, room and address
+- **Access:** when the room is free for setup and when it must be empty
+- **Guests:** how many, and whether they sit in rows or at tables
+- **Speakers:** the most people talking in one session, plus questions from the audience if you want them
+- **Online guests:** whether anyone joins by video call, and whether they will speak
+- **Room:** distance from the front to the last row, windows, sockets
+- **Already there:** any screen, speakers or microphones the venue provides
+- **Venue rules:** exclusive AV contractor, or a fee for outside companies
 
-If the venue has an exclusive AV contractor or charges a fee for outside AV, say so upfront. It changes what anyone can legitimately offer you.
+Leave blank what you don't know. A photo from the back of the room fills several gaps at once.
 
-## How to Compare What Comes Back
+## Why each answer matters
 
-Two quotes with the same equipment list can describe completely different services. Read for these:
+The number of speakers decides how many microphones you pay for. The hours decide how long a technician is there. Windows affect which projector is needed, and access times show whether there is a realistic window for setup.
 
-**Who is in the room during the event.** The most expensive difference between quotes is usually a person. Delivery-only, setup-then-leave, and a technician who stays are three different products.
+Guest numbers matter less than people expect. Forty guests in a long hall with a hard floor can need more equipment than seventy in a carpeted room.
 
-**What "setup" covers.** Placement only, or placement plus testing with your presenter's laptop and slides? The second is what prevents the classic twenty-minute delay at the start.
+## Comparing two quotes
 
-**Microphone channels, specifically.** Not "wireless microphone" but how many, and of what kind. A panel quoted with one handheld is a quote for a different event than yours.
+Put them side by side and look for these lines:
 
-**Strike and removal.** When equipment comes out, and whether that's inside the venue's access window.
+**A person.** Does a technician stay for the event, leave after setup, or never come? This explains most large differences.
 
-**What's excluded.** Lighting, staging, LED walls, and DJ services are separate trades. A quote that silently includes or excludes them is worth a question.
+**Setup.** Is it included, and does it cover a test with your laptop?
 
-## Timing
+**Microphones.** The quote should say how many and which kind. A panel of four quoted with "wireless microphone" is short by three.
 
-Ask early rather than precisely. Availability depends on the schedule, so the date being fixed matters more than the equipment list being final — details can be adjusted later, a date that's already booked can't. We don't promise a turnaround time; what we can do is tell you quickly whether a date is workable.
+**Collection.** Who takes everything down, and does it fit the time you have to be out?
 
-## What Our Quote Includes
+**Extras.** Delivery, evening or weekend charges, and damage cover may be listed separately or not mentioned at all. Ask for the total you would actually pay.
 
-Every booking covers delivery, setup, testing with your presenter's own laptop and deck, a technician who stays for the entire event and runs it, and strike afterwards. There's no pick-up rate, because we don't do pick-up. For events up to about 100 people across the Portland metro.
+If one quote is much lower, ask that company what isn't included. You'll usually have your explanation in one reply.
 
-If you send the six answers above, the quote you get back is one we can hold to.
+## What our quote looks like
+
+We start from three packages, from $159 per event, and add only what your event needs beyond them. Delivery, setup, testing, a technician for the full event and removal are in the price. We'll tell you if a smaller package would do.
+
+[Send us your filled-in template](/#contact). We work around Portland and Vancouver, WA, with events of up to about 100 people.
 
 ## FAQ
 
-**What's the minimum you need to quote?**
-Venue and room, date and schedule, headcount, who speaks, whether anyone is remote, and the room's daylight and access. That's usually enough without visiting the space.
+**What is the minimum you need for a quote?**
+The date, the place, the number of guests, and what will happen at the event. The rest makes the figure more exact.
 
-**Why do two AV quotes differ so much for the same gear?**
-Usually labour. One may be equipment dropped off, another may include setup, testing, and a technician present for the event. Compare the service, not the item list.
+**Do you need to see the venue?**
+Photos and rough measurements are normally enough for us to prepare a quote. The more you can tell us about the event and the room, the more exact it will be.
 
-**Should I tell suppliers my budget?**
-It helps. With a figure to work against, a supplier can tell you what fits and what to drop rather than guessing at a specification you'll reject.
-
-**Is a quote binding if the room turns out to be different?**
-A quote is only as good as the room description it was built on. If the layout, headcount, or access changes materially, expect it to be revisited — which is why the upfront detail matters.
+**Should I mention my budget?**
+It helps. We can then say what fits and what could be left out.
 
 **Can I get a quote for equipment only?**
-Not from us. Setup, testing, and a technician for the event are part of every booking, so there isn't an equipment-only rate to quote.
+Not from us. Every booking includes setup and a technician.
 
-**How far ahead should I ask?**
-As soon as the date is set. Sizing can be refined later; availability is the part that runs out.
+**Can the price change after I accept?**
+It can if the event changes: more speakers, a different room, a longer day. Tell us about changes early so there are no surprises on either side.
 
-## The Takeaway
+**How long before the event should I ask?**
+As soon as the date is set. You can settle the equipment later, but we can't add a day to the calendar.
 
-A quote request is a specification. Send the room, the schedule, the headcount, who speaks and who dials in, and what comes back will be comparable between suppliers and stable as the date approaches. Send "a projector and a mic," and you'll get a number that changes.
+## Before you press send
+
+Check the end time. It's the detail most often missing, and it decides which package you're looking at.

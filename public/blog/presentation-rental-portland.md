@@ -17,66 +17,78 @@ ogImage: "/blog/images/presentation-rental-portland/cover.jpg"
 draft: false
 ---
 
-# Presentation Equipment Rental in Portland: What the Room Actually Needs
+# Presentation Equipment Rental in Portland: What to Book for Your Talk
 
 ![Presenter at podium with projected slides in a Portland conference room](/blog/images/presentation-rental-portland/cover.jpg)
 
-> The full list of what a presentation needs in a room that has none of it — image, sound, the presenter's own kit, and the hybrid path — and how to decide what's worth renting.
+> Presentation equipment rental in Portland matched to what you're presenting: investor pitch, staff training, board meeting or hybrid session.
 
-People usually call about one item. A projector for the quarterly review, a microphone for the training day, speakers for the workshop in the warehouse space. The item is rarely the whole answer, because a presentation is a chain: the slides have to be visible from the back, the presenter has to be audible over the room, whoever is dialling in has to hear both, and all of it has to survive being connected twenty minutes before people arrive. This is what a presentation rental actually covers, and how to work out which parts your room needs.
+The same projector can serve an investor pitch and a safety training. Nearly everything around it changes. Find the kind of presentation you're giving, and you'll have a fair idea of what to book.
 
-## Start With the Room, Not the Equipment List
+## A pitch or client presentation
 
-Four facts decide almost everything: how many people, how deep the room is from the screen to the last seat, how much daylight it has, and whether anyone joins remotely. A 25-person team meeting in a carpeted room with blinds needs a fraction of what 80 people in a hard-surfaced hall with windows on two sides need, even though both are "a presentation."
+You have ten to thirty people and one chance. The picture has to be right on the first slide, so the laptop connection gets tested beforehand with the real file.
 
-Room shape matters more than most people expect. A long, narrow room strains sound at the far end. A wide, shallow room strains sightlines at the edges. Both are workable, but they lead to different setups.
+*Book:* projector, screen, a clicker so you aren't tied to the keyboard. In a small quiet room you won't need a microphone.
 
-## The Image
+*Bring:* a copy of the deck on a USB stick, with the fonts embedded or as a PDF.
 
-A screen sized for the furthest seat, and a projector bright enough for the light you can't control. The details — throw distance, screen height in a flat room, what happens when daylight can't be blocked — are covered in our guide to [projector rental in Portland](/blog/projector-rental-portland).
+## Staff training
 
-The short version: the back row decides the screen, and the windows decide the projector.
+Training lasts for hours, and the trainer walks around. A voice that sounds fine at nine is hoarse by three.
 
-## The Sound
+*Book:* projector, screen, sound, and a wireless microphone that leaves the hands free. Clip-on works for most trainers.
 
-Speech reinforcement is the part organizers skip and regret. A presenter's voice carries to roughly 20 people in a forgiving room; hard floors, glass, high ceilings, or HVAC noise shrink that quickly. Past that, a compact PA aimed along the room does the work.
+*Think about:* where people will write. If there are tables, the room gets deeper and the screen has to grow with it.
 
-Microphone count follows the program, not the headcount. One presenter standing at a lectern is one channel. A presenter who walks around needs a lavalier or headset. A panel needs one per speaker, and audience questions need their own handheld, or the question is inaudible to everyone except the few people sitting nearby.
+## A board or leadership meeting
 
-## The Presenter's Own Kit
+There may be only fifteen people, but the slides are full of small figures.
 
-The small things that stop a presentation dead: a clicker so the speaker isn't tied to the laptop, a confidence view so they aren't reading the screen behind them over their shoulder, the right adapter for whatever laptop actually shows up, and a cable run long enough to reach where they'll stand. Every one of these is trivial when someone planned for it and disruptive when nobody did.
+*Book:* a larger screen than the group size suggests. If the table is long, two or more microphones help when some directors are calling in.
 
-## The Hybrid Path
+*Think about:* the screen's position. Nobody should have to turn their chair for two hours.
 
-If people are joining by Zoom or Teams, the room's audio needs to be captured with real microphones and mixed into the call, and the call's audio has to come back into the room without feedback. A laptop on a table doing both jobs is the single most common reason remote attendees quietly stop participating. Ask the venue whether the Wi-Fi is the shared guest network and whether a wired connection is possible.
+## A company-wide update
 
-## How Renting From EventGear PDX Works
+With forty people or more in an open-plan office, sound comes first. Desks, ventilation and hard floors swallow a voice well before the back row.
 
-We work full service only: we deliver, set up, test the whole chain with your presenter and their actual slides, and a technician stays for the entire event to run it, then strikes and removes everything. There is no pick-up and no drop-off-only option.
+*Book:* sound, a microphone for the presenter, a second one for questions, projector and screen.
 
-Tell us the room, the headcount, who speaks, and whether anyone is remote, and the setup gets sized to that. We cover events up to about 100 people across Portland, Beaverton, Hillsboro, Tigard, Lake Oswego, Gresham and Vancouver WA. Equipment is tested before it leaves. Availability depends on the calendar, so book as early as the date is set — we don't promise a turnaround. We don't provide LED walls, stage lighting, staging, or DJ services.
+## A hybrid presentation
+
+People on Zoom or Teams need the microphones in the room fed directly into the call. A laptop on the front table hears the presenter and loses the questions.
+
+*Book:* a camera and an audio feed in addition to the rest.
+
+*Check:* whether the venue can give you a wired internet connection.
+
+## What the booking covers
+
+We deliver to the Portland area, set up, and go through your slides with you before anyone arrives. A technician stays to swap laptops and adjust the sound, and can hand the microphone round to guests if you ask. Everything is removed afterwards.
+
+Packages start at $159 with a projector, screen and technician, and $259 with sound and a wireless microphone. [See the package prices](/#pricing) for hours and details. For choosing the projector itself, read our page on [projector rental](/blog/projector-rental-portland).
 
 ## FAQ
 
-**What's usually included in a presentation rental?**
-A projector and a screen sized for the room, a PA and microphones if the room needs speech reinforcement, the presenter's clicker, adapters and cabling, and hybrid audio if people are dialling in. Which parts you need depends on the room, not on a fixed package.
+**What equipment do I need for a presentation?**
+A projector and a screen sized for the last row. Add sound and a microphone once the group is larger than about twenty or the room echoes, and a camera if people join online.
 
-**Do I need a microphone for a 30-person meeting?**
-Usually yes, depending on the room. Hard floors, glass walls, high ceilings, and HVAC noise all make a presenter work harder than the headcount suggests. A quick description of the room is enough for us to say.
+**Do I need a microphone for 30 people?**
+In most rooms, yes. Try talking from the front while someone listens from the last seat.
 
-**Can I just rent the projector and handle the rest myself?**
-We rent the equipment as a set-up-and-run service, not as gear to collect — that includes testing and a technician for the event. If the venue already covers part of the setup, we bring only what's missing.
+**Can two people present from different laptops?**
+Yes. Tell us beforehand, so both can be connected and tested before the start.
 
-**What do you need to know to size a setup?**
-Headcount, the distance from the screen to the back row, how much daylight the room has, who is speaking and whether the audience asks questions out loud, and whether anyone joins remotely.
+**Can you use the venue's screen?**
+If text on it can be read from the back, we're happy to work with it and bring only the rest.
 
-**What about people joining by Zoom or Teams?**
-That needs real microphones feeding the call rather than a laptop mic, plus a way for the room to hear the remote side cleanly. It's worth confirming the venue's internet before the day — a shared guest network is a common failure point.
+**Is there a self-service option?**
+No. Setup and a technician come with every booking.
 
-**How far in advance should I book?**
-As soon as the date is set. Availability depends on the schedule, and knowing the room early means the equipment is sized to the actual space.
+**What size of audience do you cover?**
+Up to about 100 people.
 
-## The Takeaway
+## On the morning of the presentation
 
-A presentation rental is not a shopping list, it's a chain: visible slides, audible presenter, a working laptop connection, and a clean audio path for anyone remote. Any one weak link is what people remember about the meeting. Describe the room and the program, and the equipment list follows from it.
+Close your email and chat before you connect the laptop, and switch off notifications. The equipment will show the whole room whatever pops up.

@@ -17,66 +17,78 @@ ogImage: "/blog/images/av-setup-portland-event-rental/cover.jpg"
 draft: false
 ---
 
-# AV Setup in Portland: How Working With Us Actually Goes
+# AV Setup in Portland: What You Do and What We Do
 
 ![Technician configuring speakers and projector for a corporate event in a Portland conference room](/blog/images/av-setup-portland-event-rental/cover.jpg)
 
-> What EventGear PDX does for a Portland-area event from the first enquiry to strike, what we need from you, and what we don't do.
+> Booking an AV setup in Portland: who does what before, during and after the event, how much space and time we need, and what to clear with your venue.
 
-Most AV rental pages list equipment. This one describes the service, because the equipment is the easy part. We bring AV into rooms that don't have it — an office after the desks are moved, a rented hall, a restaurant's private room, a venue whose own system doesn't cover what the program needs — and we run it while your event happens. If you want the technical walkthrough of a setup instead, that's in [AV setup for an event](/blog/av-setup-for-events).
+When you book an AV setup with us, your part is mostly answering questions. Ours is everything that involves lifting, plugging in or worrying. This page shows where one ends and the other begins.
 
-## What a Booking Includes
+## Before the event
 
-Every booking is the same shape, because it's the only way we work:
+**You** tell us the date, the place, the number of guests and what will happen. You ask the venue whether outside AV companies are allowed and when the room opens.
 
-- We bring the equipment, sized to your room and program.
-- We deliver and set it up: screen, projector, PA, microphones, cabling, and hybrid audio if people are dialling in.
-- We test the whole chain with your presenter and their actual slides.
-- A technician stays for the entire event and runs the room — microphone changes, presenter swaps, audience questions, the thing that needs adjusting mid-session.
-- We strike everything afterwards and take it away.
+**We** work out the equipment, send a quote, and tell you what we'd need from the room: how many sockets, how much floor space, which wall.
 
-There is no pick-up option, no drop-off-only rental, and no "we'll drop it off and you plug it in." The setup and the person running it are the service.
+A few things are worth clearing with the venue early:
 
-## What We Need From You
+- Is there an elevator, or only stairs?
+- Where can a vehicle stop to unload?
+- Who will be there to open the door?
+- Does the room have to be empty by a certain hour?
 
-Six answers are enough to size a setup: how many people, the venue and room, the distance from the screen to the back row, how much daylight the room has, who speaks and whether the audience asks questions out loud, and whether anyone joins remotely.
+An older building downtown with no elevator can take as long to load as it does to set up.
 
-Two more save trouble later: what hour the room is actually free for setup, and whether the venue has an exclusive AV vendor or charges a fee for outside AV. Hotels and conference centers often do; offices, restaurants and halls usually don't.
+## The hour or two before guests arrive
 
-## Where We Work
+**We** carry everything in and set up the screen, projector, sound and microphones. Cables that cross a walkway get taped down.
 
-Portland, Beaverton, Hillsboro, Tigard, Lake Oswego, Gresham and Vancouver WA — roughly a 50-mile radius of Portland. Events up to about 100 people.
+**You** make sure the furniture is where it will stay. Moving forty chairs after the screen is in place means starting again.
 
-## What We Rent
+**Together** we do the test. Your presenter connects their laptop, opens the slides and says a few sentences into the microphone. Someone sits in the last row and listens. Ten minutes is enough if the presenter is actually there, so ask them to come early.
 
-Video projectors and screens, PA systems with speakers and subwoofers, wireless handheld and lavalier microphones, and streaming and hybrid support with cameras for remote attendees.
+## During the event
 
-We don't provide LED walls or video walls, stage or decorative lighting, staging, or DJ services. If your event needs those, you'll want a production company rather than us.
+**We** stay. The technician watches the sound levels, changes batteries and switches between laptops. If you'd like the technician to take a microphone round to guests with questions, just ask.
 
-## Timing and Availability
+**You** run your event. If something changes, such as an extra speaker or a video nobody mentioned, tell the technician as soon as you know.
 
-Availability depends on the calendar, so book as early as your date is fixed. We don't promise a specific turnaround, and we'd rather say no than take a booking we can't staff properly. Equipment is tested before it leaves, and the setup window is agreed against the venue's access rules rather than a standard slot.
+## After the event
+
+**We** take everything down and load it. **You** can leave with your guests, provided someone from the venue is there to lock up.
+
+## Space to leave for us
+
+- A table for the mixer and laptop, near a socket, at the side or back of the room
+- About three feet on each side of the screen for speakers
+- A clear line between the projector and the screen, with no center aisle traffic if you can avoid it
+
+## Area and size
+
+We set up in Portland, Beaverton, Hillsboro, Tigard, Lake Oswego, Gresham and Vancouver, WA, for events of up to about 100 people. We don't supply LED walls, stage lighting or DJs.
+
+For the technical side of the same process, see our [guide to AV setup for events](/blog/av-setup-for-events).
+
+If you have a date, [tell us about the room](/#contact), and we'll come back with the equipment, the price and any questions for your venue.
 
 ## FAQ
 
-**Can I collect the equipment myself and set it up?**
-No. Every booking is delivery, setup, testing, a technician for the whole event, and strike. That's the service — most of what goes wrong at events happens in setup and during the event, not in the hardware.
+**How long does AV setup take?**
+It depends on the equipment and the way in. A projector and a microphone are quick; a hybrid meeting with several microphones needs more time. We agree the arrival time with you and the venue.
 
-**What size events do you cover?**
-Up to about 100 people. Larger productions with staging and line arrays are a different kind of job and not what we do.
+**Do I have to be there during setup?**
+Someone has to let us in and show us the room. The presenter should be there for the test.
 
-**Do you work in venues that already have some AV?**
-Yes, that's common. We supplement what the room has — usually microphones, a PA, or hybrid audio — as long as the venue permits outside AV.
+**Can my own staff run the equipment?**
+There's no need. A technician is included for the whole event.
 
-**What do you not provide?**
-LED walls, stage or decorative lighting, staging, and DJ or MC services. Projectors, screens, PA, microphones, and streaming for remote attendees are what we do.
+**Can you set up the evening before?**
+Ask us, and ask the venue whether the room will be locked overnight. It depends on both schedules.
 
-**How much notice do you need?**
-As much as possible. Availability depends on the schedule, and venue constraints like load-in windows often have to be confirmed before we can commit.
+**What if the venue has its own equipment?**
+We can use what works and bring the rest, if the venue agrees.
 
-**Which areas do you deliver to?**
-Portland and the metro area — Beaverton, Hillsboro, Tigard, Lake Oswego, Gresham and Vancouver WA, roughly within 50 miles of Portland.
+## The one thing people forget
 
-## The Takeaway
-
-If your room has no AV, or not enough of it, the practical question isn't which projector to rent — it's who will be standing in the room when the presenter's laptop won't connect five minutes before the start. Send us the room, the headcount and the run of show, and we'll tell you what the setup needs.
+Reserve the parking or loading space. It costs nothing to ask the venue, and it can save half an hour of setup time.

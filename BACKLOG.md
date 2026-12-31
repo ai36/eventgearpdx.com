@@ -73,7 +73,7 @@
 
 У блокирующей задачи указать `Блокирует: BL-NNN` с ID исходной задачи.
 
-Следующий свободный ID: **BL-021**. ID не переиспользуем.
+Следующий свободный ID: **BL-022**. ID не переиспользуем.
 
 ## Сейчас
 
@@ -99,11 +99,94 @@
   проблемы. При необходимости заведены отдельные задачи исправления.
 - Зависимость: доступ к отчёту GSC или актуальная выгрузка от владельца.
 
+### BL-021 — Запросить переиндексацию 21 статьи в Search Console
+
+- Приоритет: Следом.
+- Состояние: Ожидает слияния `dev` в `main` (коммит `583b623` и партия 1 из BL-011). До выпуска запрашивать
+  нельзя: Google увидит старые тексты.
+- Проблема: статьи переписаны или восстановлены (BL-011, BL-014, BL-018, BL-019), в индексе
+  могут оставаться прежние версии с неверными ценами и обещаниями.
+- Результат: владелец запросил индексирование каждого адреса через «Проверку URL»;
+  квота примерно 10–12 адресов в сутки, поэтому список разбит на дни.
+- День 1:
+  - [ ] https://eventgearpdx.com/blog/what-are-av-costs-event-rental
+  - [ ] https://eventgearpdx.com/blog/av-cost-for-a-conference
+  - [ ] https://eventgearpdx.com/blog/event-av-pricing-guide
+  - [ ] https://eventgearpdx.com/blog/what-is-av-equipment-explained
+  - [ ] https://eventgearpdx.com/blog/custom-event-av-setups
+  - [ ] https://eventgearpdx.com/blog/evaluate-venue-technical-av-capabilities
+  - [ ] https://eventgearpdx.com/blog/projection-setup-equipment-guide
+  - [ ] https://eventgearpdx.com/blog/av-meaning-explained
+  - [ ] https://eventgearpdx.com/blog/av-dictionary-event-terms-glossary
+  - [ ] https://eventgearpdx.com/blog/what-is-av-experience
+- День 2:
+  - [ ] https://eventgearpdx.com/blog/av-quotes-portland-event-rental
+  - [ ] https://eventgearpdx.com/blog/av-set-up-meaning
+  - [ ] https://eventgearpdx.com/blog/wireless-microphone-rental-conferences
+  - [ ] https://eventgearpdx.com/blog/corporate-event-equipment-rental-oregon-city
+  - [ ] https://eventgearpdx.com/blog/projection-equipment-presenting-guidelines
+  - [ ] https://eventgearpdx.com/blog/projector-rental-portland
+  - [ ] https://eventgearpdx.com/blog/av-equipment-rental-for-events
+  - [ ] https://eventgearpdx.com/blog/presentation-rental-portland
+  - [ ] https://eventgearpdx.com/blog/event-gear-rental-portland
+  - [ ] https://eventgearpdx.com/blog/av-setup-portland-event-rental
+- День 3:
+  - [ ] https://eventgearpdx.com/blog/conference-av-rental-portland
+- Готово, когда: новые тексты видны на сайте и все 21 адрес отмечены.
+- Связанные задачи: BL-001.
+
 ## Потом
 
 ### BL-011 — Переработать статьи блога и добавить по одной контекстной ссылке на услуги
 
 - Приоритет: Позже.
+- Состояние: в работе по партиям; готово 17 из 41 (31.12.2026).
+  - Готово в BL-014 и BL-018 (9):
+    - [x] `av-cost-for-a-conference`
+    - [x] `event-av-pricing-guide`
+    - [x] `av-meaning-explained`
+    - [x] `what-is-av-equipment-explained`
+    - [x] `what-is-av-experience`
+    - [x] `av-dictionary-event-terms-glossary`
+    - [x] `custom-event-av-setups`
+    - [x] `evaluate-venue-technical-av-capabilities`
+    - [x] `projection-setup-equipment-guide`
+  - Партия 1, сервисные статьи о Портленде (8), готова, не выпущена:
+    - [x] `projector-rental-portland`
+    - [x] `av-equipment-rental-for-events`
+    - [x] `av-quotes-portland-event-rental`
+    - [x] `presentation-rental-portland`
+    - [x] `event-gear-rental-portland`
+    - [x] `av-setup-portland-event-rental`
+    - [x] `conference-av-rental-portland`
+    - [x] `corporate-event-equipment-rental-oregon-city`
+  - Партия 2, гайды по подготовке (7):
+    - [ ] `av-setup-for-events`
+    - [ ] `av-set-up-meaning`
+    - [ ] `conference-center-audio-visual-equipment`
+    - [ ] `av-for-venues-not-built-for-presentations`
+    - [ ] `turn-any-room-into-meeting-room-for-a-day`
+    - [ ] `how-to-estimate-av-equipment-needs-corporate-events`
+    - [ ] `what-are-av-costs-event-rental`
+  - Партия 3, остальные гайды (7):
+    - [ ] `commercial-av-installation-near-me`
+    - [ ] `guide-to-evaluating-av-equipment`
+    - [ ] `professional-av-setup-for-galas`
+    - [ ] `projection-equipment-presenting-guidelines`
+    - [ ] `questions-to-ask-av-company-before-event`
+    - [ ] `what-does-av-stand-for-in-events`
+    - [ ] `wireless-microphone-rental-conferences`
+  - Партия 4, новости (10): не переписывать целиком, добавить ссылку и проверить обещания:
+    - [ ] `december-onsite-support-highlights`
+    - [ ] `expanded-delivery-coverage`
+    - [ ] `holiday-event-rush-preparation`
+    - [ ] `new-wireless-microphone-kits`
+    - [ ] `new-year-inventory-audit`
+    - [ ] `projector-lamp-refresh-program`
+    - [ ] `spring-event-season-prep`
+    - [ ] `summer-bookings-open`
+    - [ ] `support-for-hybrid-events`
+    - [ ] `winter-meeting-trends-pnw`
 - Проблема: по оценке владельца статьи блога выглядят как шаблонный нейросетевой
   текст; каждая статья должна содержать осмысленный переход к покупке услуг.
 - Результат: все статьи блога отредактированы для ясности, конкретности и пользы

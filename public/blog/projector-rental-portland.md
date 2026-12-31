@@ -17,60 +17,70 @@ ogImage: "/blog/images/projector-rental-portland/cover.jpg"
 draft: false
 ---
 
-# Projector Rental in Portland: How to Get the Picture Right
+# Projector Rental in Portland, With Screen, Setup and Technician
 
 ![A bright projector displaying a presentation on a large screen at a Portland event venue](/blog/images/projector-rental-portland/cover.jpg)
 
-> What decides whether a projected image actually works in your room — brightness, screen size, throw distance, and the laptop connection — and how a full-service rental handles them.
+> Projector rental in Portland from $159 per event: projector, screen, delivery, setup and a technician. How we choose the right one for your room.
 
-Most projector problems are decided before anyone turns anything on. The room has more daylight than expected, the screen is too small for the back row, the projector sits where there is a power outlet rather than where the image needs to land, or the presenter's laptop has a port nobody checked. None of that is about the projector's brand. It is about matching equipment to a specific room, on a specific day, for a specific audience.
+You need a picture that people in the last row can read, in a room that has a blank wall and a power socket. Our projector rental covers the whole job. We bring the projector and a screen, set them up, connect your laptop, and a technician stays until you're done.
 
-## Brightness Is About the Room, Not the Spec Sheet
+## What it costs
 
-A projector's lumen rating only means something next to the light it has to compete with. A conference room with the blinds closed needs far less output than a winery tasting room at four in the afternoon or an office with a glass wall. The order of operations is: pick the wall furthest from the windows, then work out how much light you can actually control, then size the projector to what is left.
+The Basic package is $159 for an event of up to four hours. It includes the projector, screen, delivery, pickup and technician. If you also need sound and a wireless microphone, Standard is $259 for up to eight hours. Longer days are priced by the hour. You can [compare the packages](/#pricing) before you write to us.
 
-When light can't be controlled — an outdoor event before dusk, a room with windows on two sides — no projector on the truck solves it. That is worth knowing weeks out, while the schedule can still move the visual part of the program to a darker part of the day or a different wall.
+There is no self-pickup rate, because we don't hand equipment over at a counter.
 
-## The Screen Decides What the Back Row Sees
+## How we choose the projector
 
-Screen size follows from the distance to the furthest seat and from the smallest thing anyone needs to read on a slide. Dense spreadsheets and small type need a bigger screen than a deck of headlines and images at the same room depth.
+We ask about the windows before we ask about the audience. A meeting room with closed blinds needs far less light output than an office with a glass wall at two in the afternoon, even with the same number of chairs.
 
-Height matters as much as width. In a flat room with rows of chairs, heads block the bottom of the image, so the screen has to sit high enough that the last row still sees the lower third. A screen on a stand in a room with a low ceiling can end up with nowhere to go — that is a room-layout conversation, not a purchasing decision.
+If you can, pick the wall farthest from the windows. If sun lands directly on the screen, a brighter projector won't rescue the picture, and we'll suggest another wall or another hour. The same goes for outdoor showings: they work after sunset.
 
-## Throw Distance, Placement, and Cables
+## How we choose the screen
 
-Where the projector can physically stand is constrained by the room: the throw distance needed for the image size, a table or stand that will hold it, a power outlet not already carrying the coffee urn, and a cable run to the presenter that doesn't cross a walkway. In practice this is what sets the layout of the whole room, which is why it gets settled during setup rather than on paper.
+Tell us the distance from the screen to the last row and what is on your slides. A page of figures needs a larger image than a photo with a headline.
 
-## The Laptop Connection Fails More Often Than the Projector
+Ceiling height sets the limit. The bottom of the image has to clear the heads in front, so in a low office a very large screen may not fit. Splitting the chairs into two blocks with an aisle often helps more than a bigger screen.
 
-The most common single point of failure at a presentation is the link between someone's laptop and the projector: a USB-C-only machine, a display cable too short to reach the lectern, a resolution the projector won't accept, a presentation that only lives on a work drive nobody can reach from the guest Wi-Fi. Testing with the actual laptop and the actual deck — not a test pattern — is what catches these while there is still time to fix them.
+If you'd like to work out the numbers yourself, use our [projection setup worksheet](/blog/projection-setup-equipment-guide).
 
-## What a Rental From EventGear PDX Includes
+## The laptop connection
 
-Every booking is full service. We bring the projector, a screen sized for the room, the stands, the cabling and the adapters, set it all up, and test the whole chain with your presenter and their slides. A technician stays for the entire event and runs it, then strikes and removes everything afterwards. There is no pick-up option and no drop-off-only rental.
+Before your guests arrive we connect the actual laptop and open the actual slides. This is when we find out that the machine has only USB-C ports, that the video has no sound, or that the file is on a drive the guest Wi-Fi can't reach.
 
-We cover events up to about 100 people across Portland, Beaverton, Hillsboro, Tigard, Lake Oswego, Gresham, and Vancouver WA. Equipment is tested before it leaves. Availability depends on the schedule, so the sooner a date is set the more options there are — we don't promise a specific turnaround. Where sound matters too, the projector usually goes out with a PA and microphones as one setup, because a room that needs a screen for fifty people generally needs speech reinforcement as well.
+Tell us in advance what the presenter is bringing. If several people present from different computers, let us know that as well, so each one can be tried before the start.
+
+## Where people use it
+
+- Staff meetings and training in an ordinary office
+- Client presentations in a rented room
+- Slideshows at weddings, anniversaries and memorials
+- School evenings outside the auditorium
+- Film nights in a backyard, once it's dark
+
+We cover Portland, Beaverton, Hillsboro, Tigard, Lake Oswego, Gresham and Vancouver, WA, for events of up to about 100 people.
 
 ## FAQ
 
-**How bright a projector do I need?**
-It depends on how much daylight the room has and whether you can control it, not on the headcount. A room with blinds you can close needs much less output than a space with a glass wall in the afternoon. Tell us about the windows and the wall you plan to project onto, and we'll size it.
+**How much does it cost to rent a projector in Portland?**
+With us, from $159 per event. That includes a screen, delivery, setup, pickup and a technician for up to four hours.
 
-**What size screen should I get?**
-Work backwards from the furthest seat and the smallest text on your slides. Spreadsheets need a bigger screen than a headline-and-image deck at the same room depth. Screen height matters too — in a flat room, the last row has to see past everyone's heads.
+**Can I pick up the projector and run it myself?**
+No. Delivery, setup and a technician are part of every booking.
 
-**Can I pick the projector up myself to save money?**
-No — we only work full service: delivery, setup, testing, and a technician on site for the whole event. That's the model, because most of what goes wrong in a room is setup and connection, not the hardware.
+**Does the package include sound?**
+Basic doesn't. If your video has audio or the group is larger than about twenty, choose Standard, which adds sound and a wireless microphone.
 
-**My venue already has a projector. Should I still rent one?**
-Check what the venue's unit actually is and whether the screen is sized for your audience. If it's genuinely adequate, use it and rent only what's missing, which is usually microphones and a PA.
+**Will my laptop work with your projector?**
+Tell us the model or the ports it has and we'll bring the matching adapter. We test it with your slides before the event starts.
 
-**Will my laptop work with it?**
-Tell us what the presenter is bringing — USB-C-only laptops, older HDMI machines and tablets all need different adapters. We bring what matches and test it with your actual slide deck before the room fills up.
+**My venue has a projector already. Do I need yours?**
+Open a slide with small text on it and look from the last row. If you can read it, keep the venue's projector and ask us only for what's missing.
 
-**How far ahead should I book?**
-As early as the date is fixed. Availability depends on the calendar, and knowing the room early means the projector and screen are sized for the actual space instead of an assumption.
+**How early should I book?**
+When the date is fixed. Availability depends on our schedule.
 
-## The Takeaway
+## To get a quote
 
-A projector rental is really four decisions: how much light the room has, how big the screen must be for the back row, where the equipment can physically stand, and how the presenter's laptop connects. Get those right and the picture is unremarkable, which is the goal — nobody should be thinking about the projector during your presentation. Send us the room, the headcount, and what the presenter is bringing, and we'll put together the setup that fits.
+Send the date, the address, the number of guests and a photo of the room that shows the windows. Add the distance to the last row if you can pace it out.

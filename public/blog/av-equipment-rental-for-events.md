@@ -17,72 +17,72 @@ ogImage: "/blog/images/av-equipment-rental-for-events/cover.jpg"
 draft: false
 ---
 
-# AV Equipment Rental for Events: What We Do and Who It's For
+# AV Equipment Rental for Events in Spaces That Have None
 
 ![Event setup with projector screen and PA speakers in a Portland conference room](/blog/images/av-equipment-rental-for-events/cover.jpg)
 
-> Who EventGear PDX is built for, what a booking includes, and where we're not the right supplier.
+> AV equipment rental for one-off events of up to 100 people around Portland: who we work with, what you get, and when another company would suit you better.
 
-We bring audio and video equipment to places that don't have it, for events that happen once. An office after the desks are pushed back. A rented hall, a barn, a backyard, a church basement, a restaurant's private room. A venue whose own system covers half of what the program needs. The common thread is that nobody is going to install equipment permanently for an event that happens once a quarter — or once.
+EventGear PDX rents projectors, screens, sound systems, microphones and streaming equipment for events held in places that weren't equipped for them. We deliver, set up, run the equipment during the event and take it away.
 
-## Who This Is For
+This page is meant to help you decide whether we're the right company for yours.
 
-- **Companies without a suitable room** — all-hands, training days, client presentations, board meetings held wherever there's space.
-- **Small businesses on their own premises** — staff training, investor demos, product launches, customer evenings.
-- **Weddings up to about 100 guests** — ceremony sound, microphones for vows and toasts, a slideshow at the reception.
-- **Schools, PTAs and booster clubs** — parent evenings, award ceremonies, fundraisers, outdoor events away from the auditorium.
-- **Religious communities** — congregations in rented halls, outdoor services, retreats.
-- **Private hosts** — birthdays, anniversaries, family reunions, memorials, backyard film nights.
-- **Small outdoor and pop-up events** — block parties, markets, community sports days.
-- **Partially equipped venues** — where the room has a screen but no usable sound, no microphones, or nobody to run it.
+## You're probably in the right place if
 
-## What a Booking Includes
+**Your company has no room big enough.** The all-hands is in the open-plan office with the desks pushed back, or the board is meeting in a rented hall.
 
-Every booking is the same shape:
+**You run a small business** and want to hold a staff training, a product launch or a customer evening on your own premises.
 
-1. Equipment sized to your room and program.
-2. Delivery and setup — screen, projector, PA, microphones, cabling, and hybrid audio where needed.
-3. Testing of the whole chain with your presenter and their actual slides.
-4. A technician who stays for the entire event and runs the room.
-5. Strike and removal afterwards.
+**You're planning a wedding for up to about 100 guests** at a barn, park, winery or family home. You need sound for the vows, a microphone for toasts and perhaps a slideshow.
 
-There is no pick-up option and no drop-off-only rental. The setup and the person running it are the service, not an add-on.
+**You organize school events** away from the auditorium: a parent night in the cafeteria, awards on the field.
 
-## What We Rent
+**Your congregation meets in a rented building,** or is holding a service or retreat outdoors.
 
-Video projectors and screens. PA systems with speakers and subwoofers. Wireless handheld and lavalier microphones. Streaming and hybrid support with cameras for remote attendees.
+**You're hosting something personal,** such as an anniversary, a memorial or a film night in the yard, and would like to be a guest at it rather than the sound engineer.
 
-## Where We're Not the Right Supplier
+**Your venue has half of what you need.** A screen with no microphones is typical. We bring the other half.
 
-- **Events much larger than about 100 people** — concerts, festivals, staged productions and multi-track conferences need a production company, not us.
-- **LED walls, stage or decorative lighting, staging, DJ or MC services** — we don't provide any of these.
-- **Permanent installation** — fitting equipment into a room for good is a different trade. If you need AV once or twice a year, renting is usually the cheaper answer; if you need it weekly, an installer is.
-- **Outside the Portland metro** — we cover Portland, Beaverton, Hillsboro, Tigard, Lake Oswego, Gresham and Vancouver WA, roughly 50 miles around Portland.
+## What you get
 
-## Booking
+Projectors and screens. PA systems with speakers and subwoofers. Handheld and lavalier wireless microphones. Cameras and an audio feed for people joining on Zoom or Teams.
 
-Send the venue and room, the date and schedule, the headcount, who speaks, and whether anyone joins remotely. That's enough for a quote in most cases. Availability depends on the calendar, so the earlier a date is fixed the better — we don't promise a turnaround, and we'd rather decline than take a booking we can't staff properly.
+We test equipment before it leaves and again in your room, with your laptop. A technician stays from the first guest to the last and removes everything afterwards. The [services section](/#services) shows how this is divided into packages.
+
+## You need a different company if
+
+- Several hundred people are coming, or the event has a stage and parallel tracks.
+- You want LED walls, decorative lighting, a DJ or an MC.
+- The equipment should stay in the building for good. If you use a room every week, an installer will cost less over time.
+- You'd like to collect the gear and run it yourself.
+- The event is more than about 50 miles from Portland.
+
+It's better to find that out here than after three emails.
+
+## How far we travel
+
+Portland, Beaverton, Hillsboro, Tigard, Lake Oswego, Gresham and Vancouver, WA.
 
 ## FAQ
 
-**Can I rent equipment without the setup service?**
-No. Delivery, setup, testing, a technician for the event and strike are part of every booking. Most of what goes wrong at events happens in setup and during the event rather than in the hardware.
+**Can I rent AV equipment without a technician?**
+Not from us. Setup and a technician are included in every booking.
 
-**How big an event do you cover?**
-Up to about 100 people. Beyond that the job changes character — staging, larger sound systems, a bigger crew — and other companies are better suited.
+**What is the largest event you take?**
+About 100 people.
 
-**Do you work in venues that already have AV?**
-Yes, commonly. We supplement what the room has, as long as the venue permits outside AV and doesn't charge prohibitively for it.
+**Can I rent only a microphone and speaker?**
+Yes. Tell us what the space already has. Delivery, setup and a technician are still part of the job, however short the equipment list is.
 
-**What don't you provide?**
-LED walls, stage or decorative lighting, staging, and DJ or MC services.
+**Do you work with private hosts as well as companies?**
+Yes. Weddings, birthdays and memorials need the same equipment as a staff meeting, and often more care with timing.
 
-**Do you serve private events, not just corporate ones?**
-Yes — weddings, birthdays, memorials, community events and religious services are all normal bookings, at the same scale.
+**Can you bring equipment into a hotel or conference center?**
+If the venue allows it. Some have an exclusive contractor or charge a fee for outside companies, so ask them first.
 
-**How far in advance should I book?**
-As soon as your date is set. Availability is the constraint that runs out first; equipment details can be settled later.
+**When should I get in touch?**
+As soon as you have a date. The details of the setup can follow, but our calendar can fill up.
 
-## The Takeaway
+## If you recognized your event above
 
-If your space has no AV, or not enough of it, and the event is a one-off, that's exactly what we do — with the equipment sized to the room and someone in that room while it runs. If your event is a concert, a permanent installation or a production with staging and lighting, you want a different kind of company, and we'll say so.
+Write to us with the place, the date, the number of guests and what will happen: speeches, slides, a film, a video call. You don't need to know which equipment that calls for.
