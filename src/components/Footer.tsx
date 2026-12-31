@@ -19,24 +19,24 @@ const Footer = () => {
           <div className="flex flex-col md:flex-row justify-between items-center gap-8 text-center md:text-left">
             <div className="flex flex-col items-center md:items-start">
               <Logo />
-              <p className="text-primary-foreground/60 text-sm mt-2 max-w-xs dark:text-muted-foreground/60">
+              <p className="text-primary-foreground/60 text-sm mt-2 max-w-xs dark:text-muted-foreground">
                 Presentation equipment rental with full-service support in
                 Portland, OR and Vancouver, WA.
               </p>
               <div className="mt-6 flex flex-col items-center gap-3 md:items-start">
-                <PrivacySettingsButton className="cursor-pointer text-sm text-primary-foreground/60 hover:text-primary-foreground transition-colors dark:text-muted-foreground/60 hover:dark:text-muted-foreground/40" />
+                <PrivacySettingsButton className="cursor-pointer text-sm text-primary-foreground/60 hover:text-primary-foreground transition-colors dark:text-muted-foreground dark:hover:text-foreground" />
                 <ThemeToggle />
               </div>
             </div>
             <div className="flex gap-12 text-sm">
               <div>
-                <h4 className="font-semibold mb-3">Quick Links</h4>
-                <ul className="space-y-2 text-primary-foreground/60 dark:text-muted-foreground/60">
+                <h2 className="font-semibold mb-3">Quick Links</h2>
+                <ul className="space-y-2 text-primary-foreground/60 dark:text-muted-foreground">
                   {navItems.map((item) => (
                     <li key={item.label}>
                       <Link
                         href={item.href}
-                        className="hover:text-primary-foreground transition-colors hover:dark:text-muted-foreground/40"
+                        className="hover:text-primary-foreground transition-colors dark:hover:text-foreground"
                       >
                         {item.label}
                       </Link>
@@ -45,8 +45,8 @@ const Footer = () => {
                 </ul>
               </div>
               <div>
-                <h4 className="font-semibold mb-3">Service Area</h4>
-                <ul className="space-y-2 text-primary-foreground/60 dark:text-muted-foreground/60">
+                <h2 className="font-semibold mb-3">Service Area</h2>
+                <ul className="space-y-2 text-primary-foreground/60 dark:text-muted-foreground">
                   <li>Portland, OR</li>
                   <li>Vancouver, WA</li>
                   <li>Metro Area</li>
@@ -54,7 +54,7 @@ const Footer = () => {
               </div>
             </div>
           </div>
-          <div className="border-t border-primary-foreground/10 dark:border-muted-foreground/20 mt-10 pt-6 text-center text-xs text-primary-foreground/40 dark:text-muted-foreground/40">
+          <div className="border-t border-primary-foreground/10 dark:border-muted-foreground/20 mt-10 pt-6 text-center text-xs text-primary-foreground/60 dark:text-muted-foreground">
             <p>
               © {new Date().getFullYear()} Event Gear PDX. All rights reserved
             </p>

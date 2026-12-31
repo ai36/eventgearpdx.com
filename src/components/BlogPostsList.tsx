@@ -10,12 +10,12 @@ import { BlogPost } from "@/types";
 export default async function BlogPostsList({ posts }: { posts: BlogPost[] }) {
   return (
     <ul>
-      {posts.map((post) => {
+      {posts.map((post, index) => {
         const meta = getContentFromMarkdown(post.content);
         return (
         <li key={post.slug} className="mb-16">
           <div className="grid grid-cols-[48px_auto_1fr] grid-rows-[1fr_1fr] gap-x-4 items-center mb-4">
-            <div className="w-12 h-12 row-span-2 bg-accent rounded-full flex items-center justify-center text-xl text-white font-bold">
+            <div className="w-12 h-12 row-span-2 bg-accent rounded-full flex items-center justify-center text-xl text-accent-foreground font-bold">
               {post.author_avatar ? (
                 <Image
                   src={post.author_avatar}
@@ -40,7 +40,7 @@ export default async function BlogPostsList({ posts }: { posts: BlogPost[] }) {
                 ))}
               </ul>
             )}
-            <span className="text-xs text-foreground/50 self-start">
+            <span className="text-xs text-foreground/70 self-start">
               {formatDate(post.date)}
             </span>
           </div>
@@ -63,6 +63,9 @@ export default async function BlogPostsList({ posts }: { posts: BlogPost[] }) {
                 alt={post.images.cover.alt ?? ""}
                 width={post.images.cover.width ?? 1600}
                 height={post.images.cover.height ?? 900}
+                sizes="(max-width: 639px) 100vw, 576px"
+                loading={index === 0 ? "eager" : "lazy"}
+                fetchPriority={index === 0 ? "high" : "auto"}
               />
             )}
           </Link>

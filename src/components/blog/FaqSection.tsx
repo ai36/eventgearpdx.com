@@ -22,7 +22,7 @@ export default function FaqSection({ items }: FaqSectionProps) {
         <Accordion type="single" collapsible className="w-full">
           {items.map((item) => (
             <AccordionItem key={item.question} value={item.question}>
-              <AccordionTrigger className="text-accent">{item.question}</AccordionTrigger>
+              <AccordionTrigger className="font-semibold text-accent-text">{item.question}</AccordionTrigger>
               <AccordionContent>{item.answer}</AccordionContent>
             </AccordionItem>
           ))}

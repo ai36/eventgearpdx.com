@@ -26,6 +26,7 @@ const Header = () => {
               onClick={() => setMenuOpen(!menuOpen)}
               className="md:hidden flex flex-col gap-1.5 p-2"
               aria-label="Toggle menu"
+              aria-expanded={menuOpen}
             >
               <span
                 className={`w-5 h-0.5 bg-foreground transition-transform ${menuOpen ? "rotate-45 translate-y-2" : ""}`}
@@ -44,7 +45,7 @@ const Header = () => {
           </div>
 
           {/* Desktop nav */}
-          <nav className="flex items-center gap-6 lg:gap-8">
+          <nav aria-label="Main" className="flex items-center gap-6 lg:gap-8">
             <div className="hidden md:flex items-center gap-6 lg:gap-8">
               {navItems.map((item) => (
                 <a
@@ -77,6 +78,8 @@ const Header = () => {
         <div className="absolute inset-0 bg-foreground/20" />
       </div>
       <nav
+        aria-label="Mobile"
+        inert={!menuOpen}
         className={`fixed top-0 left-0 bottom-0 z-50 w-full flex flex-col bg-card justify-center items-center border-r border-border pt-0 px-6 transition-transform duration-300 ease-in-out md:hidden ${menuOpen ? "translate-x-0" : "-translate-x-full"}`}
       >
         <button

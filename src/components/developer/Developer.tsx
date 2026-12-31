@@ -10,7 +10,6 @@ export const Developer = () => {
         href="https://agamalabs.com/?utm_source=eventgearpdx&utm_medium=footer-link"
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Agama Labs — Web & App Development and Digital Marketing"
       >
         <svg
           className={styles.devLogo}
