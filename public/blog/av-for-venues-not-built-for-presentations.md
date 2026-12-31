@@ -18,54 +18,89 @@ ogImage: "/blog/images/av-for-venues-not-built-for-presentations/cover.jpg"
 draft: false
 ---
 
-# Running a Presentation in a Venue That Wasn't Built for One
+# Presenting in a Restaurant, Winery, Hotel Room or Stadium Suite
 
 ![A woman in a suit reviewing charts on a bed in a hotel room - EventGear PDX](/blog/images/av-for-venues-not-built-for-presentations/cover.jpg)
 
-> A practical guide to running a business presentation in a restaurant private room, airport hotel, stadium suite, or winery — and what to check before you assume the room will handle it.
+> How to run a presentation in a private dining room, winery, airport hotel or stadium suite: where the screen goes, what the sound does, what to ask.
 
-You've booked a private dining room, a hotel meeting room near PDX, a suite at a Portland sports venue, or a winery tasting room for a half-day meeting or client presentation. The food, the view, or the fact that everyone's flying in for a few hours made the venue an easy choice. What nobody checked is whether the room can actually support forty people trying to see a slide and hear a speaker — because it wasn't built for that. It was built for dining, watching a game, or tasting wine.
+Clients would sooner come to a winery than to your conference room. The venue does half the work of making them feel welcome. Then someone has to show forty slides in it.
 
-## The Room Faces the Wrong Way for a Presentation
+Each of these places has its own trouble with screens and sound. Here is what to expect.
 
-Round tables at a restaurant mean a third of your guests have their back to any screen you set up. Stadium suites are wide and shallow with the TVs angled at the bowl, not at a lectern. Wineries and rooftops have no walls to bounce sound back, so a speaker's voice thins out fast, especially with a breeze. None of these rooms were arranged with sightlines or acoustics for a presenter in mind — they were arranged for something else, and the seating is already locked in by the time most people think about AV.
+## Restaurant private room
 
-## The Clock Starts Later Than You Think
+**Seating.** Guests sit around tables, so a third of them have their back to any screen. Leave the chairs on that side empty, or serve first and turn the chairs for the talk.
 
-A restaurant private room is often finishing lunch service an hour before your event starts. A stadium suite may only open 90 minutes before doors, through a security checkpoint. A hotel might have another booking in that room the same morning. Add to that the question of whether the venue has an exclusive AV vendor or charges an outside-AV fee — hotels and conference-style venues frequently do, restaurants and wineries usually don't — and you can end up with a contract problem discovered the week of the event, not a technical one.
+**Noise.** The kitchen, the main dining room and the music all come through the door. Ask for the music in your room to be switched off, which may need the manager. A microphone and a small PA let the speaker talk normally.
 
-## What Happens When Nobody Checks Ahead of Time
+**Time.** Lunch service may finish shortly before you arrive. Ask when the tables will be cleared.
 
-If the load-in path, the power, and the room availability aren't confirmed before equipment shows up, the setup gets compressed into whatever time is left — sometimes twenty minutes before guests walk in. That's not enough time to test a projector, run a microphone check, or confirm remote attendees can hear the room. The usual result is a speaker straining over ambient noise from the kitchen or the concourse, half the audience unable to see the screen from their seat, and a laptop mic trying to carry a hybrid call that nobody on the video side can actually follow.
+*Best format:* ten minutes of slides before the main course. Nobody reads a chart over dessert.
 
-## Match the Equipment to the Room You Actually Have
+## Winery or tasting room
 
-A restaurant needs a speech-focused PA and a wireless mic for whoever's presenting, with the screen placed where the table layout already faces — not fought against. A stadium suite needs sound aimed along the room instead of across the glass, since the house audio feed usually can't be muted. A winery or rooftop needs an honest conversation about daylight killing projection and about power being a single circuit at best. This is where a technician who's already seen these rooms is worth more than extra equipment.
+**Light.** Big windows and long views are the reason you chose it, and they wash out a projected image. Go without slides until dusk, or find an inner room for them.
 
-## Ask the Venue These Questions Before You Book Anything
+**Sound.** Barrel rooms echo. Terraces swallow the voice. Both need a microphone, with the speakers close to the guests.
 
-Before equipment gets scheduled: is there an exclusive AV vendor or outside-AV fee, what's the load-in route and lift access, what hour is the room actually free for setup, where are the usable power outlets, and is the Wi-Fi a shared guest network or something a hybrid call can rely on. Answering these first is what turns a good-looking venue into one where the presentation actually works. We handle delivery, setup, testing, and a technician on site for the full event either way — but the venue's own constraints still have to be known ahead of time.
+**Power.** Older farm buildings may have few circuits. Ask where the sockets are and what else runs on them.
+
+*Best format:* a spoken welcome with a microphone, and a printed one-page handout.
+
+## Hotel meeting room near the airport
+
+**Equipment.** There's often a screen and sometimes a projector. Ask for a list, and for the number of microphones.
+
+**Rules.** Hotels are the most likely of the four to have their own AV contractor or an outside company fee. Ask before you sign.
+
+**Turnover.** Another group may be in the room that morning. Get the time you can start setting up in writing.
+
+*Best format:* anything you'd do in an office. This is the easiest room of the four.
+
+## Stadium suite
+
+**Shape.** Suites are wide and shallow, with the seats and televisions facing the field. People at the ends see a screen from the side.
+
+**Sound.** Stadium announcements may play in the suite. Find out whether they can be turned down.
+
+**Access.** Deliveries can go through security, on the stadium's schedule. Ask how equipment gets in and how early.
+
+*Best format:* a short talk before the gates open, with the game as the reward.
+
+## Five questions for any of them
+
+1. Can we bring an outside AV company, and is there a fee?
+2. From what time is the room ours?
+3. How does equipment get from the street to the room?
+4. Can the music be switched off, and by whom?
+5. Is there a wired internet connection, if someone joins online?
+
+## What we'd bring
+
+Usually less than people think: one or two wireless microphones, a compact PA, and a screen and projector if the light allows it. We set up around the restaurant's or hotel's schedule, and a technician stays through the event.
+
+Packages with a projector, sound and a wireless microphone are $259 for up to eight hours. [See what's included](/#pricing). We cover the Portland area, for groups of up to about 100.
+
+For a backyard, warehouse or school hall, read [AV for awkward spaces](/blog/custom-event-av-setups).
 
 ## FAQ
 
-**Do I need to check with the venue before booking AV equipment?**
-Yes — specifically whether they have an exclusive AV vendor or an outside-vendor fee. This is a contract issue, not a technical one, and it needs an answer before anything gets scheduled or delivered.
+**Can I use the restaurant's TV for slides?**
+For a table of eight or ten, yes, if a laptop can be connected to it. Test it with your own laptop on a visit.
 
-**The hotel already has a screen and sound system — do I still need to rent AV?**
-Often yes. House systems in airport hotels are usually built for basic display, not for group microphones or reliable audio into a video call. Ask in writing what's included and whether an outside technician can run it.
+**Do I need a microphone for 25 people in a private dining room?**
+Probably. Cutlery and conversation raise the noise level well above that of an office.
 
-**How do we handle remote attendees in a noisy restaurant or stadium suite?**
-The room's audio needs to be captured with proper microphones and mixed into the call — a laptop mic in a noisy room is the most common reason remote attendees stop trying to follow along. We bring streaming and hybrid support with cameras for this.
+**Can you project outdoors at a winery?**
+After sunset, yes. In daylight a projected image can't be seen properly.
 
-**Can a winery or rooftop presentation still work during the day?**
-Daylight makes standard projection hard to see, so visual content usually needs to wait until dusk or be handled a different way. Sound also thins out fast outdoors — we can talk through what's realistic for a specific space before you book.
+**Can people join by video call from a restaurant?**
+They can, with proper microphones and a stable connection. Ask the venue about its internet before you promise it to anyone.
 
-**How far ahead should we book AV for one of these venues?**
-As early as the date is set. Availability depends on the schedule, and these bookings often involve confirming venue-specific details like load-in windows first, so early booking gives more room to plan around them.
+**Do you supply lighting or a stage?**
+No. We provide projection, sound, microphones and streaming.
 
-**Does EventGear PDX handle lighting or staging for these events?**
-No — we don't offer stage or decorative lighting, staging, or LED walls. Our scope is projectors and screens, PA and microphones, and streaming/hybrid support for events up to about 100 people.
+## Before you choose the menu
 
-## The Takeaway
-
-A restaurant, hotel meeting room, stadium suite, or winery gets chosen for good reasons that have nothing to do with AV. None of those reasons need to be given up. What has to change is the assumption that the room will provide what a presentation needs — it won't, and the fix is planning the equipment and setup around the room's real constraints instead of around the room's usual purpose.
+Stand where you'd speak and look at the room. If you see mostly backs, ask whether the tables can be moved. It's the cheapest improvement available.

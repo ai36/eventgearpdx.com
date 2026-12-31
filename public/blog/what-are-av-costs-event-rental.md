@@ -17,66 +17,72 @@ ogImage: "/blog/images/what-are-av-costs-event-rental/cover.jpg"
 draft: false
 ---
 
-# What Drives the Cost of AV for an Event
+# AV Rental Costs for Events: Where the Money Goes and How to Spend Less
 
 ![Event planner reviewing budget documents at a conference table with AV equipment in the background](/blog/images/what-are-av-costs-event-rental/cover.jpg)
 
-> The things that actually move an AV price — room, headcount, how many people speak, labour hours, access — and how to build a budget line you won't have to revise twice.
+> What you pay for when you rent AV for an event, our prices from $159, and seven ways to lower the cost without losing sound or picture.
 
-AV is one of the harder lines to budget because the same event described in two sentences can cost very different amounts. "A projector and a mic for fifty people" says nothing about whether the room has daylight, whether three people speak or one, whether anyone joins remotely, or whether the load-in is through a service lift or up a flight of stairs. Those are the variables that set the price, and they're all knowable before you ask for a number.
+With us, AV for an event starts at $159. That covers a projector, a screen, delivery, setup, pickup and a technician for up to four hours. Standard is $259 for up to eight hours and adds sound and a wireless microphone. Longer days are $30 per hour with a nine-hour minimum. The [full comparison](/#pricing) is on our home page.
 
-## Equipment Is the Smaller Half
+The rest of this page explains what stands behind figures like these, and how to keep yours down.
 
-The gear list follows from the room: a screen sized for the furthest seat, a projector bright enough for the light you can't block, a PA if the room doesn't carry a voice, and a microphone for everyone who speaks. Each addition is incremental and predictable.
+## What you're paying for
 
-What is less obvious is that on a full-service booking, equipment is usually not the biggest component. The labour is: setup, testing, a technician present for the whole event, and strike afterwards. That's why two quotes for the same equipment list can differ by a lot — one of them includes a person in the room and the other doesn't.
+**People.** Somebody loads, drives, carries, connects, tests, stays and packs up. On a small event this is a larger part of the job than the equipment, and it's the reason an equipment-only price from another company looks so much lower.
 
-## The Cost Drivers, in Order of Impact
+**Hours.** The equipment is the same for a two-hour meeting and a ten-hour workshop. The technician's day isn't.
 
-**How many people speak.** Microphone channels scale with the run of show, not the guest count. One presenter is one channel; a panel with a moderator and floor questions is five. This is the single most common reason a budget estimate lands short.
+**Microphones and speakers.** Each additional person talking at the same time needs a microphone. A long or echoing room may need more speakers.
 
-**Room size and daylight.** A bigger room needs a bigger screen and more projector output; an uncontrollable wall of windows can change what's possible entirely. Both affect what has to be brought.
+**Streaming.** It brings a camera, a separate audio feed and more to look after during the event.
 
-**Hybrid.** Streaming to remote attendees adds cameras, a separate audio path into the call, and someone watching the call while the room runs.
+**Difficult access.** Stairs, a distant loading area or a very short setup window all make the work longer. Mention them when you ask for a quote.
 
-**Hours on site.** A two-hour morning meeting and a full-day conference use the same equipment very differently. Technician time tracks the event, plus setup and strike either side.
+## Costs that come from the venue
 
-**Access and timing.** A ground-floor room with parking at the door is quick. A stadium suite through a security checkpoint, a room available only 45 minutes before doors, or a venue that requires overnight strike all add hours.
+Your AV budget may have a second line that isn't ours: a fee for bringing in an outside company, a charge for connecting to the house sound system, or paid early access to the room. Ask about all three before you sign.
 
-**Venue rules.** Some hotels and conference centers charge a fee for outside AV or require their own contractor. That's not our line item, but it lands in your budget all the same — worth settling before you compare quotes.
+## Seven ways to spend less
 
-## What Usually Isn't in a First Estimate
+1. **Shorten the event to fit a package.** A five-hour program that could run in four may move you to the lower price, if you don't need sound.
+2. **Hold sessions one after another.** Parallel rooms mean two sets of equipment.
+3. **Use what the venue has.** If its screen can be read from the back, keep it.
+4. **Let speakers share.** People who talk in turn can use the same microphone. Only simultaneous speakers need their own.
+5. **Record instead of streaming.** If nobody online needs to ask questions, a phone on a tripod and a recording sent the next day may be enough.
+6. **Close the blinds.** A darker room manages with a less powerful projector.
+7. **Send full details the first time.** Quotes grow when information arrives late.
 
-Cables and adapters for whatever laptops actually show up. A spare microphone. Power distribution when the room has one usable circuit. Extra setup time when the room is being used for a meal first. None of these are exotic, but they're the reason a quote gets revised — which is why the questions above get asked upfront instead.
+## Where not to save
 
-## How We Price
+Don't cut the microphone for a group of forty, and don't skip the test with the presenter's laptop. Neither one saves much, and both are noticed by everyone in the room.
 
-We price per event, and every booking includes delivery, setup, testing, a technician for the full event, and strike. There's no pick-up rate, because there's no pick-up option.
+## For specific events
 
-The starting point is a package: $159 for events up to four hours, $259 for up to eight hours with sound and a wireless microphone, and $30 per hour for longer days, with a nine-hour minimum. The [pricing section](/#pricing) lists what each one includes.
+We've worked out the figures for [six common events](/blog/event-av-pricing-guide), including a wedding and a school evening, and for a [one-day conference](/blog/av-cost-for-a-conference).
 
-Extra microphones, a second room or streaming are quoted on top. For that we need the room and venue, the headcount, the schedule, who speaks, whether anyone is remote, and when the room is available for setup. We cover events up to about 100 people around Portland.
+We serve the Portland area, for events of up to about 100 people.
 
 ## FAQ
 
-**Why can't you give a price per projector?**
-Because the projector isn't what varies. Setup, testing, technician hours, and access are, and they depend on your room and schedule. A per-item rate would just move the uncertainty into a revision later.
+**How much does AV cost for a small event?**
+Our packages are $159 for up to four hours with a projector and screen, and $259 for up to eight hours with sound and a wireless microphone.
 
-**What's the biggest thing people underestimate?**
-Microphone count. Budgets are usually built on headcount, but microphones follow the run of show — a panel and audience questions can mean five channels for an audience of forty.
+**Why is one quote so much lower than another?**
+Usually because it leaves out labor. Ask whether setup, a technician and collection are included.
 
-**Is renting cheaper than using the venue's AV?**
-Sometimes, and sometimes the venue is fine. Check what the venue actually includes and whether it charges for outside AV first — the answer decides which comparison you're making.
+**Do you charge separately for delivery or setup?**
+No. Both are part of every package.
 
-**Does hybrid cost much more?**
-It adds cameras, a dedicated audio path into the call, and attention during the event. It isn't a small add-on, but it's predictable once you know how many remote attendees matter and whether they need to be heard as well as hear.
+**Is it cheaper to use the venue's AV?**
+It can be, if it does what you need. Compare the venue's total, including its technician, with an outside quote plus any fee.
 
-**Do you charge for setup and takedown separately?**
-They're part of every booking rather than an add-on, along with the technician who stays for the event. That's the only way we work.
+**What adds to the package price?**
+Extra microphones or speakers, a second room and streaming.
 
-**How do I get an accurate number quickly?**
-Send the venue and room, headcount, date and schedule, who speaks, and whether anyone joins remotely. Those six answers are usually enough to quote without a site visit.
+**How do I get a firm price?**
+Send the date, place, start and end times, number of guests and number of speakers. The more we know about the event and the room, the more exact the figure.
 
-## The Takeaway
+## A quick budget check
 
-The price of AV is mostly a function of how many people need to be heard, how much room there is to fill, how long anyone has to be there, and how awkward the building is. Get those four in front of whoever is quoting, and the number you get first is the number you'll pay.
+Take your event's length, pick the package, and add a line for microphones beyond the first. If the venue charges a fee, add that too. You'll have a working figure in two minutes, before you've written to anyone.

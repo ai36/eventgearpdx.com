@@ -18,51 +18,76 @@ ogImage: "/blog/images/turn-any-room-into-meeting-room-for-a-day/cover.jpg"
 draft: false
 ---
 
-# How to Turn Any Room Into a Working Meeting Room for a Day
+# How to Turn an Office or Hall Into a Meeting Room for One Day
 
 ![turned on LED projector on table - EventGear PDX](/blog/images/turn-any-room-into-meeting-room-for-a-day/cover.jpg)
 
-> A practical guide to setting up an ordinary office, hall, or rented room for a one-day meeting, training, or presentation — what actually breaks and how to plan around it.
+> Set up a meeting room for a day in an open-plan office or rented hall: layout, chairs, screen position, sound, power, and who does what.
 
-Your quarterly all-hands is in three weeks and the only space big enough is an open-plan office with the desks pushed back, or a plain rented room at a business center, or a community hall with folding chairs. There's no AV in the room — maybe a wall-mounted TV nobody past the fourth row can read. Nobody's going to install a permanent system for an event that happens once a quarter, and they shouldn't have to. The question is what that room actually needs to function for one day.
+Four times a year you need a room for sixty. The other 361 days you don't. Building one makes no sense, and hiring a conference center for a two-hour update feels excessive. An open-plan office or a plain hall will do, if you lay it out properly.
 
-## The Room Was Never Built for This
+Start with the furniture. The equipment follows from it.
 
-A TV on a cart works for eight people around a table and fails the moment you add rows. The rule that matters is distance from screen to the furthest seat, not the front row — the back row decides the screen size. Past roughly 15 people, a projector and a properly sized screen beats any display you can wall-mount. Room light matters just as much: a wall of afternoon windows will wash out even a decent projector, so the wall you pick usually has to be the one without windows, which then decides which way the chairs face.
+## Step 1. Measure the space
 
-## Sound and Remote Attendees Fail Quietly
+Allow about ten square feet per person for chairs in rows, and closer to twenty if people need tables. Sixty people in rows take roughly 600 square feet, plus space at the front.
 
-A presenter's voice carries fine to about 20 people in a normal room. At 40 or more, or in a space with hard floors and high ceilings, the back rows stop following without ever saying so. A panel needs one microphone per speaker, not a single handheld passed down the table, and floor Q&A needs its own mic or the question disappears for everyone, including anyone joining by Zoom or Teams. A laptop mic sitting on a conference table is the single most common point of failure on hybrid calls: the room hears the remote attendees fine, but the remote attendees hear an echo of the room.
+In an office, work out how many desks have to move and where they'll go. That job belongs to the day before.
 
-## What This Costs You If It's Not Fixed
+## Step 2. Choose the front
 
-None of this fails loudly. Nobody stands up and says they can't hear — they just stop paying attention, stop asking questions, and check their phones. A board presentation where half the room missed the numbers, or a hybrid all-hands where remote staff got fifteen minutes of echo before muting themselves, doesn't look like an AV failure. It looks like a meeting that didn't land. The fix is almost never the content of the presentation — it's whether the room let people actually hear and see it.
+Pick the wall with the fewest windows. Put the screen there and turn all the chairs towards it.
 
-## Match Equipment to the Actual Problem
+Check that the way in is at the back. Latecomers who have to cross in front of the screen will do it slowly and apologetically. Keep the emergency exits clear, whatever the layout.
 
-Each issue above has a specific fix, not a general upgrade. A room past 15 people gets a projector sized to the furthest seat, on the wall away from windows. A room past 20 people, or one with hard surfaces, gets a small PA with one or two speakers on stands. Panels get individual microphones; open floor discussion gets a dedicated handheld. Hybrid sessions get proper audio pickup routed into the call, not a laptop mic, plus slides sent to both the room screen and the meeting software at once.
+## Step 3. Arrange the chairs
 
-## Power, Cabling, and Timing Decide Whether It Holds Together
+- Leave an aisle down the middle or along one side, wide enough for someone with a microphone.
+- Offset each row by half a chair, so people look between the heads in front.
+- Keep the first row back from the screen by at least twice the height of the image.
+- Prefer wide and shallow over long and narrow. It brings the last row closer.
 
-Most rented or borrowed rooms have one usable circuit along one wall. Running a projector, PA, laptop, and chargers off a single outlet behind a curtain is how a room goes dark mid-sentence. Any cable crossing a walkway needs to be taped down — it's a trip hazard and the fastest way to lose sound when a chair catches a cord. Setup also isn't a fifteen-minute job: testing needs to happen with the actual laptop and the actual slide deck, in the room, before anyone sits down, because that's when a missing adapter or a locked file gets caught instead of discovered live. This is why our technician arrives with time to test the full chain and stays on site for the entire event — not just to drop off gear.
+Going from ten rows to seven can save you a larger screen.
+
+## Step 4. Decide on sound
+
+Stand at the front and speak normally while a colleague listens from the last chair. Up to about twenty people you may manage without a microphone. With sixty, you won't.
+
+If staff will ask questions, plan for a second microphone. If people are joining on Teams, the microphones need to feed the call as well.
+
+## Step 5. Plan the power
+
+Find two sockets on different circuits. Put the projector and sound on one, the coffee on the other. In an office, make sure nobody has plugged a heater into yours.
+
+## Step 6. Prepare the office around it
+
+Small things interrupt meetings in working spaces. Ask for the phones to be diverted, find out how to turn off the ventilation fan above the screen, and tell reception when the meeting starts. If the lights are on motion sensors, ask facilities whether they can be overridden.
+
+## Who does what
+
+**Your team:** desks, chairs, coffee, phones, and letting us in.
+
+**Us:** projector, screen, sound, microphones, cables, testing with your laptop, a technician during the meeting, and taking it all away. The office can be back to normal the same day.
+
+For sixty people and up to eight hours, that's our Standard package at $259, with one wireless microphone. [Compare it with the others](/#pricing). We work in and around Portland, for groups of up to about 100.
 
 ## FAQ
 
-**How many people does a room need before it needs a projector instead of a TV?**
-Somewhere around 15 people is the practical line. Below that, a large TV can still work if the room is shallow. Past it, screen distance for the back row matters more than what's convenient to mount.
+**How many people can meet in an open-plan office?**
+Divide the clear floor area by ten square feet per person for rows of chairs, then take off the space for the screen and aisles. Building occupancy limits still apply.
 
-**Do we need a microphone if the presenter has a strong voice?**
-It depends on room size and surfaces more than the presenter. A confident voice carries to about 20 people in a quiet room with soft surfaces; hard floors, glass, and high ceilings shrink that number fast.
+**Is a TV enough for a one-day meeting room?**
+For about a dozen people near it. Beyond that, use a projector and screen.
 
-**What's the biggest risk for a hybrid meeting with remote attendees?**
-Audio pickup, not video. A laptop mic on the table creates echo for remote attendees and leaves in-room questions inaudible to them — dedicated microphones routed into the call fix both.
+**How long does it take to prepare the room?**
+Moving desks usually takes longer than the AV. Do it the evening before, and leave a couple of hours for equipment on the day.
 
-**How much lead time does a one-day setup like this need?**
-As much as you can give it. Availability depends on the schedule, and testing with your actual laptop and slide deck takes real time before the room needs to be ready — booking as soon as the date is set avoids a scramble.
+**Can part of the team join by video?**
+Yes. Allow for a camera and a feed from the microphones into the call, and use a wired connection if the office has one.
 
-**Can EventGear PDX work in a room that has no AV at all, like a hall or warehouse space?**
-Yes — that's the typical booking. We bring projectors, screens, PA, and microphones sized to the room and headcount, set everything up, test it with your presenter and materials, and staff it for the full event.
+**Do we need to be there during setup?**
+One person who knows the building should be: for the door, the sockets and the light switches.
 
-## The Takeaway
+## Take a photo when it's done
 
-A room doesn't need to be a conference room to work for a day — it needs a clear sightline to the screen, sound that reaches the back row, power that won't cut out mid-presentation, and someone who tested the whole chain before the first person sat down. Get those right and an open-plan office or a rented hall does the job just as well as a dedicated meeting room. If you've got a date and a headcount but no equipped room, get in touch and we'll size the setup to the space.
+If you do this every quarter, photograph the final layout from the back and write the number of chairs on it. Next time your team can set it up from the picture.
