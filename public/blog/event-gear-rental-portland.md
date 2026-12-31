@@ -17,60 +17,85 @@ ogImage: "/blog/images/event-gear-rental-portland/cover.jpg"
 draft: false
 ---
 
-# Event Gear in Portland: What to Rent for a One-Off Event
+# Event Gear Rental in Portland: A Packing List for 20, 50 and 100 Guests
 
 ![AV equipment setup at a Portland event venue with projector screen and speaker system](/blog/images/event-gear-rental-portland/cover.jpg)
 
-> A plain list of the AV gear a Portland event usually needs, what each piece is actually for, and what to leave off the list.
+> What audio and video event gear to rent in Portland for 20, 50 or 100 guests, what you can leave off the list, and what we don't supply.
 
-"Event gear" covers a lot of ground — tables, linens, heaters, marquees. This is about the audio and video part: the equipment that makes a presenter audible and their content visible, for events that happen once and don't justify buying anything.
+"Event gear" can mean tents, tables and heaters. We rent the part with cables: projectors, screens, sound, microphones and streaming equipment. Here is what that looks like at three sizes.
 
-## The Short List
+## Around 20 guests
 
-**A projector and screen.** For anything past a small group around a table. The back row decides the screen size, and the room's daylight decides the projector. The [projector rental guide](/blog/projector-rental-portland) covers how to size both.
+A team training, a family slideshow, a pitch.
 
-**A PA system.** One or two speakers on stands, aimed along the room. Needed sooner than people expect: hard floors, glass, high ceilings and ventilation noise all shorten how far a voice carries.
+- Projector and screen
+- Cables and an adapter for your laptop
+- A small speaker if there's video with sound
 
-**Wireless microphones.** One per person who speaks at the same time, plus one for audience questions. Handhelds for panels and Q&A, lavaliers or headsets for presenters who move.
+Most people can speak to twenty listeners without a microphone. An echoing room or a quiet speaker changes that.
 
-**Cabling, adapters and stands.** Unglamorous and decisive: the adapter that matches the presenter's laptop, a cable long enough to reach where they'll stand, a stand that puts the screen above people's heads.
+## Around 50 guests
 
-**Hybrid kit, if anyone is remote.** A camera on the presenter and a real audio path into the call — not a laptop microphone on a table.
+An all-hands, a workshop, a birthday with speeches.
 
-## What Usually Isn't Worth It
+- Projector and a screen large enough for the last row
+- PA with one or two speakers on stands
+- One wireless microphone for the host
+- A second one if guests will ask questions or give toasts
 
-Equipment for a room that already handles it. If a venue's screen genuinely suits your audience, rent the missing parts instead of a full set — that's a normal booking, not a compromise.
+At this size sound matters more than the picture. If you have to choose, spend on sound.
 
-Oversized sound for a modest room. More output doesn't fix intelligibility; placement and the room's surfaces do.
+## Around 100 guests
 
-And anything we don't do: LED walls, stage or decorative lighting, staging, DJ services. Those belong to other suppliers.
+A wedding, a school awards night, a small conference.
 
-## How Renting Works Here
+- PA suited to the room or lawn, with extra speakers if the space is long
+- Two to five microphones, depending on how many people speak in the same part of the program
+- Projector and a large screen, if there's something to show
+- A spare microphone
 
-We deliver, set up, test the whole chain with your presenter's own laptop and slides, keep a technician in the room for the entire event, and take everything away afterwards. There's no pick-up or drop-off-only option.
+This is the upper end of what we do.
 
-Portland, Beaverton, Hillsboro, Tigard, Lake Oswego, Gresham and Vancouver WA, for events up to about 100 people. Equipment is tested before it leaves. Availability depends on the calendar — book as early as your date is set.
+## Add this for online guests
+
+A camera facing the speaker, and a direct feed from the microphones into the video call.
+
+## What you can leave off
+
+**A subwoofer for speeches.** It reproduces bass. You'll want one for dancing and won't hear it during a toast.
+
+**A projector for an outdoor afternoon.** Daylight wins. Move the slideshow to the evening or skip it.
+
+**Anything the venue already has that works.** Test it, then rent the rest.
+
+## What we don't supply
+
+Tents, tables, linens, heaters, generators, LED walls, decorative lighting, stages and DJs. For those you'll need other suppliers, and it helps to tell them where the sound and screen will stand.
+
+## How renting works
+
+We bring the gear, set it up, test it with your laptop or playlist, and a technician stays for the event. Afterwards we pack up. You never have to collect or return anything. [Our services section](/#services) shows which items are in each package.
+
+We deliver in Portland, Beaverton, Hillsboro, Tigard, Lake Oswego, Gresham and Vancouver, WA.
 
 ## FAQ
 
-**What gear does a 50-person meeting in an ordinary room need?**
-Typically a projector and a screen sized to the back row, a small PA, and one or two wireless microphones depending on who speaks. The room's daylight and surfaces decide the details.
+**Can I rent a single item?**
+Yes, if that's all your event needs. Delivery, setup and a technician are included even for a small booking.
 
-**Can I rent just one item?**
-The setup is what we rent, not individual pieces off a shelf — but a booking can absolutely be one microphone and a speaker if that's all the room lacks.
+**What gear do I need for a 50-person party with speeches?**
+Sound and one wireless microphone. Add a second microphone for toasts, and a projector and screen if there's a slideshow.
 
-**Do you rent tables, chairs, marquees or heaters?**
-No. We're audio and video only: projection, sound, microphones, and hybrid support.
+**Can you play our music?**
+We can connect your phone or laptop to the sound system. We don't provide a DJ.
 
-**What if the venue already has equipment?**
-We supplement it. Check first whether the venue allows outside AV — some hotels and conference centers don't, or charge for it.
+**Does the gear work outdoors?**
+Sound does, with cover in case of rain and power within reach. Projection has to wait until dark.
 
-**Is there a minimum booking size?**
-No minimum headcount, but every booking includes delivery, setup, a technician for the event and strike, so very small jobs still carry that service.
+**How do I reserve gear for my date?**
+Send us the date and the guest count. We'll check availability and confirm what your event needs.
 
-**How soon should I book?**
-As soon as the date is fixed. Availability is the part that runs out, not the equipment details.
+## One thing to do today
 
-## The Takeaway
-
-For a one-off event, the gear list is short: something to show slides, something to carry a voice, microphones for everyone who speaks, and the cables that connect it all. What turns that into a working room is the sizing and the setup — which is the part we do.
+Go and look at the sockets. Count them, note where they are, and take a photo. It's the question we're most likely to ask, and the one people have to drive back to the venue to answer.

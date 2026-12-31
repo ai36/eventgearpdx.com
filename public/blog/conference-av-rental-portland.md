@@ -17,62 +17,69 @@ ogImage: "/blog/images/conference-av-rental-portland/cover.jpg"
 draft: false
 ---
 
-# AV for a Small Conference or Seminar in Portland
+# Conference AV Rental in Portland for a One-Day Event of Up to 100
 
 ![Conference room in Portland with projection screen, podium microphone, and rows of seated attendees](/blog/images/conference-av-rental-portland/cover.jpg)
 
-> What a seminar, training day, or single-track conference of up to about 100 people needs — including the parts that only show up when a program runs all day.
+> Conference AV rental in Portland for seminars and one-day programs of up to 100 people: microphones, speaker changeovers, breaks and streaming.
 
-A conference is a meeting with a schedule, and the schedule is what makes it different. Speakers change every forty minutes, each with their own laptop. A panel follows a keynote. Someone takes questions from the floor. Half the audience is in the room and a quarter is dialling in. The equipment involved isn't exotic; what's demanding is that it has to work repeatedly, on someone else's timetable, without a gap between sessions.
+A one-hour meeting can survive a five-minute hitch with a laptop. A conference with eight speakers has eight chances for that hitch, and by the afternoon the program is running half an hour behind.
 
-## Sessions Change; the Setup Can't
+AV for a small conference is mostly about preventing that. Here is how to plan it, following the day.
 
-The biggest practical difference between a one-hour meeting and a day-long program is handover. Each speaker arrives with a different machine, a different resolution, and a deck that may be on a drive requiring a login. Without a plan, every handover costs five minutes, and by mid-afternoon the program is running half an hour late.
+## Before the first talk
 
-What solves it is boringly simple: a single connection point tested with each presenter's own laptop before their session, adapters for every port anyone brought, and someone at the back who can swap inputs without the room noticing.
+Ask every speaker for two things a week ahead: the slides, and the kind of laptop they'll bring. Better still, collect all the slides and run them from one computer. Then a changeover means opening the next file.
 
-## Microphones Follow the Program
+Speakers who insist on their own laptop can connect during a break, while there's time to sort out an adapter.
 
-A keynote is one channel. A panel of three with a moderator is four. Audience questions need a dedicated handheld, or the answer will be a speaker repeating an inaudible question back to the room. Over a full day these overlap — a panel handing straight into Q&A means several live channels at once, which is a different setup from a single lectern mic.
+## Talks
 
-For rooms of this size, lavaliers suit presenters who move, handhelds suit panels and questions, and a lectern mic covers formal openings.
+One wireless microphone covers one speaker. Clip-on is best for people who walk, handheld for those who are nervous about being wired up. Allow a minute between speakers to move the pack from one jacket to the next, or have a second one ready.
 
-## Hybrid Sessions Need Their Own Attention
+## Panels
 
-If sessions are streamed or joined remotely, the audio path is the whole job: real microphones mixed into the call, the call audible in the room, and a camera positioned on the presenter rather than the audience's backs. Remote attendees are also the first to notice when a question from the floor goes unamplified, because for them it simply doesn't exist.
+Count heads. Three panelists and a moderator need four microphones. Passing one along the table slows the conversation and loses the first words of each answer.
 
-Check the venue's internet before the day. A shared guest network with a full room on it behaves differently from the same network the week before.
+Set the panel's chairs behind the line of the speakers, or the microphones will start to squeal.
 
-## Breaks, Music, and the Quiet Hours
+## Questions from the audience
 
-A day-long program has a beginning, breaks, and an end, and the sound system is in use for more than the talks: walk-in music, announcements over the coffee break, a closing that happens when everyone is already standing up. It's worth deciding in advance who controls that and from where.
+Decide who carries the microphone. Our technician can do it if you ask us to. Have people wait for it, especially if anyone is watching online, because remote guests hear nothing that isn't said into a microphone.
 
-## How We Cover It
+## Breaks
 
-For conferences and seminars up to about 100 people across the Portland metro, every booking includes delivery, setup, testing with each presenter's own laptop, a technician on site for the full program, and strike afterwards. Streaming and hybrid support is available with cameras and a dedicated audio path. There's no pick-up option, and availability depends on the calendar — book as early as the date is set.
+Play quiet music and put the next session's title on the screen. It fills the silence, and people drift back when the music stops. Agree who gives that cue.
 
-Larger conferences with staging, multiple tracks, and line arrays are a different kind of production, and not what we do.
+## Remote attendees
+
+Streaming adds a camera and an audio feed from the room into Zoom or Teams. Plan it from the start, and ask the venue for a wired internet connection. A guest network that was fast on Tuesday can crawl with ninety phones on it.
+
+Name one person to watch the online chat. The presenter won't.
+
+## What to book
+
+For a program of up to eight hours, our Standard package is $259 with projector, screen, sound, a wireless microphone and a technician. Longer days are $30 per hour with a nine-hour minimum. Extra microphones and streaming are quoted for your program. The [pricing section](/#pricing) has the details, and we've written separately about [what a conference costs](/blog/av-cost-for-a-conference).
+
+We work in the Portland area, including Beaverton, Hillsboro and Vancouver, WA. Conferences with a stage, several simultaneous tracks or more than about 100 people need a larger production company.
 
 ## FAQ
 
-**How many microphones does a conference need?**
-One per person speaking at the same time, plus one for audience questions. A panel of three with a moderator and Q&A is five live channels — more than most venue systems provide.
+**How many microphones does a small conference need?**
+As many as the busiest session has speakers, plus one for the audience. A panel of three with a moderator and questions comes to five.
 
-**How do you handle speakers with different laptops?**
-By testing each presenter's own machine before their session and having adapters for every port that shows up. Handover is where day-long programs lose time.
+**Does the technician stay all day?**
+Yes, for the whole program, including breaks and changeovers.
 
-**Can you stream sessions to remote attendees?**
-Yes — cameras plus a proper audio path into the call, which is what makes remote participation work. It needs to be planned rather than added on the morning.
+**Can speakers use their own laptops?**
+Yes. Send us the list beforehand and have them connect before their session starts.
 
-**What size conference do you cover?**
-Up to about 100 attendees. Larger productions with staging and multi-track programs are outside what we take on.
+**Can you stream the conference?**
+Yes, to Zoom or Teams. Tell us when you ask for a quote, because it changes the equipment.
 
-**Do you provide someone for the whole day?**
-Yes, that's standard: a technician stays for the entire program, not just setup.
+**What should I ask the venue?**
+Whether outside AV is allowed and what it costs, when you can get in, and whether there's a wired internet connection.
 
-**What should I check with the venue first?**
-Whether outside AV is permitted or carries a fee, when the room is available for setup, and what the internet actually is if you're streaming.
+## A schedule that forgives
 
-## The Takeaway
-
-Small conferences fail on transitions, not on equipment: the handover between speakers, the question nobody could hear, the remote audience that gave up at the second session. Plan the program's microphone count, test every presenter's laptop before their slot, and give the hybrid audio a path of its own — the rest is ordinary.
+Put ten minutes of slack before lunch and before the last session. If everything runs to time, people get a longer coffee. If a laptop refuses to wake up, nobody in the audience will know.
