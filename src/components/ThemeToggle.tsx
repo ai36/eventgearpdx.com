@@ -1,41 +1,64 @@
-'use client'
+"use client";
 
-import { useState, useEffect } from "react";
+import { Monitor, Moon, Sun } from "lucide-react";
 import { useTheme } from "next-themes";
+import { useEffect, useState } from "react";
+
+const options = [
+  { value: "dark", label: "Dark theme", Icon: Moon },
+  { value: "system", label: "System theme", Icon: Monitor },
+  { value: "light", label: "Light theme", Icon: Sun },
+];
 
 const ThemeToggle = () => {
-  const { theme, setTheme, resolvedTheme } = useTheme();
+  const { theme, setTheme } = useTheme();
+  // The saved theme is unknown on the server, so nothing is selected until mount.
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => setMounted(true), []);
-  if (!mounted) return null;
 
-  const current = theme === "system" ? resolvedTheme : theme;
+  const selectedIndex = mounted
+    ? options.findIndex(({ value }) => value === theme)
+    : -1;
 
   return (
-    <button
-      onClick={() => setTheme(current === "dark" ? "light" : "dark")}
-      className="p-2 rounded-lg hover:bg-secondary transition-colors"
-      aria-label="Toggle theme"
+    <div
+      role="group"
+      aria-label="Theme"
+      className="relative inline-flex items-center gap-0.5 rounded-lg border border-primary-foreground/20 p-0.5 dark:border-muted-foreground/20"
     >
-      {current === "dark" ? (
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-          <circle cx="12" cy="12" r="5" />
-          <line x1="12" y1="1" x2="12" y2="3" />
-          <line x1="12" y1="21" x2="12" y2="23" />
-          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
-          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
-          <line x1="1" y1="12" x2="3" y2="12" />
-          <line x1="21" y1="12" x2="23" y2="12" />
-          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
-          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
-        </svg>
-      ) : (
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-        </svg>
+      {selectedIndex >= 0 && (
+        // "!" is required: next-themes turns off all transitions with !important
+        // while the theme is changing (disableTransitionOnChange).
+        <span
+          aria-hidden="true"
+          className="absolute top-0.5 left-0.5 size-10 rounded-md bg-accent-gradient transition-transform! duration-300! ease-out! motion-reduce:transition-none! md:size-8"
+          style={{
+            transform: `translateX(calc(${selectedIndex} * (100% + 0.125rem)))`,
+          }}
+        />
       )}
-    </button>
+      {options.map(({ value, label, Icon }, index) => {
+        const selected = index === selectedIndex;
+        return (
+          <button
+            key={value}
+            type="button"
+            aria-label={label}
+            aria-pressed={selected}
+            title={label}
+            onClick={() => setTheme(value)}
+            className={`relative flex size-10 cursor-pointer items-center justify-center rounded-md transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent md:size-8 ${
+              selected
+                ? "text-accent-foreground"
+                : "text-primary-foreground/60 hover:text-primary-foreground dark:text-muted-foreground dark:hover:text-foreground"
+            }`}
+          >
+            <Icon size={16} aria-hidden="true" />
+          </button>
+        );
+      })}
+    </div>
   );
 };
 

@@ -33,7 +33,7 @@ const ScrollToTopButton = () => {
         // Smooth or instant is decided by scroll-behavior in globals.css.
         window.scrollTo({ top: 0 });
       }}
-      className="fixed right-6 bottom-6 z-30 flex size-12 cursor-pointer items-center justify-center rounded-lg border border-border bg-card text-foreground shadow-lg transition-colors hover:bg-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+      className="fixed right-6 bottom-6 z-30 flex size-12 cursor-pointer items-center justify-center rounded-lg bg-accent-gradient text-accent-foreground shadow-lg transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
     >
       <ArrowUp size={20} aria-hidden="true" />
     </button>

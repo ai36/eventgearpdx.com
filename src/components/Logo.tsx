@@ -6,7 +6,13 @@ import Link from "next/link";
 // that payload into every prerendered page three times — once per <Logo /> in
 // the header and footer, plus again in the RSC payload. As a static file the
 // browser fetches and caches it once.
-const Logo = ({ className }: React.HTMLAttributes<HTMLLinkElement>) => {
+const Logo = ({
+  className,
+  textClassName,
+}: {
+  className?: string;
+  textClassName?: string;
+}) => {
   return (
     <Link
       className={cn(
@@ -25,7 +31,7 @@ const Logo = ({ className }: React.HTMLAttributes<HTMLLinkElement>) => {
         loading="eager"
         decoding="async"
       />
-      <span className="md:hidden lg:block">
+      <span className={textClassName}>
         Event<span className="text-accent">Gear</span>
       </span>
     </Link>
