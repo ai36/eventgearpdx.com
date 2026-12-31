@@ -18,56 +18,101 @@ ogImage: "/blog/images/projection-setup-equipment-guide/cover.jpg"
 draft: false
 ---
 
-# Projection Setup and Equipment: What It Actually Takes to Get It Right
+# Projection Setup: Work Out Screen Size, Distance and Lumens
 
 ![a group of people sitting around a conference table - EventGear PDX](/blog/images/projection-setup-equipment-guide/cover.jpg)
 
-> A practical look at what goes into a working projection setup — projector brightness, screen sizing, cabling, and the on-site testing that prevents a presentation from falling apart.
+> A projection setup worksheet with a worked example: measure your room, then calculate the screen size, projector distance, brightness and cable length.
 
-You've got a presentation coming up in a room that wasn't built for one — a conference room with no built-in display, a rented hall, a backyard tent for a client dinner or a family celebration. Someone has to figure out the projector, the screen, and how it all connects to a laptop, and that someone is usually not an AV technician. It sounds simple until you're standing in the room an hour before doors open.
+You can plan a projection setup with a tape measure and four short calculations. This page goes through them with one example: a rented hall, sixty chairs, the last row 30 feet from the wall where the screen will go.
 
-## Brightness Has to Match the Room, Not Just the Projector
+Measure three things before you start:
 
-A projector rated at 2,000 lumens looks fine in a demo video and washes out completely under afternoon windows or venue house lights. Lumens needed scale with ambient light, not room size — a dim conference room might be fine at 2,500 lumens, while a space with large windows or string lighting needs 4,000 or more before text and photos read clearly from the back row.
+1. Distance from the screen wall to the last row.
+2. Ceiling height at that wall.
+3. Distance from the screen to the nearest place a projector could stand.
 
-## Screen Size and Throw Distance Are a Package Deal
+## Step 1. Screen size
 
-Screen size isn't a preference, it's math: throw distance (how far the projector sits from the screen) determines the image size a given projector can produce, and viewing distance determines the minimum size that's actually readable. A screen that looks plenty big on paper can still be undersized if the back of the room sits 40 feet away, or oversized and blurry if the projector is mounted too close.
+Divide the distance to the last row by six. The result is the image height needed for people at the back to read ordinary slide text.
 
-## Cabling and Adapters Are Where Things Actually Fail
+*Example:* 30 ÷ 6 = 5 feet. A 120-inch widescreen is 4.9 feet high, so that is the size to use.
 
-Most projection problems on event day aren't the projector itself — they're a laptop with only USB-C ports meeting a projector that only takes HDMI, or a last-minute presenter whose adapter doesn't match anyone's cable. Add a second presenter, a video clip with audio, or a hybrid setup streaming to remote attendees, and the chain of connections gets long enough that one missing adapter stalls the whole room.
+For common 16:9 screens:
 
-When any of this goes wrong, it goes wrong in front of the audience. A washed-out slide deck, a frozen laptop screen, a fifteen-minute delay while someone hunts for the right cable — none of it is a minor inconvenience when the room is full of clients, investors, or guests who showed up on time. The cost isn't the equipment, it's the credibility of the event itself.
+- **100-inch:** 7.3 by 4.1 feet, readable to about 24 feet.
+- **120-inch:** 8.7 by 4.9 feet, readable to about 29 feet.
+- **150-inch:** 10.9 by 6.1 feet, readable to about 37 feet.
 
-## Matching Equipment to the Room Solves Most of This Before It Starts
+If the slides are only photos and large headlines, divide by eight instead. In the example hall that allows a screen under four feet high.
 
-Getting projection right means selecting projector brightness for the actual light conditions in that specific room, sizing the screen to both throw and viewing distance, and bringing every adapter the connection chain could need — not just the one that's supposed to work. For events in the Portland area, EventGear PDX delivers projectors and screens sized to the venue, sets everything up in advance, and tests the full signal chain from laptop to screen before anyone arrives.
+## Step 2. Does it fit under the ceiling?
 
-## A Technician On Site Removes the Single Point of Failure
+Seated heads block roughly the first four feet above the floor. The bottom of the image should start there.
 
-The difference between a projection setup that holds up and one that doesn't usually comes down to whether someone is watching it during the event. A technician on site for the full event can swap a cable, adjust focus as the room fills and light changes, or route a second presenter's laptop without the audience noticing anything happened at all.
+*Example:* 4 feet + 4.9 feet = 8.9 feet. The hall has a ten-foot ceiling, so it fits. Under an eight-foot office ceiling it wouldn't.
+
+When the screen doesn't fit, move the last rows closer, split the chairs into two blocks with a center aisle, or make the text on the slides larger. The last option costs nothing.
+
+## Step 3. Projector distance
+
+Every projector has a throw ratio: distance divided by image width. Multiply the ratio by the width of your screen.
+
+*Example:* a ratio of 1.5 and a screen 8.7 feet wide gives 13 feet. In a hall 30 feet deep that puts the projector among the chairs, so leave a gap for its table.
+
+A short-throw model with a ratio of 0.5 would stand a little over 4 feet from the same screen. It solves the seating problem, and presenters have to avoid walking in front of it.
+
+## Step 4. Brightness
+
+Multiply the width of the image by its height to get its area in square feet. Then multiply by a figure for the light in the room:
+
+- **Lights dimmed, blinds closed:** 30 lumens per square foot.
+- **Lights on, no direct sun:** 60.
+- **Daylight you can't block:** 100 or more.
+
+*Example:* 8.7 × 4.9 is about 43 square feet. With the lights on, 43 × 60 is roughly 2,600 lumens. With daylight, 4,300.
+
+These are planning figures, and brightness fades as a lamp ages, so leave a margin. If sunlight falls directly on the screen, no figure will save it. Choose another wall.
+
+## Step 5. Cables and power
+
+Follow the route the cable will take, along the wall and around the doorway, and add ten feet. A straight line across the room is always shorter than the real path.
+
+Ordinary HDMI cables become unreliable somewhere past 25 feet. Longer runs need an active cable or an extender. Check the laptop's port as well: many have only USB-C and need an adapter.
+
+If the presenter's laptop stands at the front and the projector 13 feet back, the cable crosses the first rows. It has to be taped down or routed around the side.
+
+## The finished plan for the example hall
+
+- 120-inch widescreen, bottom edge 4 feet above the floor
+- Projector with a 1.5 ratio, 13 feet from the screen
+- About 2,600 lumens with the lights on, more if the blinds don't close
+- HDMI route measured along the wall, plus a USB-C adapter
+- A gap in the third or fourth row for the projector table
+
+## Or send us the three measurements
+
+We do this calculation for every booking, then bring the projector, screen, cables and adapters, set them up and test them with your laptop. A technician stays while you present. We work around Portland, for events of up to about 100 people.
+
+[Send us your room's measurements](/#contact) and a photo that shows the windows, and we'll do the arithmetic.
 
 ## FAQ
 
-**How many lumens do I need for a daytime event with windows?**
-For a room with significant daylight or uncovered windows, aim for 4,000 lumens or more. A fully darkened room can work with 2,000–2,500 lumens, but most venues fall somewhere in between, which is why matching brightness to the specific room matters more than picking a number off a spec sheet.
+**What size screen do I need for a 30-foot room?**
+About 120 inches for slides with normal text, if the last row is 30 feet from the screen. Slides with only large images can go smaller.
 
-**What screen size do I actually need?**
-A rough rule is one inch of diagonal screen for every foot of viewing distance to the farthest seat. A room with guests 30 feet back needs at least a 100-inch screen regardless of how small the venue feels up front.
+**How far should a projector be from the screen?**
+Multiply its throw ratio by the width of the image. With a ratio of 1.5 and a 100-inch widescreen, that is about 11 feet.
 
-**Can I just use a laptop's built-in HDMI without a technician?**
-You can, until the laptop only has USB-C, the cable run is longer than the included adapter supports, or a second presenter shows up with a different device. Testing the full chain before the event is what catches this, not the projector itself.
+**How many lumens do I need for a room with windows?**
+Around 100 lumens for each square foot of image if you can't block the daylight. For a 100-inch screen that is about 3,000, and for a 120-inch screen over 4,000.
 
-**Do you provide screens as well as projectors, or just the projector?**
-EventGear PDX rents projectors and screens together, sized to the room and throw distance, along with the cabling and adapters the event needs.
+**Can I project onto a wall?**
+A smooth, matte white wall works for a small, informal group. Texture and color show through the image, and a screen can be placed where the light is better.
 
-**Can projection work outdoors, like a backyard or park event?**
-Yes, with a projector bright enough for ambient light and a screen that can be anchored or weighted against wind. Timing also matters — outdoor projection reads best once the sun is low or down.
+**Does this work outdoors?**
+The size and distance calculations do. Brightness doesn't: wait until after sunset, and secure the screen against wind.
 
-**How far in advance should I book equipment for a presentation or event?**
-As early as the event date is known. Availability depends on the rental schedule, and booking early gives time to confirm the room's layout, lighting, and screen size before the event rather than guessing on the day.
+## Check the result from the back
 
-## The Bottom Line
-
-A projection setup that works is less about owning a projector and more about matching brightness to the room, sizing the screen to the actual viewing distance, and having every cable the laptop chain could need — then having someone on site to catch the one thing that wasn't anticipated. Get those pieces right and the technology disappears into the background, which is exactly where it belongs during someone else's presentation.
+Once everything is on, open the slide with the smallest text and walk to the last row. If you can read it there, the numbers were right.

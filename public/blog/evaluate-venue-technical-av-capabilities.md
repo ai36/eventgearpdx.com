@@ -18,51 +18,78 @@ ogImage: "/blog/images/evaluate-venue-technical-av-capabilities/cover.jpg"
 draft: false
 ---
 
-# How to Evaluate a Venue's Technical and AV Capabilities Before You Book
+# Venue AV Checklist: What to Test Before You Sign the Contract
 
 ![Empty theater with rows of seats and stage - EventGear PDX](/blog/images/evaluate-venue-technical-av-capabilities/cover.jpg)
 
-> A practical checklist for assessing power, acoustics, projection surfaces, and in-house AV restrictions before signing a venue contract.
+> A venue walkthrough checklist for event organizers: power, sound, screen, internet and AV fees, with quick tests you can do without a technician.
 
-You've narrowed your event down to a shortlist of venues. The room looks right, the capacity works, the date is open. But before you sign anything, you need to know whether the space can actually support a presentation, a panel discussion, a band, or a hybrid meeting with remote attendees — because a beautiful room with bad acoustics or one power outlet behind a pillar will cost you more than the rental fee ever will.
+The venue tour covers parking, catering and how many round tables fit. AV gets one sentence: "Yes, we have a projector." Three weeks later you learn that the projector is bolted to the ceiling of a different room.
 
-## Check Power Before You Check Anything Else
+You can find out most of what matters in fifteen minutes, with a phone and one other person. Do it before you sign, while you can still negotiate or walk away.
 
-Ask how many dedicated circuits are available and where the outlets are physically located relative to where you'll set up screens, speakers, and laptops. A lot of event spaces — converted warehouses, barns, outdoor patios, community halls — were wired for lighting and maybe a coffee maker, not for a PA system, two projectors, and a laptop charging station. Running extension cords across a walkway is a liability issue, not a minor inconvenience. If the venue can't tell you circuit locations and amperage on request, that's a sign nobody there has thought seriously about AV.
+## Ask first: can you bring your own AV?
 
-## Listen to the Room, Not Just Look at It
+Some hotels and conference centers have an exclusive AV contractor. Others allow outside companies and charge a fee. Either can change your budget more than anything else on this list, so get the answer by email.
 
-High ceilings, hard floors, and bare walls look great in photos and sound terrible with a microphone turned on. Ask whether anyone has run sound in the space before, and if the venue staff can't answer that, that's your answer. Rooms with a lot of glass, concrete, or open volume need more than a single speaker to carry voice clearly to the back row — they often need the system positioned and tuned for that specific space, not just switched on.
+Ask in the same message when the room is available for setup and whether earlier access costs extra.
 
-## Confirm What's Actually Included vs. What You'll Need to Bring
+## Test the sound
 
-Many venues advertise "AV equipment" that turns out to be a wall-mounted TV and a single HDMI cable. Ask exactly what's provided: screen size, projector lumens if there's a projector, number of microphone inputs, and whether a house sound system actually reaches every seat. Also ask directly whether the venue requires you to use an in-house AV vendor or charges a fee for bringing in outside equipment — this single question can change your budget significantly, and it's one venues don't always volunteer.
+Put your companion in the farthest seat. Stand where the speaker will stand and read a paragraph from your phone in a normal voice. Then swap.
 
-## What Happens When You Skip This Step
+If words go missing in an empty room, it will be worse when it is full of people moving and coughing. You'll need microphones and a PA. Clap once, too: a long ringing tail means speech will blur, and the speakers will need careful placement.
 
-The failure mode is predictable: you discover the gaps the morning of the event, when there's no time left to fix them. A keynote speaker's slides project onto a screen too small for the back third of the room. A wireless mic cuts out because the venue's own system wasn't built for a roaming presenter. Remote attendees on a hybrid call can't hear the room because nobody checked whether the wifi could handle a stable upload. None of these are equipment failures — they're the result of not asking the right questions during the walkthrough.
+If there is a house sound system, ask to hear a microphone through it. Ceiling speakers are often installed for background music, and staff may never have tried speech on them. Our article on [when the venue's AV isn't enough](/blog/conference-center-audio-visual-equipment) covers what to do about it.
 
-## Bring in What the Venue Can't Provide
+## Test the screen
 
-A venue doesn't need built-in AV to work for your event — it needs the gaps filled correctly. A walkthrough with an AV rental provider, before you sign the contract, tells you exactly what the space can and can't support: where speakers need to go, whether you need a second projector for sightline issues, how many wireless mic channels the format actually requires. EventGear PDX handles this as full-service delivery, setup, and on-site support for the whole event, with equipment tested before it leaves the shop — so the venue's limitations become a planning detail, not a surprise.
+Ask for the projector or TV to be switched on with the room lights as they will be on the day. Open a slide with small text and look at it from the last row.
+
+No equipment to test? Measure from the wall where a screen could go to the last row. For readable text, divide that distance by six to get the minimum image height. A room 30 feet deep needs an image about five feet high, which is a 120-inch widescreen.
+
+Note which way the windows face, and whether the blinds work.
+
+## Check the power
+
+Find the sockets near the front of the room and ask which ones share a circuit. Projector and sound should be kept apart from coffee urns and catering equipment. If a cable would have to cross a doorway, look for another position for the screen.
+
+## Check the internet
+
+This only matters if someone is joining remotely. Connect to the network you would be given and run a speed test, paying attention to upload. A 1080p video call uses about 4 Mbps up, and you want several times that in reserve. Guest Wi-Fi is shared, so ask whether a wired connection is available.
+
+## The checklist
+
+- **Outside AV:** allowed, with any fee in writing. Be careful if the answer is "you'd have to ask our AV partner."
+- **Setup access:** two hours or more before guests arrive.
+- **Sound:** every word clear from the last row, with no ringing echo.
+- **Screen:** small text readable from the back. A wall TV won't do for fifty people.
+- **Power:** a circuit near the front that catering doesn't use.
+- **Internet:** a wired connection on request, if anyone joins remotely.
+
+## A failed check doesn't rule the venue out
+
+Poor sound, a small screen and missing microphones can all be fixed by bringing equipment in. An exclusive contractor, a room you can't enter until the last minute or a single overloaded circuit is much harder to work around. For places with no equipment at all, see our guide to [AV for backyards, warehouses and halls](/blog/custom-event-av-setups). If two venues are close, choose the one with better access and power.
+
+We fill the equipment gaps for events of up to about 100 people around Portland. You can keep the venue's screen and have us bring only the microphones and PA. We set up, test everything with your laptop, and a technician stays until the end. If you're deciding between rooms, [send us your checklist results](/#contact) and we'll tell you what each one would need.
 
 ## FAQ
 
-**What's the single most important thing to check during a venue walkthrough?**
-Power — specifically, the number of circuits, their amperage, and where the outlets are relative to your setup. Acoustics and screen placement matter too, but power problems are the hardest to work around on the day of the event.
+**What should I ask a venue about AV?**
+Start with whether outside companies are allowed and what it costs. Then ask what equipment is in your room, who operates it during the event, and when you can get in to set up.
 
-**Does a venue with an in-house AV system mean I don't need outside equipment?**
-Not necessarily. In-house systems are often built for basic background music or a single microphone, not a full presentation with slides, multiple speakers, and audience Q&A. Test it or ask specific questions about capacity before relying on it.
+**The venue says AV is included. Is that enough?**
+Ask for a list. It should name the screen size, the number of microphones and whether a technician will be present. If the list is vague, treat the item as missing until someone shows it to you.
 
-**Should I ask about outside-vendor fees before booking?**
-Yes, always, and get it in writing. Some venues restrict you to a preferred AV vendor or charge a fee if you bring in your own equipment — this can affect your total budget as much as the venue rental itself.
+**Can I evaluate a venue without visiting?**
+Partly. Request photos from the back of the room, its dimensions and a written equipment list. Sound is hard to judge remotely, so ask whether other groups have used microphones there.
 
-**How do I know if a venue's wifi can support a hybrid or streamed event?**
-Ask for the upload speed, not just the download speed, and ask if it's shared with other tenants or events happening simultaneously. A streaming setup needs consistent upload bandwidth, which is where most venue wifi actually falls short.
+**How much setup time should the venue give us?**
+Aim for at least two hours before guests arrive. A single microphone and speaker take less; a hybrid meeting can take more.
 
-**Can an outdoor or non-traditional venue (barn, backyard, tent) work for a presentation-heavy event?**
-Yes, with the right equipment matched to the space — these venues just need power, sound, and screen solutions planned in advance rather than assumed to exist.
+**Can a barn, tent or backyard pass this checklist?**
+Yes, if power is sorted out and you plan for daylight and rain.
 
-## The Bottom Line
+## After the walkthrough
 
-Evaluating a venue's technical capabilities isn't about finding a perfect room — few exist. It's about identifying the gaps early enough to fill them deliberately: confirm power locations, test the acoustics honestly, get a precise list of what's actually included, and ask about outside-vendor restrictions before you sign. If you want a second opinion on a space you're considering, EventGear PDX can walk the venue with you and tell you exactly what it will take to make it work.
+Write the answers down the same day and send the venue a short email confirming them. If the projector turns out to be in a different room, you will be glad to have it in writing.

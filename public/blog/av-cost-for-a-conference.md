@@ -18,54 +18,81 @@ ogImage: "/blog/images/av-cost-for-a-conference/cover.jpg"
 draft: false
 ---
 
-# How Much Does AV Cost for a Conference?
+# How Much Does AV Cost for a Conference of Up to 100 People?
 
 ![a conference room with a projector screen and chairs - EventGear PDX](/blog/images/av-cost-for-a-conference/cover.jpg)
 
-> A breakdown of what drives AV pricing for a conference — room size, equipment list, staffing, and how to avoid paying for gear you don't need.
+> What AV costs for a one-day conference in Portland: our actual package prices, what raises the total, and what to send for an exact quote.
 
-You're planning a conference — maybe fifty people in a hotel ballroom, maybe eighty in a rented hall with a keynote speaker and a few breakout sessions. The venue has tables, chairs, maybe a podium. It does not have a sound system that reaches the back row, a projector sized for the room, or a microphone that won't cut out mid-sentence. Now you need a number for the budget line that says "AV," and most quotes you find online are either vague ranges or written for stadium-scale productions that have nothing to do with your event.
+You have a venue, a program and a budget spreadsheet with an empty cell next to "AV." The room holds sixty people and has chairs, tables and a lectern. Searching for prices mostly turns up figures for hotel ballrooms with stages and video walls, which tells you nothing about a one-day seminar in a rented hall.
 
-## Why AV Quotes Vary So Much
+Here is what it costs with us.
 
-A single wireless mic and a small speaker for a 30-person meeting might run a few hundred dollars. A full setup for 100 people — projector and screen, a PA system with multiple speakers, two or three wireless mics, and a technician on site for the day — can run into four figures. The spread isn't padding; it reflects genuinely different equipment lists. Room size changes speaker count and placement. Number of presenters changes how many mics you need and whether you need a mixer to switch between them cleanly.
+## Package prices
 
-## What Actually Drives the Price
+- **Basic, $159 per event.** Up to 4 hours. Projector, screen and technician.
+- **Standard, $259 per event.** Up to 8 hours. Everything in Basic, plus sound if you need it and a wireless microphone.
+- **Pro, $30 per hour with a 9-hour minimum.** Up to 12 hours a day. Everything in Standard, plus other equipment on request.
 
-Three factors move the number more than anything else: attendee count (it determines sound coverage and screen size), number of presenters or panelists (each one needs a working mic, and lavalier kits cost more than a single handheld), and whether you need streaming support for remote attendees. A half-day single-room conference prices very differently than a two-track event with breakout rooms running simultaneously, each needing its own projector and sound.
+Delivery and pickup are included in all three, and so is the technician, who stays in the room while your event runs. The full list is on our [pricing section](/#pricing).
 
-## The Hidden Cost of Underbudgeting
+A conference usually lands on Standard or Pro. Basic has no sound system or microphone, so it suits a short presentation to a small group. Pro starts at $270 for nine hours; a ten-hour day is $300.
 
-Organizers who go the cheapest possible route — a borrowed projector, a single consumer speaker, no backup mic — often find out the gap during the event itself, when the keynote speaker's voice doesn't reach the back third of the room or the projector washes out under the venue's lighting. At that point there's no fix available; the budget line that looked like a savings becomes a conference that half the room couldn't hear.
+## What pushes the total up
 
-## What a Rental Quote Should Include
+**More microphones.** Standard comes with one wireless microphone, which covers a single speaker. A panel of three with a moderator needs four, and audience questions need a fifth. Count the most people who will be talking in the same session and send us that number.
 
-A proper AV quote for a conference covers the equipment, delivery, on-site setup and testing before doors open, and a technician staying through the event to handle mic swaps, volume adjustments, and any mid-event troubleshooting. That staffing is what separates a rental quote from a bare equipment list — a dead battery or a loose cable during a panel discussion gets fixed in seconds by someone already in the room, instead of derailing the session.
+**A second room.** Breakouts that run at the same time each need their own screen and sound, and somebody to look after them. If your breakouts can run one after another in the main room, you avoid paying for a second setup.
 
-## Getting an Accurate Number
+**Remote attendees.** Streaming to Zoom or Teams adds cameras and a separate audio feed, so people at home hear the microphones instead of the echo in the room.
 
-The fastest way to get a real quote instead of a guess is to describe the room: approximate square footage, attendee count, number of presenters, and whether any session needs to stream to remote viewers. That's enough to size a sound system correctly and avoid paying for speaker coverage the room doesn't need — or worse, under-ordering for a room that does.
+We quote these extras for the specific event, because a two-microphone panel and a full-day hybrid program are very different jobs.
+
+## Costs that sit outside the AV quote
+
+Hotels and conference centers sometimes have an exclusive AV contractor, or charge a fee when you bring in another company. Ask before you sign the venue contract. A fee like that can cost more than the equipment, and no AV supplier can waive it.
+
+Check the access hours too. If the room opens at 8:00 and the first talk is at 8:30, you may have to pay the venue for an earlier start so there is time to set up and test.
+
+## Where cutting the budget backfires
+
+The usual economy is a borrowed projector and the presenter's own voice. In a carpeted room with twenty people that can work. With sixty people and a hard floor, the back rows lose the ends of sentences, and few of them will put a hand up to say so.
+
+If the budget is tight, cut the second room or the stream first. Keep the sound.
+
+A real saving is using what the venue already has. If its screen can be read from the last row, tell us and we'll bring the sound and microphones only.
+
+## Comparing our quote with another one
+
+Ask each company the same four questions:
+
+1. Is delivery, setup and pickup in the price?
+2. Does a technician stay for the whole event or leave after setup?
+3. How many microphones are included?
+4. What would be charged on top of this number?
+
+An equipment-only quote can look cheaper until you add delivery and work out who will run it on the day.
 
 ## FAQ
 
-**What's a reasonable starting budget for a 50-person conference?**
-For a single room with one or two presenters, a basic package — small PA system, wireless mic, and projector/screen — typically starts in the low hundreds and scales up with mic count and streaming needs. Exact pricing depends on the room and how long you need the equipment.
+**How much should I budget for AV at a 50-person conference?**
+For one room, one speaker at a time and up to eight hours, our Standard package is $259 with sound, a wireless microphone and a technician. A longer day is $30 per hour with a nine-hour minimum. Extra microphones, a second room and streaming are quoted separately.
 
-**Does the quote include a technician, or just the equipment?**
-A full-service quote includes delivery, setup, testing before the event starts, and a technician on site for the duration — not just a box of gear dropped at the door.
+**Is the technician an extra charge?**
+No. Every package includes one for the length of the event, along with delivery, setup and pickup.
 
-**Do I need a different setup for breakout sessions?**
-Yes. Each simultaneous breakout room needs its own projector and sound coverage sized to that room, which is a separate line item from the main session's AV.
+**Can I pay less by collecting the equipment myself?**
+We don't offer self-pickup. Setup and a technician are part of every booking.
 
-**What if the venue already has a screen but no sound system?**
-That's common in hotel ballrooms and rented halls. You'd only need to fill the gap — a PA system and microphones — rather than paying for a full AV package, which brings the cost down.
+**The venue has a screen but no sound. Do I pay for a full package?**
+Tell us what the room has and we'll quote for what is missing. Send a photo of the screen and the distance to the last row, so we can check that people at the back will be able to read it.
 
-**Should I ask the venue about outside-vendor fees before booking equipment?**
-Yes — some venues have an exclusive in-house AV provider or charge a fee for bringing in outside equipment. Check this before finalizing any rental.
+**What size of conference do you cover?**
+Up to about 100 people. Events with stages, several parallel tracks or concert-scale sound need a production company.
 
-**How far in advance should I book AV for a conference?**
-As early as your date is confirmed. Equipment availability depends on the schedule, and conference season dates fill up well ahead of the event.
+**When should I book?**
+As soon as the date is confirmed. Availability depends on our schedule, and we can't promise short-notice bookings.
 
-## The Takeaway
+## What to send for an exact price
 
-AV cost for a conference isn't one number — it's the sum of room size, presenter count, and whether remote attendees are part of the picture. The real risk isn't overspending, it's underbudgeting on sound coverage or presenter mics and finding out during the keynote. Describe your room and session plan accurately, get a quote built around the actual event, and book it as early as your date is set.
+We need the date and venue, the number of people, the start and end times, and the largest number of people speaking in one session. Add whether anyone joins remotely. Those details are enough to tell you which package fits and whether anything has to be added.

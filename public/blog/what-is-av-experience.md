@@ -18,47 +18,89 @@ ogImage: "/blog/images/what-is-av-experience/cover.jpg"
 draft: false
 ---
 
-# What Is an "AV Experience" — And What Should Be Included?
+# What Is an AV Experience? Your Event From a Guest's Seat
 
 ![a stage with a laptop and microphone in front of a crowd - EventGear PDX](/blog/images/what-is-av-experience/cover.jpg)
 
-> A clear breakdown of what "AV experience" actually means for an event: the equipment, the people, and the setup that make a presentation or gathering work.
+> An AV experience is what guests see and hear at your event. A walk through one evening from the back row, and what has to be arranged for each moment.
 
-An office manager booking a company all-hands, a couple planning a backyard ceremony, or a school staffer organizing an awards night will all eventually run into the phrase "AV experience" — in a vendor's pitch, a venue's listing, or a planning checklist. It sounds like a given, but it covers a wide range of actual setups, and what one vendor means by it can be very different from what another delivers.
+An AV experience is the part of an event that reaches people through sound and screens: how clearly they hear the speaker, how easily they read the slides, whether the music starts on time. Vendors use the phrase for anything from a rented speaker to an immersive light show. For a gathering of up to a hundred people it comes down to a few moments that guests notice.
 
-## What "AV" Actually Covers
+So take the guest's place. You are in the last row at a company evening for eighty people in a rented hall.
 
-AV stands for audio-visual: the sound system (speakers, subwoofers, microphones) and the visual display (projector, screen, or monitor) used to run a presentation, ceremony, or performance. A full AV experience also usually includes streaming support for remote attendees if part of the audience isn't in the room. The term gets used loosely, though — a venue might say it has "AV" and mean a single wall-mounted screen with no sound system or microphone at all.
+## 6:00 pm. You walk in
 
-## Why the Term Causes Confusion
+There is music, low enough to talk over. A slide with the company name is on the screen, so you know you are in the right room.
 
-The confusion isn't really about the gear — it's about what's included around it. Does "AV experience" mean you get a projector delivered to a table, or does it mean someone shows up, sets it up, tests it against the room's acoustics and lighting, and stays through the event in case a mic cuts out? Those are two completely different services, and pricing for each looks nothing alike. A wedding coordinator comparing quotes needs to know which one she's actually getting.
+*Behind it:* the equipment was set up and tested before the doors opened. Nobody is crawling under a table with a cable while guests hang up their coats.
 
-## What's at Stake if You Guess Wrong
+## 6:20 pm. The first sentence
 
-Assuming the broader service when you've only booked the narrower one is where events go sideways. A couple who rented a speaker expecting someone to handle feedback during vows finds themselves fighting with cables mid-ceremony. A presenter who assumed the venue's "AV" included a wireless lavalier discovers, ten minutes before go-time, that it's a wired handheld bolted to a podium. None of this is a failure of the equipment — it's a mismatch between what was assumed and what was actually included.
+The host says good evening, and you hear it without leaning forward. There is no squeal and no "Is this on?"
 
-## What a Full-Service AV Experience Actually Includes
+*Behind it:* a wireless microphone checked in this room, at this distance from the speakers. Somebody has a hand on the volume, because eighty people absorb and make far more noise than an empty hall.
 
-A complete AV experience means equipment matched to the room and audience size, delivery and setup before the event starts, a technician on site through the entire event to run sound levels and fix issues in real time, and teardown afterward. For a 60-person investor demo, that might mean a projector sized to the room, a wireless lav mic for the presenter, and a technician monitoring audio from the back. For a backyard wedding with no power run to the ceremony spot, it means a PA system, a mic for vows, and someone there to confirm sound reaches every guest before anyone walks down the aisle. The equipment matters, but the person managing it through the event is what actually prevents a dead mic or a dark screen from becoming the story of the day.
+## 6:35 pm. The slides
+
+A chart comes up. You can read the labels from the last row and you aren't looking around someone's head.
+
+*Behind it:* a screen sized by the distance to your chair and raised above seated height. The presenter's own laptop was connected and tested beforehand.
+
+## 6:50 pm. The video
+
+It plays, with sound. This is the moment that goes wrong most visibly, because a laptop can send a perfect picture while the audio keeps coming out of its own tiny speakers.
+
+*Behind it:* a separate audio connection and one full rehearsal of the clip.
+
+## 7:05 pm. A question from the floor
+
+A woman near the window asks something. You hear the question as well as the answer.
+
+*Behind it:* a second microphone and a person to carry it. Without them, the front row has a conversation and everyone else waits.
+
+## 7:10 pm. A colleague on Zoom
+
+She asks a follow-up from Seattle, and the whole room hears her. She heard the question from the window too.
+
+*Behind it:* the room's microphones feed the call directly, and the call plays through the main speakers.
+
+## 7:30 pm. It ends
+
+The music comes back up. You talk to people on the way out and nobody mentions the sound.
+
+*Behind it:* a technician who stayed all evening and then packed everything away.
+
+## Use the same walk-through for your event
+
+Write your program down the side of a page. Next to each item, note what the person in the last row should see and hear at that point. A wedding might have vows, two readings, a first song and toasts. A school evening might have forty names read aloud.
+
+The gaps show up quickly. "Two readings" means a microphone that can be handed over. "First song" means someone has to press play at the right second, and it shouldn't be the best man.
+
+That page is also the most useful thing you can send to an AV company. It says more than "we need a projector and a mic."
+
+## What we take care of
+
+EventGear PDX covers the right-hand column of that page for events around Portland: projection, sound, microphones and streaming, with a technician in the room from setup to the last guest. [See what our packages cover](/#services) and match them against your program.
+
+We don't provide decorative lighting, LED walls or DJs. If your idea of an AV experience depends on those, you'll need another company for that part.
 
 ## FAQ
 
-**Does "AV experience" always mean a technician is included?**
-No — some rental services are equipment-only, where you pick up or receive gear and run it yourself. A full-service AV experience specifically includes setup, testing, and a technician present for the event, not just the hardware.
+**What does AV experience mean?**
+What guests see and hear through the event's sound and screens. Some companies also use it for immersive installations with lighting and large video walls.
 
-**What's the minimum AV setup for a small presentation?**
-For a room under 30 people, a screen or projector and a basic speaker are often enough. Once the room gets larger or louder (more attendees, outdoor noise), you need a proper PA system and a wireless microphone so the presenter isn't tied to a podium.
+**What do guests notice most?**
+Speech they can't make out. People will put up with a plain screen for an hour, while a voice they have to strain for loses them within minutes.
 
-**Can a venue's existing AV be used alongside rented equipment?**
-Often yes — a venue with a screen but no sound system, for example, just needs audio added. Check with the venue first, though, since some have exclusive in-house AV vendors or charge outside-vendor fees.
+**Does a small event need a technician?**
+Someone has to adjust the volume, swap a battery and start the video. If that is a guest or the host, they miss the event. All our bookings include a technician.
 
-**How far in advance should AV be booked for an event?**
-As early as possible once the date and headcount are set. Equipment and technician availability depend on the schedule, and last-minute requests limit what's still available.
+**How do I plan AV for a wedding or private party?**
+List the moments when everyone should be listening or watching: vows, toasts, a slideshow. Each one needs a microphone or a screen and a person who knows the cue.
 
-**What happens if equipment fails during the event?**
-With a technician on site for the full event, issues like a dropped wireless signal or audio feedback get addressed immediately rather than derailing the program.
+**When should I arrange it?**
+Once you have a date and a draft program. Availability depends on our schedule, and the program can still change after you book.
 
-## The Bottom Line
+## One last test
 
-"AV experience" isn't one standard thing — it ranges from a single rented screen to a fully staffed setup with sound, visuals, streaming, and a technician present start to finish. Before booking anything, ask exactly what's included: the gear, the setup, and whether someone stays through the event. That one question determines whether your presentation or ceremony runs smoothly or depends on you troubleshooting a mic stand mid-event.
+On the day, before anyone arrives, sit in the last row for a minute while someone reads the welcome aloud. If you would be happy to spend the evening in that chair, you're ready.

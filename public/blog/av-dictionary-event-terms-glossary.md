@@ -18,55 +18,95 @@ ogImage: "/blog/images/av-dictionary-event-terms-glossary/cover.jpg"
 draft: false
 ---
 
-# AV Dictionary: The Equipment Terms You'll Actually Hear When Planning an Event
+# AV Dictionary: 24 Terms You'll See in an Event Quote
 
 ![Black usb cable on a bright yellow background - EventGear PDX](/blog/images/av-dictionary-event-terms-glossary/cover.jpg)
 
-> A plain-language glossary of the AV terms that show up in rental quotes and equipment specs — lumens, throw ratio, dB, XLR, gain, and more — explained for event organizers, not technicians.
+> Plain definitions of the AV terms used in rental quotes and venue spec sheets, from lumens and throw ratio to gain, XLR and strike.
 
-You're planning an all-hands, a wedding ceremony, or a parent night, and someone sends over an AV quote or a venue spec sheet. It's full of words like "throw ratio," "gain before feedback," and "lumens," and none of it means anything to you. You're not an AV technician — you shouldn't have to be one to book the right equipment for your event.
+A quote arrives with "3,500 lm, 1.5:1 throw, 2x powered tops, 4 ch wireless, strike included." You organize the staff meeting; you didn't sign up to learn a trade. This AV dictionary covers the terms you are likely to meet, with a note on what each one changes for your event.
 
-## Why Jargon Causes Real Planning Problems
+If you only have a minute, read **lumens**, **channel** and **strike**. Those three affect the price and the result more than the rest.
 
-The trouble isn't that these words sound technical. It's that they describe real differences in how equipment performs in your specific room. A projector rated at 2,500 lumens works fine in a dim conference room but washes out completely under gymnasium lights. A wireless mic described as "handheld" behaves differently on stage than the "lavalier" your presenter actually needs clipped to a lapel. If you don't know which term applies to your situation, you can't tell a good recommendation from a wrong one.
+## Picture
 
-## What It Costs You to Guess Wrong
+**Lumens (lm).** How much light a projector puts out. Daylight is the competition: a room with closed blinds needs far fewer lumens than one with a wall of windows. Compare figures marked "ANSI lumens," since some consumer projectors advertise inflated numbers.
 
-Guessing leads to predictable failures: a screen that's too dim for the back row, a microphone that feeds back the moment someone raises their voice, a PA sized for a living room trying to cover a tent full of 80 guests. These aren't rare mishaps — they're the direct result of matching the wrong spec to the wrong space, and they usually surface mid-event, when there's no time left to fix them.
+**Throw distance.** The distance from the projector to the screen.
 
-## A Working AV Dictionary: Terms That Actually Matter
+**Throw ratio.** Throw distance divided by the width of the image. A 100-inch widescreen is about 7.3 feet wide, so a projector with a 1.5:1 ratio sits about 11 feet away. In a small room, look for a lower number.
 
-Here's what the common terms mean in practical terms:
+**Short-throw projector.** One that fills the screen from a few feet away. Useful when there is no space for a table in the middle of the seating.
 
-- **Lumens** — a projector's brightness. Higher numbers hold up better against windows and room lighting.
-- **Throw ratio** — how far the projector needs to sit from the screen to fill it. Determines whether it can go on a back table or needs a short-throw mount.
-- **Aspect ratio** — the screen's shape, usually 16:9 (widescreen) or 4:3 (older, boxier). Mismatched slides get cropped or letterboxed.
-- **dB SPL** — how loud a sound system can get. A PA rated for a 30-person meeting room won't cover an outdoor ceremony.
-- **Gain before feedback** — how much a microphone can be turned up before it squeals. Lower headroom means careful mic placement matters more.
-- **Frequency response** — the range of pitches a speaker reproduces, written as a range in Hz. Wider range matters for music, less so for spoken word.
-- **XLR / lavalier / handheld** — connector and microphone types. A lavalier clips to clothing for hands-free speaking; a handheld suits an MC moving around.
+**Aspect ratio.** The shape of the image. Current slides are normally 16:9; older decks are 4:3 and will show black bars at the sides of a widescreen.
 
-## Using These Terms When You Call a Rental Company
+**Resolution.** The number of pixels. 1080p is enough for slides and video in a room of this size. Small spreadsheet text gains from more.
 
-You don't need to memorize this list to get it right — you need to describe your event honestly and let the terms translate for you. Tell a rental company the room size, whether it's indoors or outdoors, how many people will hear the sound, and whether speakers move around or stay at a podium. A good AV provider converts that into lumens, dB, and mic type on your behalf, and tests the match before the event, not during it. That's the actual value of knowing the vocabulary: not sounding technical, but asking the right questions before you commit to equipment.
+**Keystone correction.** A setting that squares up an image projected at an angle. It costs some sharpness, so it is better to position the projector straight.
+
+**Confidence monitor.** A screen facing the presenter, so they can see the current slide without turning round.
+
+## Sound
+
+**PA system.** Speakers, amplification and a mixer, used to make speech or music loud enough for a group.
+
+**Powered speaker.** A speaker with its amplifier built in. In quotes it may appear as "powered top."
+
+**Subwoofer.** A speaker for low frequencies. It matters for dance music and adds almost nothing to speech.
+
+**Mixer.** The box where every microphone and music source gets its own level control.
+
+**Channel.** One input on the mixer or one wireless microphone signal. "4 ch wireless" means four microphones can be live at the same time.
+
+**dB SPL.** Loudness as measured at a given distance. Outdoors, it falls by about 6 dB every time you double the distance from the speaker, which explains why the back of a lawn is so quiet.
+
+**Gain.** How much a microphone signal is boosted when it enters the mixer.
+
+**Feedback.** The squeal that happens when a microphone picks up its own sound from a speaker. Moving the speakers in front of the microphones usually cures it.
+
+## Microphones and connections
+
+**Handheld.** A microphone you hold. Good for toasts and questions.
+
+**Lavalier (lav, lapel mic).** A small microphone clipped to clothing, with a transmitter pack on the belt. Tell presenters in advance: a dress with no waistband gives the pack nowhere to go.
+
+**XLR.** The round three-pin connector on professional microphone cables. If a venue says its sound system "takes XLR," an outside microphone receiver can probably be plugged into it.
+
+**HDMI and USB-C.** The two ports most laptops use for video. Tell your AV company which one your presenter has.
+
+## Logistics
+
+**Load-in.** Bringing equipment into the venue. Stairs, lifts and locked doors make it longer.
+
+**Soundcheck.** Testing each microphone and source in the room before guests arrive.
+
+**Strike.** Taking everything down and removing it afterwards. If a quote doesn't mention it, ask who does it.
+
+**Hybrid.** An event with people in the room and people joining by video call. It needs cameras and a separate audio feed into the call.
+
+## Turning a room into a specification
+
+You can skip the vocabulary altogether and describe the event:
+
+- "Sixty people, windows down one side, slides with small charts" tells us the lumens and screen size.
+- "Three panelists, a moderator and questions from the floor" is five channels.
+- "Backyard, eighty guests, readings and toasts" means a PA suited to outdoor speech and two or three microphones.
+
+That is how we prefer to work. [Describe your event](/#contact) in your own words and we'll reply with a setup you can read without this page. We serve the Portland area for events of up to about 100 people, and a technician delivers the equipment, sets it up and stays until strike.
 
 ## FAQ
 
-**Do I need to know these terms before I get a quote?**
-No. Describe your room, guest count, and event type, and a rental company should translate that into the right equipment specs for you. Knowing the terms just helps you evaluate what they recommend.
+**Do I need to know AV terms to get a quote?**
+No. The room, the number of guests and the program are enough. The terms help when you want to compare two quotes line by line.
 
-**What's the difference between a lavalier and a handheld microphone?**
-A lavalier clips to clothing and frees up the speaker's hands, which works well for presentations or officiants. A handheld suits someone who moves around or passes the mic to guests, like at a wedding toast.
+**How many lumens do I need?**
+It depends on how dark you can make the room. Around 2,500 to 3,000 is workable with the blinds closed; a bright room can need 4,000 or more. Direct sun beats any portable projector.
 
-**Why does throw ratio matter if the projector is bright enough?**
-Brightness and distance are separate problems. A projector can be plenty bright but still produce an image too small or too large if it's not positioned at the distance its throw ratio requires.
+**What does "4 channels" mean in a microphone quote?**
+Four microphones can be used at once. Compare that with the largest number of people speaking in one session, including questions from the audience.
 
-**Can a PA system that's fine for a conference room handle an outdoor wedding?**
-Usually not. Outdoor spaces lack walls to contain sound and often have background noise, so they need higher dB output and often a subwoofer that an indoor-rated system won't provide.
+**Lavalier or handheld: which should I choose?**
+Choose a lavalier for one presenter who needs both hands. Choose a handheld when the microphone will pass between people.
 
-**Why did my microphone feedback at a previous event?**
-Feedback usually happens when a mic's gain is pushed past its headroom, often because the speaker is too close to a loudspeaker. Proper placement and a technician monitoring levels during the event prevents it.
-
-## The Bottom Line
-
-AV terminology exists to describe real performance differences, not to make quotes harder to read. You don't need to become fluent in it — you need to describe your event accurately and expect whoever supplies the equipment to match specs to your room, test it beforehand, and have someone on site who understands exactly what every one of these terms means in practice.
+**Does an outdoor ceremony need a subwoofer?**
+For vows and readings, no. For dancing afterwards, it helps.
