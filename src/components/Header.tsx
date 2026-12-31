@@ -1,7 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import ThemeToggle from "./ThemeToggle";
+import { useState } from "react";
 import Logo from "./Logo";
 import Link from "next/link";
 
@@ -16,9 +15,6 @@ const navItems = [
 
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
-
-    const [mounted, setMounted] = useState(false);
-    useEffect(() => setMounted(true), []);
 
   return (
     <>
@@ -41,12 +37,15 @@ const Header = () => {
                 className={`w-5 h-0.5 bg-foreground transition-transform ${menuOpen ? "-rotate-45 -translate-y-2" : ""}`}
               />
             </button>
-            <Logo className="text-foreground" />
+            <Logo
+              className="text-foreground"
+              textClassName="md:hidden lg:block"
+            />
           </div>
 
           {/* Desktop nav */}
           <nav className="flex items-center gap-6 lg:gap-8">
-            <div className="hidden md:flex items-center gap-8">
+            <div className="hidden md:flex items-center gap-6 lg:gap-8">
               {navItems.map((item) => (
                 <a
                   key={item.label}
@@ -57,18 +56,15 @@ const Header = () => {
                 </a>
               ))}
             </div>
-            <div className="flex items-center gap-4 sm:gap-8">
-              {mounted ? <ThemeToggle /> : <span className="w-10 h-10" aria-hidden />}
-              <Link
-                href="/#pricing"
-                className="bg-accent-gradient text-accent-foreground text-sm font-semibold px-5 py-2.5 rounded-lg hover:opacity-90 transition-opacity"
-              >
-                Book
-                <span className="hidden sm:inline md:hidden lg:inline">
-                  {" "}Equipment
-                </span>
-              </Link>
-            </div>
+            <Link
+              href="/#pricing"
+              className="bg-accent-gradient text-accent-foreground text-sm font-semibold px-5 py-2.5 rounded-lg hover:opacity-90 transition-opacity"
+            >
+              Book
+              <span className="hidden min-[480px]:inline">
+                {" "}Equipment
+              </span>
+            </Link>
           </nav>
         </div>
       </header>

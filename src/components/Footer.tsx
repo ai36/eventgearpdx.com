@@ -1,6 +1,7 @@
 import { Developer } from "./developer/Developer";
 import { PrivacySettingsButton } from "@/app/analytics";
 import Logo from "./Logo";
+import ThemeToggle from "./ThemeToggle";
 import Link from "next/link";
 
 const navItems = [
@@ -15,13 +16,17 @@ const Footer = () => {
     <>
       <footer className="py-12 bg-primary text-primary-foreground dark:bg-black/40 dark:text-muted-foreground">
         <div className="container mx-auto px-6">
-          <div className="flex flex-col md:flex-row justify-between items-start gap-8">
-            <div>
+          <div className="flex flex-col md:flex-row justify-between items-center gap-8 text-center md:text-left">
+            <div className="flex flex-col items-center md:items-start">
               <Logo />
               <p className="text-primary-foreground/60 text-sm mt-2 max-w-xs dark:text-muted-foreground/60">
                 Presentation equipment rental with full-service support in
                 Portland, OR and Vancouver, WA.
               </p>
+              <div className="mt-6 flex flex-col items-center gap-3 md:items-start">
+                <PrivacySettingsButton className="cursor-pointer text-sm text-primary-foreground/60 hover:text-primary-foreground transition-colors dark:text-muted-foreground/60 hover:dark:text-muted-foreground/40" />
+                <ThemeToggle />
+              </div>
             </div>
             <div className="flex gap-12 text-sm">
               <div>
@@ -50,7 +55,6 @@ const Footer = () => {
             </div>
           </div>
           <div className="border-t border-primary-foreground/10 dark:border-muted-foreground/20 mt-10 pt-6 text-center text-xs text-primary-foreground/40 dark:text-muted-foreground/40">
-            <PrivacySettingsButton className="mb-3 cursor-pointer text-sm text-primary-foreground/60 hover:text-primary-foreground transition-colors dark:text-muted-foreground/60 hover:dark:text-muted-foreground/40" />
             <p>
               © {new Date().getFullYear()} Event Gear PDX. All rights reserved
             </p>
