@@ -65,7 +65,7 @@ const Header = () => {
               >
                 Book
                 <span className="hidden sm:inline md:hidden lg:inline">
-                  Equipment
+                  {" "}Equipment
                 </span>
               </Link>
             </div>
@@ -113,6 +113,13 @@ const Header = () => {
             {item.label}
           </a>
         ))}
+        <Link
+          href="/#pricing"
+          onClick={() => setMenuOpen(false)}
+          className="mt-6 bg-accent-gradient text-accent-foreground text-base font-semibold px-8 py-3 rounded-lg hover:opacity-90 transition-opacity"
+        >
+          Book Equipment
+        </Link>
       </nav>
     </>
   );

@@ -1,4 +1,5 @@
 import { Developer } from "./developer/Developer";
+import { PrivacySettingsButton } from "@/app/analytics";
 import Logo from "./Logo";
 import Link from "next/link";
 
@@ -49,7 +50,10 @@ const Footer = () => {
             </div>
           </div>
           <div className="border-t border-primary-foreground/10 dark:border-muted-foreground/20 mt-10 pt-6 text-center text-xs text-primary-foreground/40 dark:text-muted-foreground/40">
-            © {new Date().getFullYear()} Event Gear PDX. All rights reserved
+            <PrivacySettingsButton className="mb-3 cursor-pointer text-sm text-primary-foreground/60 hover:text-primary-foreground transition-colors dark:text-muted-foreground/60 hover:dark:text-muted-foreground/40" />
+            <p>
+              © {new Date().getFullYear()} Event Gear PDX. All rights reserved
+            </p>
           </div>
         </div>
       </footer>
