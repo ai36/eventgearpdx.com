@@ -90,7 +90,9 @@ const Pricing = () => {
               >
                 {plan.description}
               </p>
-              <ul className="space-y-3 flex-1">
+              <ul
+                className={`space-y-3 flex-1 ${index === 2 ? "" : "mb-8 md:mb-0"}`}
+              >
                 {plan.features.map((f) => (
                   <li key={f} className="flex items-start gap-2 text-sm">
                     <span className="text-accent mt-0.5">✓</span>
