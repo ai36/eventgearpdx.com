@@ -18,49 +18,83 @@ ogImage: "/blog/images/av-meaning-explained/cover.jpg"
 draft: false
 ---
 
-# What Does A/V Mean? A Plain-English Guide for Event Planners
+# A/V Meaning in a Venue Contract: 9 Phrases Decoded
 
 ![black and green audio mixer - EventGear PDX](/blog/images/av-meaning-explained/cover.jpg)
 
-> A/V stands for audio/visual — but the term covers more than most people expect. Here's what it actually includes and why it matters when you're planning an event.
+> A/V means audiovisual. In a venue contract it can also mean fees, limits and missing microphones. Nine common phrases and the question to ask about each.
 
-You're booking a venue, writing an event budget, or reading a vendor contract, and the term "A/V" keeps showing up. Maybe the venue says "A/V not included," or a coordinator asks if you're bringing your own A/V. You have a general sense it means sound and screens, but you're not sure where the line is drawn — and that uncertainty matters once you're the one responsible for a room full of people actually hearing and seeing what's supposed to happen.
+A/V is short for audiovisual: the sound and picture equipment at an event. "AV" and "A/V" mean the same thing.
 
-## So What Does A/V Actually Mean?
+The abbreviation is easy. The sentence around it in a rental contract is where money goes missing. These are nine phrases you may find in a venue agreement or an email from its coordinator, with a plain reading and a question to send back.
 
-A/V is shorthand for "audio/visual" — anything that lets people hear or see content during an event. That's a wide net. It covers microphones and speakers, projectors and screens, laptops and video cables, and increasingly the cameras and streaming gear used to pipe a meeting to remote attendees on Zoom or Teams. If a piece of equipment exists to carry sound or image from one person to a room (or beyond it), it falls under A/V.
+## Phrases about what you get
 
-## The Term Is Vague by Design — and That's the Problem
+**"A/V included."** There is some equipment in the room. It could be a projector and four microphones, or a television on a bracket.
+*Ask:* "Could you send me the list, with the screen size and number of microphones?"
 
-Because "A/V" is such a broad label, two people can use it and mean completely different things. A venue that says it provides "basic A/V" might mean a projector and nothing else — no microphone, no speakers, no technician to run any of it. A client who asks a venue for "A/V" might assume that includes wireless mics for a panel discussion, when it doesn't. The word itself promises nothing specific; it just signals that *some* audio or visual equipment exists somewhere in the plan.
+**"Basic A/V."** Usually the minimum the venue owns. Each venue sets its own definition, so assume there is no microphone until you see one on paper.
+*Ask:* "Does basic include a microphone and speakers that reach the last row?"
 
-## Why the Ambiguity Costs You Later
+**"House sound."** Speakers built into the building. They may have been installed for background music, and speech through them can be hard to follow.
+*Ask:* "Can we connect a microphone, and can I hear it during my visit?"
 
-This gap shows up at the worst possible time — usually the morning of the event, when someone discovers the "A/V" the venue promised is a wall-mounted TV with no HDMI cable, or a conference room speakerphone that can't fill a room of 60 people. A board presentation with no working microphone, a wedding toast nobody in the back row can hear, a hybrid meeting where remote attendees see a frozen screen — all of these trace back to one side assuming "A/V" meant more than it did.
+**"A/V not included."** The simplest of the nine. You bring everything, or hire someone who does.
+*Ask:* "What time can our supplier get in, and where are the sockets?"
 
-## How to Use the Term So It Actually Protects You
+## Phrases about who may do the work
 
-The fix is simple: never leave "A/V" undefined in a booking conversation. Ask for an itemized list — how many microphones, what kind (handheld, lavalier, podium), what size screen, whether a technician will be present, and whether streaming to remote attendees is included. Once you have that list, you can compare what a venue offers against what your event actually needs and rent the gap separately.
+**"Exclusive in-house A/V provider."** Only the venue's contractor may supply equipment. You can't bring another company, whatever its price.
+*Ask:* "Could I see their price list before I sign?"
 
-This is exactly the gap EventGear PDX fills for Portland-area events: when a venue's "A/V" turns out to be a screen and nothing else, we bring the wireless microphones, PA system, and a technician who stays for the whole event — rather than leaving you to discover the shortfall on event day.
+**"Preferred vendor."** Softer than exclusive. You can normally choose someone else, though a fee may apply.
+*Ask:* "Is preferred the same as required?"
+
+**"A/V technician available on request."** Nobody is assigned to your event. It also suggests the technician costs extra.
+*Ask:* "What is the hourly rate, and will the person stay in the room?"
+
+## Phrases about extra money
+
+**"Outside vendor fee."** A charge for bringing your own supplier. It may be a flat sum or a percentage.
+*Ask:* "How much is it, and does it apply if we only bring microphones?"
+
+**"Patch fee."** A charge for plugging outside equipment into the house sound system. An outside company with its own speakers may not need to connect at all.
+*Ask:* "Does the fee apply if we use our own speakers?"
+
+## An email you can copy
+
+Before we sign, could you confirm the following in writing?
+
+- The A/V equipment included in our room, with the screen size and number of microphones.
+- Whether we may bring an outside A/V company, and any fee.
+- Whether a technician stays during the event, and the cost.
+- The time from which the room is free for setup.
+
+Four answers, and the word A/V stops being a surprise in the final invoice.
+
+## When the answer is "a screen and nothing else"
+
+That is a workable starting point. Keep the screen if people at the back can read it, and bring in the sound. EventGear PDX does this around Portland for events of up to about 100 people: we bring what the room lacks, set it up, and a technician stays until the end.
+
+If you have a contract in front of you and one line of it is unclear, [send us the wording](/#contact) with your guest count. We'll tell you what equipment you would still need.
 
 ## FAQ
 
-**Is A/V the same as "audio-visual equipment"?**
-Yes — A/V is simply the abbreviation for audio-visual, referring to any equipment used for sound or image during a presentation, meeting, or event.
+**What does A/V stand for?**
+Audiovisual, or audio and visual. It covers microphones, speakers, projectors, screens and the equipment that connects them.
 
-**What's the difference between A/V and AV production?**
-"A/V" usually refers to the equipment itself — mics, speakers, projectors. "AV production" or "event production" often implies a larger scope, including design elements like lighting or staging, which is outside what equipment rental alone covers.
+**Is there a difference between AV and A/V?**
+No. Both spellings are in common use and mean the same thing.
 
-**Does A/V include live streaming?**
-Increasingly yes. Streaming a meeting or ceremony to remote attendees on Zoom or Teams requires a camera, audio feed, and often a dedicated technician — all considered part of modern A/V support.
+**Does A/V include lighting?**
+In some venue contracts it does, because one contractor supplies both. Many AV rental companies, ours included, don't provide stage or decorative lighting.
 
-**My venue says it has "in-house A/V" — do I still need to rent anything?**
-Maybe. Ask exactly what's included and whether a technician operates it during your event. If the venue only provides a screen or a fixed speaker, you'll likely still need microphones or a proper PA system for a group larger than a handful of people.
+**Does A/V include streaming to Zoom or Teams?**
+Only if the contract says so. Streaming needs a camera and a feed from the room's microphones, and venues tend to list it separately.
 
-**Why does a venue sometimes charge an outside-vendor fee for A/V?**
-Some venues have exclusive in-house A/V contracts and charge a fee if you bring your own equipment or technician. Always confirm this with the venue before booking outside gear.
+**What is the difference between A/V rental and A/V production?**
+Rental covers the equipment and, with a full-service company, the people who run it. Production usually adds stage design, lighting and show direction for larger events.
 
-## The Bottom Line
+## Read the cancellation line too
 
-"A/V" is a useful shorthand, but it's not a specification. Treat it as a placeholder until someone — a venue, a vendor, you — writes down exactly what equipment and support it includes. That one clarifying question, asked early, is what separates an event that runs smoothly from one where the microphone doesn't work five minutes before the first speaker walks up.
+If the venue's own A/V contractor is part of the deal, check whether its deadline for changes matches the venue's. They are often two separate agreements, and the second one is easy to overlook.

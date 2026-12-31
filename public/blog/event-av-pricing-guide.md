@@ -18,47 +18,81 @@ ogImage: "/blog/images/event-av-pricing-guide/cover.jpg"
 draft: false
 ---
 
-# Event AV Pricing: What It Actually Costs and Why Quotes Vary So Much
+# Event AV Pricing: What 6 Common Events Cost to Equip
 
 ![black flat screen tv turned on on white table - EventGear PDX](/blog/images/event-av-pricing-guide/cover.jpg)
 
-> A practical breakdown of how event AV pricing works, what drives the cost up or down, and how to compare quotes that look nothing alike.
+> Event AV pricing worked through for six real-life occasions, from an office training to a backyard wedding, with our package prices and what adds to them.
 
-You've got a date set, a venue picked, and a rough guest count. Now you need a projector, a sound system, or a couple of wireless microphones, and you're asking vendors for quotes. One comes back at $300. Another comes back at $1,200 for what sounds like the same equipment. Neither quote explains itself in a way that makes the difference obvious, and you're left guessing whether one vendor is overcharging or the other is leaving something out.
+Price lists are written by package. People plan by occasion. Below are six events of up to 100 people, the package each one would normally need from us, and the details that would change the figure.
 
-## Why AV Quotes Look So Different for the Same Request
+Every price includes delivery, setup, pickup and a technician who stays for the event. The packages themselves are compared in our [pricing section](/#pricing).
 
-A quote built around just the hardware will always look cheaper than one that includes setup, testing, and a technician on site. Some rental companies price a speaker or projector as a standalone item and let you figure out cables, stands, and operation yourself. Others build the labor and support into the number from the start. When you're comparing two numbers, you're often comparing two different services, not two prices for the same thing.
+## 1. Two-hour training for 20 people in your office
 
-## What Actually Drives the Cost Up or Down
+**Basic, $159.** You get a projector, a screen and a technician for up to four hours. Twenty people in a quiet, carpeted room can hear a trainer without a microphone.
 
-Guest count matters less than room size and layout. A PA system for 40 people in a long, narrow hall costs more to get right than one for 80 people in a square room, because coverage and speaker placement are harder. Outdoor events usually cost more than indoor ones — wind and open air eat sound, so you need more power and often a generator. Multiple microphones, a hybrid streaming setup, or a screen large enough to read from the back row all add to the total. Rental duration plays in too: a few hours costs less than an all-day setup with a rehearsal window built in.
+*What changes it:* a hard floor, a noisy ventilation system or a soft-spoken trainer. Any of those is a reason to take Standard, which adds sound and a wireless microphone.
 
-## The Real Risk of Choosing on Price Alone
+## 2. All-hands for 70 in an open-plan office
 
-The cheapest quote often doesn't include delivery, pickup, or anyone staying to run the equipment. If a speaker cuts out mid-ceremony or a projector bulb won't connect to a laptop, a self-pickup rental leaves you troubleshooting it yourself in front of your guests. That's not a hypothetical — it's the single most common reason events with AV go wrong. The cost of that failure isn't measured in dollars saved on the rental; it's measured in a ceremony nobody could hear or a presentation that never made it to the screen.
+**Standard, $259.** Seventy people need a sound system even if the meeting lasts an hour. The package covers up to eight hours and comes with one wireless microphone.
 
-## What a Full-Service Quote Should Actually Cover
+*What changes it:* a second microphone for staff questions, or colleagues joining on Teams. Both are quoted on top.
 
-A complete AV quote should include delivery, setup, a test run before your event starts, a technician present for the duration, and teardown afterward. That's the model we use at EventGear PDX: every booking includes a technician on site from setup through strike, so you're never the one responsible for solving a technical problem during your own event. Rental length is flexible, from a few hours to multiple days, and pricing scales with what the room and the event actually need — not a flat per-head rate that ignores your venue.
+## 3. Backyard wedding for 80
+
+**Standard, $259, plus microphones.** The ceremony, dinner and toasts usually fit inside eight hours. One wireless microphone is included. Most couples will want another, so that the officiant and the people giving readings aren't sharing.
+
+*What changes it:* distance from the house to the ceremony spot, because power has to reach it. If the party runs past eight hours, you move to the hourly rate.
+
+## 4. School awards night for 100
+
+**Standard, $259.** Sound and a microphone do most of the work here. The projector is there for the slideshow of the year.
+
+*What changes it:* a gym instead of a classroom wing. Big, hard-surfaced rooms may take additional speakers.
+
+## 5. Backyard movie night for a birthday
+
+**Standard, $259.** A film needs sound, and Basic doesn't include it. Plan to start after sunset, since no portable projector competes with daylight.
+
+*What changes it:* very little. It is one of the simplest setups on this page.
+
+## 6. Full-day workshop, 8:00 to 18:00
+
+**Pro, $300.** Ten hours at $30 an hour. The minimum is nine hours, or $270, and the package allows up to twelve hours a day.
+
+*What changes it:* several presenters talking at once, or a second room running in parallel.
+
+## Choosing between packages when you're on the border
+
+**Four hours or five?** Basic stops at four. A half-day event with a long lunch can cross that line, so count from the first guest activity to the last.
+
+**Eight hours or nine?** Standard at eight hours is $259 and Pro at nine is $270. The difference is $11, so there is no reason to squeeze the program to stay under eight.
+
+**No slides at all?** The packages are built around a projector. If you only need sound for a memorial or a reading, tell us and ask for a quote for that.
+
+## Outdoor events
+
+Being outside doesn't change the package price by itself. It changes the list: sound fades faster without walls, so a lawn may need more speakers than a room with the same number of guests. Have a covered fallback too, as electrical equipment can't be left in the rain.
 
 ## FAQ
 
-**Why do two AV companies quote such different prices for the same event?**
-Most of the difference comes from what's included. A bare equipment quote skips delivery, setup, and on-site support, while a full-service quote bundles all of it plus a technician for the event. Always ask exactly what's covered before comparing numbers.
+**What is the cheapest way to equip a small event?**
+Our Basic package at $159 covers a projector, a screen and a technician for up to four hours. It has no sound, so it works for small groups in quiet rooms.
 
-**Does outdoor AV cost more than indoor?**
-Usually, yes. Outdoor sound needs more power to overcome wind and open air, and setups often require weather protection or a generator, both of which add to the cost.
+**Is there a charge per guest?**
+No. Packages are priced by the length of the event and what is included. Guest numbers matter because they affect how much sound and how large a screen you need.
 
-**Is it cheaper to rent just the equipment and set it up myself?**
-It can look cheaper upfront, but you take on the risk of connection problems, feedback, or a failure with no one there to fix it. For anything with a live audience, that risk usually outweighs the savings.
+**What costs extra?**
+Additional microphones, extra speakers, a second room and streaming. We quote these once we know the event.
 
-**How far in advance should I get a quote?**
-As early as you can, especially for weekend dates in spring and summer when inventory and technicians book up fastest. An early quote also gives you time to adjust if your room or guest count changes.
+**Is a two-day event charged twice?**
+It depends on the hours and on whether the equipment can stay in place overnight. Send us the schedule for both days and we'll quote it.
 
-**Does rental length change the price much?**
-Yes. A half-day event costs less than one with an early-morning setup and a late-night teardown, since labor time is part of what you're paying for, not just equipment time.
+**Can I get a lower price without the technician?**
+No. A technician is part of every booking.
 
-## The Bottom Line
+## If your event isn't on the list
 
-AV pricing varies because the service behind the number varies. A quote that includes delivery, setup, testing, and a technician for your whole event costs more than a bare equipment rental, but it's solving a different problem: making sure your sound and video actually work when your guests are in the room. Ask any vendor exactly what's included before comparing price, and get your quote early if your event falls on a busy weekend.
+Find the one closest to it by length and by whether people need a microphone. Those two answers pick the package. Then send us the date, the place and anything unusual about the space, and we'll confirm the figure.

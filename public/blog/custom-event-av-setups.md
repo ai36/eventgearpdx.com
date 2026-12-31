@@ -18,51 +18,75 @@ ogImage: "/blog/images/custom-event-av-setups/cover.jpg"
 draft: false
 ---
 
-# Custom Event AV Setups: Why Standard Packages Don't Fit Every Space
+# AV for Backyards, Warehouses and Other Awkward Event Spaces
 
 ![person playing the audio controller - EventGear PDX](/blog/images/custom-event-av-setups/cover.jpg)
 
-> When a venue doesn't match a standard AV package, a custom setup solves problems standard gear can't. Here's what goes into planning one and why it matters.
+> How a custom event AV setup is planned for spaces with no equipment: backyards, warehouses, school cafeterias. What to measure and what to ask about power.
 
-An office manager booking an all-hands in a converted warehouse space. A couple getting married in a backyard with a sloped lawn and no outlets near the arbor. A school planning an awards night in a cafeteria with cinderblock walls and terrible acoustics. None of these spaces were built for AV, and none of them match the "one projector, one speaker, one mic" package that works fine in a standard conference room.
+You picked the space because it was free, or beautiful, or already yours. It might be the warehouse behind the office or your parents' lawn. Then somebody asked where the screen would go, and it turned out there is one socket and it belongs to the fridge.
 
-## Why a Standard Package Often Doesn't Fit
+Places like these can host a good event for up to a hundred people. They need a setup planned around the building or the garden, and the planning starts with a few measurements you can take yourself.
 
-Most AV problems aren't about equipment quality — they're about mismatch. A single speaker that sounds fine in a 30-person meeting room disappears in a backyard with open air pulling sound away from the audience. A projector bright enough for a dim office washes out completely under afternoon sun at an outdoor ceremony. A wireless mic kit built for one presenter doesn't cover a wedding that needs a lapel mic for the officiant, a handheld for toasts, and a separate feed for ceremony music.
+## Backyard or lawn
 
-## Layout and Power Are the Real Constraints
+Sound is the first problem. With no walls or ceiling to reflect it, a voice that fills a living room fades within a few rows. Two smaller speakers placed closer to the guests generally work better than one loud one at the front, which deafens the first row before it reaches the last.
 
-The bigger issue is often logistics, not gear. Where is the nearest outlet, and is it on the same circuit as the kitchen's refrigerators? Is there a sightline obstruction between the screen and half the seating? Does the space have one room or three, and do all three need audio at once? A generic quote based on headcount alone skips these questions entirely, which is exactly how an organizer ends up with a projector that can't reach the back wall or a mic that cuts out every time someone opens a walk-in cooler.
+Wind across a microphone makes a low rumble. Foam covers help, and so does putting the officiant with their back to the breeze.
 
-## What Happens When the Setup Doesn't Match the Space
+Slides and video have to wait for dusk. If you want a slideshow at a summer wedding, schedule it after sunset or move it into a tent with sides.
 
-A mismatched setup doesn't usually fail quietly. It fails in front of the audience — a presenter repeating themselves because the back row can't hear, a slideshow nobody can read past the third row, a ceremony where guests strain to catch the vows. Fixing it mid-event means lost time, a distracted audience, and in some cases just giving up and raising your voice for the rest of the night. None of that is recoverable once the event has started.
+## Warehouse or workshop
 
-## Building the Setup Around the Space, Not the Other Way Around
+Concrete and metal throw sound around, so speech turns to mush long before it is too quiet. Turning it up makes that worse. What helps is aiming the speakers at the people and away from the back wall, keeping the seating close together, and using a microphone held near the mouth.
 
-A custom setup starts with the actual room or site, not a catalog package. That means walking through (or reviewing photos and measurements of) the space to figure out screen size and projector throw distance, how many speaker zones are needed and where they go, how many microphones and what kind — lavalier for someone moving around, handheld for toasts and remarks, a podium mic for a fixed speaker — and where power needs to come from if there's no accessible outlet near the setup location.
+Look at the roof as well. Skylights can put a stripe of sun across the screen at two in the afternoon. Visit the space at the hour your event will take place.
 
-## Matching Equipment to the Actual Event
+## School cafeteria or community hall
 
-From there, the equipment gets selected to match: a brighter projector and matte screen for daylight ceremonies, powered subwoofers for a backyard reception where sound has nowhere to bounce off walls, a second audio zone for a cocktail hour happening while the main room sets up. For hybrid events, that can include a camera and streaming setup so remote attendees aren't an afterthought. Every booking includes delivery, setup, testing before guests arrive, and a technician on site for the full event to handle anything that comes up — not a drop-off.
+These rooms combine hard floors with noisy equipment. Find out whether the kitchen's fans and coolers can be switched off during speeches. A lectern microphone is easy for a string of presenters who have never used one, since nobody has to hold it or clip it on.
+
+## Your own shop, studio or restaurant
+
+The room is usually small enough for one speaker and one microphone, and the layout is the hard part. Decide where people will stand or sit before you decide where the screen goes. A screen behind the bar is no use if half the guests are around the corner.
+
+## Power
+
+Look for sockets, then find out which of them share a breaker. A standard US 15-amp circuit supplies 1,800 watts at most, and a coffee urn alone can take 1,500. Put the projector and sound on a different circuit from anything that heats or cools.
+
+If the nearest socket is far from where the speaker will stand, say so when you ask for a quote. Outdoors with no power at all, the source has to be agreed before the booking is confirmed.
+
+## What to send us
+
+Five things let us plan most spaces without guesswork:
+
+1. The length and width of the area where people will sit.
+2. Two photos: one from the back looking forward, one from the front looking back.
+3. The location of the sockets.
+4. The number of guests and who will be speaking.
+5. The start time, and how early we can get in.
+
+[Send us the details of your space](/#contact) and we'll tell you what would work there, including when the answer is that the slideshow should move indoors.
+
+On the day we deliver the equipment, set it up and test it before your guests arrive. A technician stays for the whole event, then packs up and takes everything away.
 
 ## FAQ
 
-**How far in advance should I book a custom AV setup?**
-As early as possible, especially for weddings and multi-zone events — the more specific the space, the more lead time helps with planning the right equipment mix. Availability depends on the calendar, so earlier is always safer than later.
+**Is a custom setup more expensive than a package?**
+Not necessarily. Our packages start at $159 per event, and many small spaces fit one of them. Extra microphones, additional speakers or streaming are quoted for the event.
 
-**Do you visit the venue before the event?**
-For complex or unusual spaces, a site review (in person or through photos, floor plans, and measurements) helps confirm screen size, speaker placement, and power access before the event day, so there are no surprises on site.
+**Can you work somewhere with no electricity?**
+It depends on the distance to the nearest supply and on what you need to run. Tell us early, because a power source has to be arranged before the date is confirmed.
 
-**What if my venue already has some AV equipment?**
-That's common — a venue might have a screen but no real sound system, or outlets but no wireless mics. We can fill in just what's missing. Check first whether the venue has an exclusive in-house AV vendor or charges outside-vendor fees.
+**What happens to outdoor AV if it rains?**
+Electrical equipment can't stand in the rain. Have a tent, a covered porch or an indoor space ready, and tell us where it is so the setup can be planned for both.
 
-**Can you handle outdoor events with no power access?**
-Yes, we plan around it — that might mean running cable to the nearest accessible outlet or using battery-powered gear, depending on distance and the equipment involved. This is exactly the kind of detail a site review catches early.
+**Our venue has a screen but nothing else. Can you add the sound?**
+Yes. We can bring only the sound and microphones. Check with the venue first that outside AV companies are allowed and whether there is a fee.
 
-**Is a technician really on site the whole time, or just for setup?**
-A technician stays for the entire event, not just delivery and teardown — handling levels, troubleshooting, and any changes that come up once the event is underway.
+**Do you supply lighting for a backyard party?**
+No. We provide projection, sound, microphones and streaming. For decorative lighting you would need another supplier.
 
-## The Bottom Line
+## Before you commit to the space
 
-An event space that wasn't built for AV needs a setup designed around its actual layout, not a generic package sized to headcount. The questions that matter are about sightlines, power, and how many zones need sound — not just how many people are attending. Getting those right before the event starts is what keeps a presentation, ceremony, or program running the way it's supposed to.
+Stand where the speaker will stand and have a friend sit in the farthest seat. Talk normally. If they miss words, or the sun is in their eyes, you have found the two things to mention first when you write to us.
