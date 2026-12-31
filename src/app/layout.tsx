@@ -1,5 +1,6 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import ScrollToTopButton from "@/components/ScrollToTopButton";
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
@@ -59,7 +60,7 @@ export default function RootLayout({
   const isProdDeployment = process.env.VERCEL_ENV === "production";
 
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
         <meta
           name="google-site-verification"
@@ -75,6 +76,7 @@ export default function RootLayout({
             {children}
             <Footer />
           </div>
+          <ScrollToTopButton />
           <CookieBanner />
         </Providers>
         <AnalyticsGate gaId={gaId} isProdDeployment={isProdDeployment} />
