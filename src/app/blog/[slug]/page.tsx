@@ -53,7 +53,7 @@ export async function generateMetadata(
 }
 
 const proseClasses =
-  "max-w-xl mx-auto prose prose-md dark:prose-invert text-sm text-muted-foreground prose-ul:leading-none prose-img:rounded-xl prose-blockquote:text-2xl prose-blockquote:font-thin prose-blockquote:px-6 prose-blockquote:border-x-0 prose-blockquote:border-y prose-blockquote:border-accent prose-blockquote:text-foreground/70 [&_.not-prose]:text-sm [&_.not-prose]:text-muted-foreground";
+  "max-w-xl mx-auto prose prose-md dark:prose-invert text-sm text-muted-foreground prose-ul:leading-none prose-img:rounded-xl prose-blockquote:text-2xl prose-blockquote:font-light prose-blockquote:px-6 prose-blockquote:border-x-0 prose-blockquote:border-y prose-blockquote:border-accent prose-blockquote:text-foreground/85 [&_.not-prose]:text-sm [&_.not-prose]:text-muted-foreground";
 
 export default async function BlogPostPage({
   params,
@@ -66,7 +66,7 @@ export default async function BlogPostPage({
   const { faqItems, beforeFaq, afterFaq } = parseFaqFromMarkdown(post.content);
 
   const [beforeHtml, afterHtml] = await Promise.all([
-    markdownToHtml(beforeFaq),
+    markdownToHtml(beforeFaq, post.images?.cover),
     afterFaq ? markdownToHtml(afterFaq) : Promise.resolve(""),
   ]);
 
@@ -75,12 +75,12 @@ export default async function BlogPostPage({
     <main className="flex-1 mt-16 pt-24 mx-auto">
       <div className="container mx-auto px-6">
         <article className="max-w-xl mx-auto">
-          <p className="text-sm font-medium tracking-widest uppercase text-accent mb-6">
+          <p className="text-sm font-medium tracking-widest uppercase text-accent-text mb-6">
             Blog
           </p>
 
           <div className="grid grid-cols-[48px_auto_1fr] grid-rows-[1fr_1fr] gap-x-4 items-center mb-4">
-            <div className="w-12 h-12 row-span-2 bg-accent rounded-full flex items-center justify-center text-xl text-white font-bold">
+            <div className="w-12 h-12 row-span-2 bg-accent rounded-full flex items-center justify-center text-xl text-accent-foreground font-bold">
               {post.author_avatar ? (
                 <Image
                   src={post.author_avatar}
@@ -105,7 +105,7 @@ export default async function BlogPostPage({
                 ))}
               </ul>
             )}
-            <span className="text-xs text-foreground/50 self-start">
+            <span className="text-xs text-foreground/70 self-start">
               {formatDate(post.date)}
             </span>
           </div>

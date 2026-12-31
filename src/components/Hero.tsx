@@ -10,6 +10,9 @@ const Hero = () => {
           src={heroImage}
           alt="Professional presentation setup in a modern conference room"
           className="w-full h-full object-cover"
+          sizes="100vw"
+          loading="eager"
+          fetchPriority="high"
         />
         <div className="absolute inset-0 bg-hero-gradient opacity-80" />
       </div>

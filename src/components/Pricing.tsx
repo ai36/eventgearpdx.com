@@ -80,7 +80,7 @@ const Pricing = () => {
                   {plan.price}
                 </span>
                 <span
-                  className={`text-sm ml-2 ${plan.highlight ? "text-primary-foreground/60" : "text-muted-foreground"}`}
+                  className={`text-sm ml-2 ${plan.highlight ? "text-primary-foreground/70" : "text-muted-foreground"}`}
                 >
                   {plan.period}
                 </span>

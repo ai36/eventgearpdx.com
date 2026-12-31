@@ -3,9 +3,23 @@ import path from "node:path";
 import matter from "gray-matter";
 import type { BlogPost, PostImage } from "@/types";
 import { BLOG_POSTS_PER_PAGE } from "@/constants";
+import { getJpegSize } from "@/lib/getJpegSize";
 
 const POSTS_DIR = path.join(process.cwd(), "public", "blog");
 const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL ?? "";
+
+// The size in front matter is always 1600x900 and often wrong, so the real one
+// is read from the file. A wrong ratio makes the page jump when the image loads.
+async function getCoverSize(src: string) {
+  if (!src.startsWith("/blog/")) return null;
+  try {
+    return getJpegSize(
+      await fs.readFile(path.join(process.cwd(), "public", src)),
+    );
+  } catch {
+    return null;
+  }
+}
 
 export async function getAllSlugs(): Promise<string[]> {
   const files = await fs.readdir(POSTS_DIR);
@@ -28,7 +42,11 @@ export async function getPostBySlug(slug: string) {
     categories: (data.categories as string[]) ?? [],
     images: {
       cover: data.images?.cover
-        ? { src: data.images.cover.src, alt: data.images.cover.alt ?? null }
+        ? {
+            src: data.images.cover.src,
+            alt: data.images.cover.alt ?? null,
+            ...(await getCoverSize(data.images.cover.src)),
+          }
         : null,
       gallery: Array.isArray(data.images?.gallery)
         ? data.images.gallery.map((img: PostImage) => ({
