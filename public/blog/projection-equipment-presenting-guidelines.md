@@ -18,45 +18,82 @@ ogImage: "/blog/images/projection-equipment-presenting-guidelines/cover.jpg"
 draft: false
 ---
 
-# Projection Equipment Guidelines Every Presenter Should Know
+# Slides for a Projector: Design and Equipment Tips for Presenters
 
 ![brown wooden chairs and tables - EventGear PDX](/blog/images/projection-equipment-presenting-guidelines/cover.jpg)
 
-> Practical guidelines for using projectors during presentations — brightness, screen sizing, connections, and what to check before you go live.
+> How to prepare slides that stay readable on a projector: font size, contrast, dark or light backgrounds, video, and what to pack in your bag.
 
-Picture a mid-morning slot at a two-day conference. You've got 20 minutes, a slide deck with product photos and a couple of charts, and a room you've never presented in before. The projector is already mounted, someone hands you an HDMI cable, and you have about four minutes before the previous speaker wraps up. This is the moment most presentation problems actually get decided — not during slide design, but in the setup you didn't fully control.
+Your slides look excellent on a laptop two feet from your face. On the day they'll be seen from forty feet, by people looking past somebody's head, in a room where one blind doesn't close.
 
-## Ambient Light Will Wash Out More Than You Expect
+These tips are for the person presenting. Most cost nothing and can be done at your desk.
 
-A projector rated at 3,000 lumens looks perfectly bright in a dim demo room and disappointing in a hotel ballroom with windows or overhead fluorescents left on. Most presenters underestimate how much ambient light competes with the image, especially on white or pastel slide backgrounds where contrast disappears first. If you can't control the room lighting — and in banquet halls and multi-purpose rooms, you usually can't — the projector's lumen rating needs to match the room, not the other way around. This is worth confirming before the event, not during the sound check.
+## Check your font size with your feet
 
-## Screen Size and Viewing Distance Have to Match the Room
+Put a slide on your laptop, full screen. A 14-inch laptop has an image about seven inches high. Step back about three and a half feet. That's what the last row sees when the screen is sized correctly for the room.
 
-A screen that looks generous up close can be unreadable from the back row. The rule of thumb AV techs use is that anyone seated should be no farther than roughly 6 times the screen's height for detailed content like text-heavy slides or spreadsheets, and up to 8 times for simple images or video. If your room seats eighty people in rows stretching 50 feet back, a 6-foot screen won't cut it regardless of how sharp the projector's image is. Screen size is a room-layout decision, made before you pick a projector.
+If you can't read something, your audience can't either. As a starting point, use 28-point text or larger on a widescreen slide, and nothing below 20.
 
-## Implication: A Mismatch Doesn't Just Look Bad, It Costs You the Room's Attention
+## Choose contrast over color
 
-When the image is too dim or the text too small, people don't ask you to fix it — they just stop watching the screen and start looking at their phones. You lose the visual half of your presentation and end up narrating charts nobody can actually read. Worse is the scramble that happens when a cable doesn't match the laptop's output or a resolution setting doesn't sync, burning five minutes of a twenty-minute slot while the room waits. None of this reflects on the quality of your content — it reflects on setup decisions made days earlier.
+Projectors can't make black. The darkest thing they show is the screen with no light on it, so in a bright room dark backgrounds turn grey and light text fades.
 
-## Match Equipment to the Room, Not the Other Way Around
+- **Bright room:** dark text on a light background.
+- **Dark room:** either works.
+- **Avoid:** light grey text, thin fonts, yellow on white, and red on blue.
 
-The fix starts with treating projection as a room-specific calculation. Ask for the room's dimensions and expected lighting conditions before choosing equipment, then match lumen output and screen size accordingly — a well-lit ballroom generally calls for 4,000+ lumens and a screen sized to the back row, not the front. Bring or request adapters for HDMI, USB-C, and VGA, since not every venue's inputs match every laptop. At EventGear PDX, every projector and screen is tested before it leaves our Portland facility, and we can advise on lumen and screen-size matching for your specific venue when you book.
+Photos taken at night disappear in daylight. Lighten them or leave them out.
 
-## Confirm Connections and Run a Live Test, Not Just a Power-On Check
+## Keep the bottom clear
 
-A projector powering on doesn't confirm it works with your setup. Plug in your actual laptop, load your actual slide deck, and check color accuracy and text sharpness at the back of the room — not just from the podium. If you're using a remote clicker, test its range from where you'll actually stand. This ten-minute check, done the morning of the event rather than during the changeover, is what actually prevents a stalled start.
+In a flat room, heads hide the lower part of the screen. Put nothing important in the bottom fifth of the slide: no captions, no totals, no web address.
+
+## Break up the spreadsheet
+
+If you catch yourself about to say "you probably can't read this," stop. Show the three figures you'll talk about, and send the full table afterwards.
+
+## Match the shape
+
+Use 16:9 for modern screens. If the venue's projector is older, ask whether it's 4:3, or your slides will be shown smaller with black bars.
+
+## Prepare video properly
+
+Store the file on your laptop. Don't rely on the venue's Wi-Fi. Tell whoever runs the equipment that there's sound, because it needs its own connection. Play the clip once in the room.
+
+## What to pack
+
+- Your laptop and its power supply
+- An adapter for HDMI, if your laptop has only USB-C ports
+- The slides on a USB stick, and a PDF copy in case the fonts go missing
+- A clicker with fresh batteries, if you have a favorite
+
+If you've booked us, we'll bring adapters and can provide a clicker. Tell us beforehand what laptop you use.
+
+## Ten minutes in the room
+
+Connect, open the file, go to the slide you worry about most, and walk to the back. Turn off notifications. Find out where you can stand without blocking the projector's light. Then have some water.
+
+If the room has no equipment, or none you'd trust, we can bring a projector and screen, set them up, test them with your slides and stay while you present. [See what's included](/#services). We work in the Portland area.
+
+For choosing the size of the screen and the brightness, use the [projection setup worksheet](/blog/projection-setup-equipment-guide).
 
 ## FAQ
 
-**How many lumens do I need for a typical conference room?**
-For a room with some ambient light — most banquet halls and conference centers — plan on at least 3,000 to 4,000 lumens for screens up to 100 inches. Fully darkened rooms can work with less, but few event venues stay that dark throughout a session.
+**What font size should I use for projected slides?**
+At least 28 points for normal text, and 20 as the absolute minimum.
 
-**Should I bring my own adapters or rely on the venue's?**
-Bring your own. Venue adapter kits are often shared across multiple rooms and events, and the one you need is frequently missing or in use elsewhere when you arrive.
+**Is a dark or light background better on a projector?**
+Light, unless you know that the room will be dark.
 
-**What's the fastest way to test a projector setup before the audience arrives?**
-Load your real slide deck, project it, and walk to the back row yourself. Reading your own slides from the farthest seat catches sizing and brightness problems that a podium-side glance won't.
+**Why do my colors look different on the projector?**
+Room light washes them out, and every projector reproduces color a little differently. Strong contrast survives best.
 
-## The Takeaway
+**Should I bring my own adapter?**
+Yes, even if you've been promised one.
 
-Projection problems are almost always decided before the presentation starts — by the lumen rating chosen for the room's actual light, the screen size matched to the farthest seat, and whether someone tested the real laptop with the real cable. Treat these as setup requirements, not afterthoughts, and the technology stays out of the way of the message you're actually there to deliver. If you're planning a Portland-area event and want equipment matched to your room in advance, EventGear PDX can help you size it correctly before the day arrives.
+**What should I do if the projector fails?**
+Keep a one-page summary in your bag. You know the subject; talk through it while someone deals with the equipment.
+
+## The slide to test
+
+Pick the one with the most on it. If that slide works from the last row, the others will.

@@ -126,7 +126,7 @@
   - [ ] https://eventgearpdx.com/blog/av-setup-portland-event-rental
   - [ ] https://eventgearpdx.com/blog/conference-av-rental-portland
   - [ ] https://eventgearpdx.com/blog/corporate-event-equipment-rental-oregon-city
-- После слияния партии 2 в `main` (7):
+- После слияния партии 2 в `main`, коммит `d88616d` (7):
   - [ ] https://eventgearpdx.com/blog/what-are-av-costs-event-rental
   - [ ] https://eventgearpdx.com/blog/av-setup-for-events
   - [ ] https://eventgearpdx.com/blog/av-set-up-meaning
@@ -134,9 +134,14 @@
   - [ ] https://eventgearpdx.com/blog/av-for-venues-not-built-for-presentations
   - [ ] https://eventgearpdx.com/blog/turn-any-room-into-meeting-room-for-a-day
   - [ ] https://eventgearpdx.com/blog/how-to-estimate-av-equipment-needs-corporate-events
-- После партии 3 (сейчас на сайте восстановленные версии, 2):
-  - [ ] https://eventgearpdx.com/blog/wireless-microphone-rental-conferences
+- После слияния партии 3 в `main` (7):
+  - [ ] https://eventgearpdx.com/blog/commercial-av-installation-near-me
+  - [ ] https://eventgearpdx.com/blog/guide-to-evaluating-av-equipment
+  - [ ] https://eventgearpdx.com/blog/professional-av-setup-for-galas
   - [ ] https://eventgearpdx.com/blog/projection-equipment-presenting-guidelines
+  - [ ] https://eventgearpdx.com/blog/questions-to-ask-av-company-before-event
+  - [ ] https://eventgearpdx.com/blog/what-does-av-stand-for-in-events
+  - [ ] https://eventgearpdx.com/blog/wireless-microphone-rental-conferences
 - Готово, когда: новые тексты видны на сайте и все адреса отмечены.
 - Связанные задачи: BL-001, BL-011.
 
@@ -145,7 +150,7 @@
 ### BL-011 — Переработать статьи блога и добавить по одной контекстной ссылке на услуги
 
 - Приоритет: Позже.
-- Состояние: в работе по партиям; готово 24 из 41 (31.12.2026).
+- Состояние: в работе по партиям; готово 31 из 41 (31.12.2026).
   - Готово в BL-014 и BL-018 (9):
     - [x] `av-cost-for-a-conference`
     - [x] `event-av-pricing-guide`
@@ -173,14 +178,14 @@
     - [x] `turn-any-room-into-meeting-room-for-a-day`
     - [x] `how-to-estimate-av-equipment-needs-corporate-events`
     - [x] `what-are-av-costs-event-rental`
-  - Партия 3, остальные гайды (7):
-    - [ ] `commercial-av-installation-near-me`
-    - [ ] `guide-to-evaluating-av-equipment`
-    - [ ] `professional-av-setup-for-galas`
-    - [ ] `projection-equipment-presenting-guidelines`
-    - [ ] `questions-to-ask-av-company-before-event`
-    - [ ] `what-does-av-stand-for-in-events`
-    - [ ] `wireless-microphone-rental-conferences`
+  - Партия 3, остальные гайды (7), готова:
+    - [x] `commercial-av-installation-near-me`
+    - [x] `guide-to-evaluating-av-equipment`
+    - [x] `professional-av-setup-for-galas`
+    - [x] `projection-equipment-presenting-guidelines`
+    - [x] `questions-to-ask-av-company-before-event`
+    - [x] `what-does-av-stand-for-in-events`
+    - [x] `wireless-microphone-rental-conferences`
   - Партия 4, новости (10): не переписывать целиком, добавить ссылку и проверить обещания:
     - [ ] `december-onsite-support-highlights`
     - [ ] `expanded-delivery-coverage`

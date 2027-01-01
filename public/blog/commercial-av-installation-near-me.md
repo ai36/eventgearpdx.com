@@ -17,60 +17,73 @@ ogImage: "/blog/images/commercial-av-installation-near-me/cover.jpg"
 draft: false
 ---
 
-# Install AV in the Room, or Bring It In for the Day?
+# Commercial AV Installation or Rental? How to Work Out Which You Need
 
 ![AV technician setting up speakers and projector screen in a Portland conference room](/blog/images/commercial-av-installation-near-me/cover.jpg)
 
-> How to tell whether your space needs permanently installed AV or a setup that arrives for the event and leaves afterwards.
+> Before you call a commercial AV installer, count your events. A simple calculation shows when permanent equipment pays off and when renting costs less.
 
-Searching for AV installation usually starts the same way: a room that keeps failing people. The quarterly all-hands where nobody at the back can hear, the training space where the TV is too small, the hall where the laptop never connects on the first try. Installation is one answer. For rooms used for this a few times a year, it's usually the expensive one.
+You're looking for someone to install a projector and speakers because the last company meeting was painful. An installer may be exactly who you need. If that meeting happens four times a year, though, you could be about to buy something that stands idle for the other 361 days.
 
-## The Question Is Frequency, Not Size
+We rent AV equipment and don't install it, so take our view with that in mind. The calculation below uses your numbers.
 
-Installed AV earns its cost through use. A room that hosts something every week — a boardroom, a classroom, a chapel with weekly services, a training suite — benefits from equipment that's always there, always connected, and known by the people who use it.
+## The calculation
 
-A room that hosts a presentation once a quarter does not. Between events, installed equipment sits idle, ages, and eventually needs updating — while the events themselves still need someone to run them.
+1. Ask an installer for a full price: equipment, labor, cabling and any electrical work.
+2. Add what they'd charge for yearly maintenance.
+3. Divide the total by the number of years you expect to use it. Five is a reasonable guess for a projector.
+4. Divide again by the number of events you hold in a year.
 
-Rough test: count the events per year, honestly, that would use it. Under roughly a dozen, renting per event almost always wins on total cost and on flexibility. Well above that, talk to an installer.
+Now you have the cost of one event with your own system. Compare it with the cost of renting for one. With us that's $159 for up to four hours with a projector and screen, or $259 for up to eight hours with sound and a microphone. Both include a technician.
 
-## What Installation Buys You
+At $259, four meetings a year come to $1,036 and twelve come to $3,108. An installation has to beat that figure to save you money.
 
-Permanence and convenience: nothing to book, nothing to wait for, no setup time. Fixed sightlines and speaker placement tuned for one room. A single known way to connect.
+## When installation is the better choice
 
-## What It Doesn't
+- The room is used every week, for classes, services or regular presentations.
+- The same people use it and will learn how it works.
+- You own the building or have a long lease.
+- Meetings are called at short notice, so there's no time to book anyone.
 
-**Right-sizing.** Installed systems are specified for the room's typical use. An event that's twice the usual size, or held outdoors, or needs four microphones instead of one, is back to renting anyway.
+In these cases, go ahead with the installer. Ask who will help when the system refuses to start ten minutes before a meeting.
 
-**Operation.** Equipment on the wall doesn't run itself. The most common failure in a well-equipped room is still the laptop that won't connect and the microphone nobody tested, because installation puts hardware in a room but not a person.
+## When renting is the better choice
 
-**Portability.** An installed system serves one room. A company whose events move between the office, a rented hall and a restaurant gains nothing from it.
+- You hold a few events a year.
+- They take place in different rooms, or outdoors.
+- The size varies: twenty people in March, ninety in December.
+- You rent the space and can't drill into the ceiling.
+- Nobody on your team wants to be the person who knows the equipment.
 
-## What We Do Instead
+## Both together
 
-We're not an installer. We bring AV into rooms that don't have it — sized for that specific event, set up and tested for it, with a technician who stays for the whole thing and takes it all away afterwards. For events up to about 100 people across the Portland metro.
+Some companies install a screen in the meeting room for daily use and rent sound and microphones for the yearly event that fills the warehouse. That avoids paying for a large system that's needed once.
 
-That's the right answer for one-off and occasional events, and for the case installers don't cover: the room that has a system but not enough of it for the day in question. If you genuinely need a permanent installation, an integrator is the right call — and it's worth asking them who will operate the room, because that question outlives the hardware.
+If your room already has equipment that falls short for bigger days, we can add to it.
+
+## Try before you install
+
+Renting once in the room you plan to equip is a cheap experiment. You'll learn how large the screen should be, whether the daylight is a problem, and whether people at the back need sound. Those answers make the installer's quote more accurate.
+
+We work around Portland, for events of up to about 100 people. [Compare our packages](/#pricing) with the figure you've calculated.
 
 ## FAQ
 
-**Is renting cheaper than installing AV?**
-For a room used a handful of times a year, usually yes, and it stays sized to each event. For weekly use, installation typically wins.
+**Do you install AV equipment?**
+No. We bring equipment for an event, run it and take it away.
 
-**Do you install equipment permanently?**
-No. We deliver, set up, run and remove equipment for individual events. Permanent installation is a different trade.
+**How many events a year justify installing AV?**
+It depends on the installer's price. Divide the yearly cost of the system by the rental price of one event, and you have your break-even number.
 
-**We already have a system but it's not enough for our bigger events. Can you help?**
-Yes, that's a common booking: we supplement the room's equipment — usually microphones, sound, or hybrid audio — for the event that needs more.
+**Can you add to a system we already have?**
+Yes, usually with microphones, a PA or streaming equipment.
 
-**Who runs the equipment during the event?**
-On our bookings, a technician we send. That's included in every booking, and it's the part an installation doesn't cover.
+**Who runs an installed system during a meeting?**
+Someone on your team, unless you pay for support. Include that in the comparison.
 
-**What if our events move between venues?**
-Then renting suits you better by definition — the setup follows the event rather than living in one room.
+**Can I rent the same setup several times a year?**
+Yes. Give us the dates together, so we can check availability for all of them.
 
-**How far ahead should we book?**
-As soon as the date is set. Availability depends on the calendar rather than a fixed turnaround.
+## A question for your calendar
 
-## The Takeaway
-
-Installation solves a room. Renting solves an event. If the room is busy every week, install; if it hosts something occasionally — or if your events move around — bringing in a setup sized for the day, with someone to run it, costs less and fails less often.
+Open last year's and count the meetings that needed a projector or a microphone. Most people guess high.

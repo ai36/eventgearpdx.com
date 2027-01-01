@@ -17,62 +17,78 @@ ogImage: "/blog/images/professional-av-setup-for-galas/cover.jpg"
 draft: false
 ---
 
-# AV for a Fundraising Dinner or Small Gala
+# AV for a Gala or Fundraising Dinner of Up to 100 Guests
 
 ![Gala dinner room with projection screen and podium microphone setup](/blog/images/professional-av-setup-for-galas/cover.jpg)
 
-> Sound and projection for a seated dinner of up to about 100 guests — where these events actually go wrong, and what to settle before the room fills.
+> Plan AV for a small gala course by course: welcome, speeches, film, auction. Where to put the screen and speakers, and how many microphones to book.
 
-A fundraising dinner is a harder room than a conference. The audience is seated at round tables facing each other rather than the front, cutlery and conversation set a noise floor that a meeting room never has, and the important moments — the welcome, the story, the ask — happen when people are mid-course and already talking. The equipment involved is modest. The planning is what decides whether the room hears the ask.
+At a conference people come to listen. At a gala they come to have dinner with friends, and you'd like twenty minutes of their attention in between. That difference shapes the whole setup.
 
-## The Room Faces the Wrong Way
+Here is the evening in order, with what each part needs.
 
-Rounds seat people comfortably and leave a third of them with their back to any screen. You can't rotate a dinner mid-service, so the decision belongs to the floor plan: where the speaking position goes, which wall carries the screen, and which tables end up turning their chairs for ten minutes.
+## Before the doors open: the floor plan
 
-A single screen at one end of a long room serves the near half well and the far half poorly. Two smaller screens along the room's length often work better than one large one at the front, and either way the screen has to sit high enough to clear centrepieces and standing guests.
+At round tables, about a third of the guests sit with their back to any given wall. Choose the speaking position first, then the screen, then number the tables. Seat the people you most need to reach where they can see both.
 
-## Sound Has to Beat the Room, Not Fill It
+In a long room, two screens on the side walls may serve better than one at the end. Set them high enough to clear flowers and candles.
 
-Cutlery, glassware, service, and a hundred conversations are the competition. Volume is not the answer — intelligibility is, and that comes from putting speakers along the length of the room rather than pushing everything from the front.
+Put several smaller speakers along the room. One large pair at the front will be too loud for the first tables and lost on the last.
 
-Microphones follow the program: a handheld or lectern mic for the host, a lavalier for anyone who moves, and a second handheld for a speaker who appears from a table rather than the stage. Fundraising moments in particular tend to hand the microphone around, which is the point at which a single mic starts costing momentum.
+## Arrival and drinks
 
-## The Moments That Need Planning
+Quiet background music, and a title on the screen. Test the microphones before this point, because you won't get another silent moment.
 
-**The welcome.** Happens while people are still arriving and seating. Sound needs to be up and tested before the first guest walks in, not during the first course.
+## The welcome
 
-**A speech from a table.** Common at these events and routinely unplanned. If the founder, a beneficiary, or a donor speaks from where they're sitting, a microphone has to reach them.
+It has to cut through eighty conversations. Fade the music, wait two seconds, then speak. A handheld microphone suits hosts who like to move; a lectern gives the nervous ones something to hold on to.
 
-**The video.** A short film mid-dinner is standard, and its audio is the thing most often forgotten: playing it through a laptop is fine in a meeting, inaudible at a dinner. It needs a proper feed into the PA and a level set for a noisy room.
+## Speeches between courses
 
-**The auction or the ask.** The one moment where every word matters, and typically the point where the room is loudest.
+Agree with the kitchen that no plates move during a speech. Clearing one course for a hundred people can drown any microphone.
 
-## What We Cover
+If a guest will speak from their table, somebody has to bring them a microphone. Tell the technician who and when.
 
-For dinners and galas up to about 100 guests across the Portland metro: projection and screens, a PA sized for a seated room, wireless microphones, and hybrid support if part of the audience joins remotely. Every booking includes delivery, setup, testing with whoever is presenting, a technician on site for the whole evening, and strike afterwards.
+## The film
 
-We don't provide stage or decorative lighting, LED walls, staging, or DJ services — for a gala that wants those, they'll come from a production company or the venue, and we'll work alongside them.
+A three-minute film is often the emotional center of the evening. Its sound must go through the speakers in the room, and the volume that seemed generous in the empty hall will be too low once everyone is seated. Test it a little louder than feels right.
+
+Dim the lights if you can. Ask the venue who controls them.
+
+## The auction or appeal
+
+The auctioneer needs a wireless microphone and a clear path between the tables. Have a second one ready, both as a spare and for the person who thanks the donors.
+
+If you show the items or a running total on the screen, name one person to keep it up to date.
+
+## What to book
+
+- PA with speakers along the room
+- Two wireless microphones, three if there's a lectern as well
+- Projector and one or two screens
+- A laptop with the film stored on it, not streamed
+
+Our Standard package, $259 for up to eight hours, covers a projector, screen, sound, one wireless microphone and a technician who stays through the evening. Additional microphones and speakers are quoted separately. We can also place several screens around the room; the price depends on the room and the number of screens. [See the packages](/#pricing).
+
+We work around Portland, for dinners of up to about 100 guests. We don't provide lighting, stages, LED walls or DJs.
 
 ## FAQ
 
-**How many microphones does a fundraising dinner need?**
-Usually at least two: one for the host at the speaking position and one that can reach a speaker at a table. Add a lavalier if anyone presents while moving.
+**How many microphones does a gala need?**
+At least two: one for the host and one that can travel to a table.
 
-**Where should the screen go in a room with round tables?**
-Where the fewest guests have their backs to it, high enough to clear centrepieces. In a long room, two screens along the length often beat one big screen at the end.
+**Where should the screen go with round tables?**
+On the wall that the fewest guests have behind them, above the height of the centerpieces.
 
-**Why does the video never sound right at dinners?**
-Because laptop audio can't beat a room full of conversation and cutlery. The film's sound needs to run through the PA with a level set for the room, not through the laptop's speakers.
+**Can the technician start the film and the music?**
+Yes. Give them a running order with the cues marked.
 
-**Do you provide lighting for galas?**
-No — stage and decorative lighting, LED walls and staging aren't part of what we do. We cover sound, projection, microphones and hybrid.
+**Do you provide uplighting or a stage?**
+No. The venue or a lighting company can help with those, and we'll fit our equipment around them.
 
-**Can you run the evening as well as set it up?**
-Yes, that's included: a technician stays for the whole event and handles the microphone hand-offs, the video playback and the levels.
+**When should we book for a gala?**
+When the venue is confirmed. Availability depends on our schedule.
 
-**How far ahead should we book?**
-As soon as the date is fixed. Availability depends on the calendar, and gala season fills up — the equipment list can be refined later.
+## The running order
 
-## The Takeaway
-
-A dinner is a room built for eating, borrowed for a program. Decide the speaking position and the screen with the floor plan, put speech reinforcement along the room rather than at the front, plan for the microphone that has to reach a table, and give the video a real audio path. Get those four right and the ask lands.
+Print one page with times, names and cues. Give copies to the host, the kitchen, the technician and the person with the film. When dinner runs late, and it does, everyone can move by the same amount.

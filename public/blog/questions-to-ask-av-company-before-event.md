@@ -17,77 +17,105 @@ ogImage: "/blog/images/questions-to-ask-av-company-before-event/cover.jpg"
 draft: false
 ---
 
-# Questions to Ask an AV Company Before Your Event
+# 10 Questions to Ask an AV Company Before You Book (With Our Answers)
 
 ![Event planner reviewing AV equipment checklist with a technician at a conference venue](/blog/images/questions-to-ask-av-company-before-event/cover.jpg)
 
-> Before you book AV for your next event, ask these specific questions. Avoid last-minute surprises and protect your budget with the right answers upfront.
+> Ten questions to ask any AV company before you book an event, what a good answer sounds like, and how EventGear PDX answers each one.
 
-You've locked in the venue, confirmed the caterer, and sent the invitations. Now you're looking at AV quotes and trying to figure out whether the company you're talking to will actually show up prepared — or hand you a pile of cables and wish you luck. Most event planners don't know what to ask until something goes wrong at a previous event. These questions change that. Whether you're planning a corporate conference, a nonprofit gala, or a multi-day association meeting, the answers you get before you sign a contract tell you almost everything you need to know about how the day will go.
+A polite email and a tidy quote don't tell you who will turn up on the day. These questions do. Ask them of every company you're considering. We've added our own answers, so you can start with us.
 
-## What Most Planners Overlook When Vetting AV Vendors
+## About the day
 
-AV quotes look similar on the surface. A line item for a projector, a line item for speakers, maybe a PA system — and a total that varies by a few hundred dollars between vendors. What the quote doesn't show you is whether the equipment will be tested before it arrives, whether a technician will be on-site during your general session, or what happens if the wireless microphone cuts out mid-keynote.
+**1. Will someone stay for the whole event?**
 
-The questions below are designed to surface exactly those details — before the contract is signed, not after.
+A good answer names a person and the hours. "We're available by phone" means no.
 
-## The Problem With Vague Agreements
+*Ours:* yes, a technician stays through the event, on every booking.
 
-Most AV problems at events aren't equipment failures. They're expectation failures. The planner assumed setup was included. The vendor assumed the venue had the right power drops. Nobody confirmed who handles the transition between breakout sessions.
+**2. Will you test with our laptop and slides?**
 
-Those gaps don't surface until load-in day, when your options are limited and your timeline is already tight. A few direct questions during the quoting phase close most of those gaps before they become day-of emergencies.
+Testing with their own laptop proves only that theirs works.
 
-There's also a budget dimension. AV costs can escalate significantly between quote and invoice if the scope isn't defined precisely — labor overages, last-minute equipment additions, after-hours fees. Knowing what's included and what triggers additional charges protects you on both ends.
+*Ours:* yes, before your guests arrive. Your presenter should be there for it.
 
-## What's at Stake If You Skip This Step
+**3. When will you arrive, and what do you need from the venue?**
 
-A failed presentation at a corporate event doesn't just inconvenience your attendees. It reflects on whoever organized the event. If the CEO's remarks open to a blank screen or a room that can't hear the first three rows, that's a credibility problem — not an equipment problem.
+Look for questions in return: about access, stairs, sockets and parking. A company that doesn't ask will find out on the day.
 
-For nonprofit and association events, the stakes are similar. Sponsors notice. Donors notice. If the live-stream feed drops during the keynote or the panel discussion is inaudible from the back half of the room, the perception of organizational competence takes a hit that's hard to reverse.
+*Ours:* we agree the time with you, based on when the room is free.
 
-One honest conversation with your AV vendor, before the contract, prevents most of this.
+**4. What happens if something fails?**
 
-## The Questions That Actually Matter
+Listen for a specific plan.
 
-**Is this equipment owned by your company, or is it subcontracted?**
-Some AV vendors quote jobs they can't fully fulfill from their own inventory and then pull equipment from third parties. That's not automatically a problem, but you should know. It affects accountability when something goes wrong.
+*Ours:* the technician is in the room and deals with it on the spot. Equipment is tested before it leaves us and again in your room.
 
-**Will you test the equipment before delivery?**
-This is non-negotiable. Any vendor worth hiring tests wireless frequencies, confirms projector output, and checks speaker levels before the gear leaves their warehouse. If they hedge on this answer, that's information.
+## About the money
 
-**Who is the on-site contact on event day, and are they a technician or a delivery driver?**
-Dropping off gear and setting up gear are different services. Confirm whether a qualified technician will be present during your event — especially for anything involving live audio, live video, or a conference with back-to-back sessions.
+**5. What isn't included in this price?**
 
-**What's your backup plan if something fails?**
-Projectors fail. Wireless microphones lose signal. A vendor without a clear answer to this question is telling you they'll improvise. That's your risk, not theirs.
+It's a better question than "what's included," since nobody volunteers the gaps.
 
-**What does your quote include and what triggers additional charges?**
-Get this in writing: delivery, setup, strike, labor hours, and after-hours fees. The difference between a $1,200 quote and a $1,900 invoice is usually found in what wasn't defined.
+*Ours:* packages include delivery, setup, pickup and the technician. Extra microphones, extra speakers, a second room and streaming are quoted separately.
 
-**What information do you need from us before delivery?**
-Good AV vendors ask about load-in windows, power availability, room dimensions, and ceiling height before they show up. If they're not asking these questions, they haven't done the prep work.
+**6. What would make the final bill higher than the quote?**
 
-**Have you worked in this venue before?**
-Familiarity with a specific venue — its acoustics, its power infrastructure, its loading dock access — reduces friction on event day. It's not a dealbreaker if they haven't, but it's worth noting.
+Overtime is the usual answer. Ask how it's calculated.
 
----
+*Ours:* we discuss everything with you beforehand, then keep firmly to the agreed hours and equipment list.
+
+## About the fit
+
+**7. What size of event do you usually do?**
+
+A company used to concerts may find your meeting a nuisance. One used to meetings may struggle with a concert.
+
+*Ours:* up to about 100 people.
+
+**8. What don't you do?**
+
+Everyone has limits. Be wary of a company that claims none.
+
+*Ours:* LED walls, decorative or stage lighting, stages, DJs, permanent installation, and rental without a technician.
+
+**9. Have you worked in a space like ours?**
+
+The exact venue matters less than the type. A barn, a glass office and a hotel ballroom each have their own problems.
+
+*Ours:* we specialize in spaces with little or no equipment. Send us photos, and ask what we'd expect to be difficult.
+
+**10. What do you need to know from us?**
+
+The best sign of all is a company that has already asked.
+
+*Ours:* the date, place, times, number of guests, who speaks, and whether anyone joins online. The more you tell us about the event and the room, the better we can prepare.
+
+## Reading the answers
+
+Pay attention to how quickly you get past sales talk. Someone who says "that wall won't work, there's a window opposite" has pictured your event. Someone who says "no problem" to everything may not have read your email.
+
+Get the answers to questions 1, 5 and 6 in writing.
+
+If ours suit you, [send us your event details](/#contact). We work around Portland and Vancouver, WA.
 
 ## FAQ
 
-**How far in advance should I contact an AV company for a large conference?**
-For a multi-session conference with breakout rooms, live audio, and projection, contact vendors at least four to six weeks out. Popular weekends and large-format inventory book early, and you want enough lead time to resolve scope questions without pressure.
+**What is the most important question to ask an AV company?**
+Whether a technician stays for the whole event. It explains most differences in price and in what happens when something goes wrong.
 
-**What's the most common mistake planners make when booking AV?**
-Choosing based on price alone without confirming what's actually included. The lowest quote often excludes on-site technician time, which is precisely what you need when something goes wrong at 8:45 AM before a 9:00 AM general session.
+**How many AV companies should I compare?**
+Two or three, all given the same information. More than that takes time and rarely changes the decision.
 
-**Do I need a technician on-site for a small meeting?**
-Ask what the quote assumes. Some suppliers hand over equipment and leave; others include setup, testing and someone in the room for the event. For anything with more than one microphone, live audio, or a video call, the person matters more than the equipment — at EventGear PDX a technician is part of every booking.
+**When should I contact an AV company?**
+As soon as the date and place are confirmed.
 
-**What should I have ready when I call an AV rental company?**
-Know your date, venue name, expected attendance, and a rough list of what you think you need — even if it's just "a projector and a microphone for 80 people." That's enough to get an accurate quote started. Venue square footage and room layout help if you have them.
+**Should I choose the cheapest quote?**
+Only if it covers the same things as the others. Check labor, setup and collection.
 
----
+**What should be in the agreement?**
+The date, address, arrival and finish times, equipment list, technician's hours, total price, and how changes are charged.
 
-## Book AV You Can Count On for Your Portland Area Event
+## One question for yourself
 
-If you're organizing an event in Portland, Beaverton, Hillsboro, or the surrounding metro, contact EventGear PDX with your event date and venue. We'll walk through these questions with you, confirm what your setup actually requires, and deliver tested equipment on time — with technician support available if you need it.
+If the microphone stopped working during the main speech, who would fix it? If you can answer that, you've asked enough.
