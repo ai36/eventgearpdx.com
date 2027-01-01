@@ -53,7 +53,7 @@ export async function generateMetadata(
 }
 
 const proseClasses =
-  "max-w-xl mx-auto prose prose-md dark:prose-invert text-sm text-muted-foreground prose-ul:leading-none prose-img:rounded-xl prose-blockquote:text-2xl prose-blockquote:font-light prose-blockquote:px-6 prose-blockquote:border-x-0 prose-blockquote:border-y prose-blockquote:border-accent prose-blockquote:text-foreground/85 [&_.not-prose]:text-sm [&_.not-prose]:text-muted-foreground";
+  "max-w-xl mx-auto prose prose-md dark:prose-invert text-sm text-muted-foreground prose-img:rounded-xl prose-blockquote:text-2xl prose-blockquote:font-light prose-blockquote:px-6 prose-blockquote:border-x-0 prose-blockquote:border-y prose-blockquote:border-accent prose-blockquote:text-foreground/85 [&_.not-prose]:text-sm [&_.not-prose]:text-muted-foreground";
 
 export default async function BlogPostPage({
   params,
