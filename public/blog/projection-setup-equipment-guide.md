@@ -10,8 +10,8 @@ categories: ["equipment", "video"]
 images:
   cover:
     src: "/blog/images/projection-setup-equipment-guide/cover.jpg"
-    alt: "a group of people sitting around a conference table - EventGear PDX"
-    width: 1600
+    alt: "Portable projection screen facing a projector on a stand in a meeting room"
+    width: 1200
     height: 900
 
 ogImage: "/blog/images/projection-setup-equipment-guide/cover.jpg"
@@ -20,7 +20,7 @@ draft: false
 
 # Projection Setup: Work Out Screen Size, Distance and Lumens
 
-![a group of people sitting around a conference table - EventGear PDX](/blog/images/projection-setup-equipment-guide/cover.jpg)
+![Portable projection screen facing a projector on a stand in a meeting room](/blog/images/projection-setup-equipment-guide/cover.jpg)
 
 > A projection setup worksheet with a worked example: measure your room, then calculate the screen size, projector distance, brightness and cable length.
 

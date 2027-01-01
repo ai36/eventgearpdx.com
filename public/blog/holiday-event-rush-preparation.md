@@ -9,8 +9,8 @@ categories: ["news", "seasonal"]
 images:
   cover:
     src: "/blog/images/holiday-event-rush-preparation/cover.jpg"
-    alt: "Holiday event preparation"
-    width: 1600
+    alt: "Guests raising glasses at a festive dinner with string lights"
+    width: 1200
     height: 900
   gallery:
     - src: "/blog/images/holiday-event-rush-preparation/warehouse-prep.jpg"
@@ -28,7 +28,7 @@ draft: false
 
 # Preparing for the year-end event rush
 
-![Holiday event preparation](/blog/images/holiday-event-rush-preparation/cover.jpg)
+![Guests raising glasses at a festive dinner with string lights](/blog/images/holiday-event-rush-preparation/cover.jpg)
 
 > November and December are busy months for events in Portland and Vancouver, WA. What we've done to prepare, and what to settle early for yours.
 

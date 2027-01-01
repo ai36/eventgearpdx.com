@@ -9,8 +9,8 @@ categories: ["event-planning", "equipment"]
 images:
   cover:
     src: "/blog/images/av-setup-for-events/cover.jpg"
-    alt: "Audio visual equipment being set up in a Portland event venue with speakers, projector, and microphone stand on stage"
-    width: 1600
+    alt: "Rows of metal chairs set up in a brick event space before guests arrive"
+    width: 1200
     height: 900
 
 ogImage: "/blog/images/av-setup-for-events/cover.jpg"
@@ -19,7 +19,7 @@ draft: false
 
 # AV Setup for an Event: A Checklist From Four Weeks Out to Doors Open
 
-![Audio visual equipment being set up in a Portland event venue with speakers, projector, and microphone stand on stage](/blog/images/av-setup-for-events/cover.jpg)
+![Rows of metal chairs set up in a brick event space before guests arrive](/blog/images/av-setup-for-events/cover.jpg)
 
 > An event AV setup checklist by date: what to decide four weeks ahead, what to collect the week before, and how to test everything on the day.
 

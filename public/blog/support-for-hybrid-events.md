@@ -9,8 +9,8 @@ categories: ["news", "services"]
 images:
   cover:
     src: "/blog/images/support-for-hybrid-events/cover.jpg"
-    alt: "Hybrid event support"
-    width: 1600
+    alt: "Meeting room with a wall display, a camera above it and a round table"
+    width: 1200
     height: 900
   gallery:
     - src: "/blog/images/support-for-hybrid-events/01.jpg"
@@ -28,7 +28,7 @@ draft: false
 
 # Growing demand for hybrid event support in the Pacific Northwest
 
-![Hybrid event support](/blog/images/support-for-hybrid-events/cover.jpg)
+![Meeting room with a wall display, a camera above it and a round table](/blog/images/support-for-hybrid-events/cover.jpg)
 
 > More Portland and Vancouver companies are asking for events with guests both in the room and online. What a hybrid setup needs to work.
 

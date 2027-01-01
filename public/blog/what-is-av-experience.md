@@ -10,8 +10,8 @@ categories: ["event-planning", "services"]
 images:
   cover:
     src: "/blog/images/what-is-av-experience/cover.jpg"
-    alt: "a stage with a laptop and microphone in front of a crowd - EventGear PDX"
-    width: 1600
+    alt: "View from the back rows of a talk with slides on a large screen"
+    width: 1200
     height: 900
 
 ogImage: "/blog/images/what-is-av-experience/cover.jpg"
@@ -20,7 +20,7 @@ draft: false
 
 # What Is an AV Experience? Your Event From a Guest's Seat
 
-![a stage with a laptop and microphone in front of a crowd - EventGear PDX](/blog/images/what-is-av-experience/cover.jpg)
+![View from the back rows of a talk with slides on a large screen](/blog/images/what-is-av-experience/cover.jpg)
 
 > An AV experience is what guests see and hear at your event. A walk through one evening from the back row, and what has to be arranged for each moment.
 

@@ -9,8 +9,8 @@ categories: ["equipment", "video"]
 images:
   cover:
     src: "/blog/images/projector-rental-portland/cover.jpg"
-    alt: "A bright projector displaying a presentation on a large screen at a Portland event venue"
-    width: 1600
+    alt: "White portable projector on a table"
+    width: 1200
     height: 900
 
 ogImage: "/blog/images/projector-rental-portland/cover.jpg"
@@ -19,7 +19,7 @@ draft: false
 
 # Projector Rental in Portland, With Screen, Setup and Technician
 
-![A bright projector displaying a presentation on a large screen at a Portland event venue](/blog/images/projector-rental-portland/cover.jpg)
+![White portable projector on a table](/blog/images/projector-rental-portland/cover.jpg)
 
 > Projector rental in Portland from $159 per event: projector, screen, delivery, setup and a technician. How we choose the right one for your room.
 

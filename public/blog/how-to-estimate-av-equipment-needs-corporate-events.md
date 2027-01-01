@@ -9,8 +9,8 @@ categories: ["corporate", "how-to"]
 images:
   cover:
     src: "/blog/images/how-to-estimate-av-equipment-needs-corporate-events/cover.jpg"
-    alt: "Corporate event room setup with projection screen and PA speakers at a Portland venue"
-    width: 1600
+    alt: "Audience seated at tables listening to a talk in a bright room"
+    width: 1200
     height: 900
 
 ogImage: "/blog/images/how-to-estimate-av-equipment-needs-corporate-events/cover.jpg"
@@ -19,7 +19,7 @@ draft: false
 
 # What AV Equipment Does Your Meeting Need? Five Questions and Two Examples
 
-![Corporate event room setup with projection screen and PA speakers at a Portland venue](/blog/images/how-to-estimate-av-equipment-needs-corporate-events/cover.jpg)
+![Audience seated at tables listening to a talk in a bright room](/blog/images/how-to-estimate-av-equipment-needs-corporate-events/cover.jpg)
 
 > Work out the AV equipment for a corporate meeting in five questions, with two worked examples for 25 and 80 people and a list of what people forget.
 

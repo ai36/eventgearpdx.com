@@ -9,8 +9,8 @@ categories: ["equipment", "how-to"]
 images:
   cover:
     src: "/blog/images/av-set-up-meaning/cover.jpg"
-    alt: "AV technician setting up speakers and a projector screen in a Portland event venue"
-    width: 1600
+    alt: "Loudspeaker mounted on a stand outside a building"
+    width: 1200
     height: 900
 
 ogImage: "/blog/images/av-set-up-meaning/cover.jpg"
@@ -19,7 +19,7 @@ draft: false
 
 # AV Set Up Meaning: Three Services That Share One Name
 
-![AV technician setting up speakers and a projector screen in a Portland event venue](/blog/images/av-set-up-meaning/cover.jpg)
+![Loudspeaker mounted on a stand outside a building](/blog/images/av-set-up-meaning/cover.jpg)
 
 > In a quote, "AV set up" can mean drop-off, setup only, or a technician for the whole event. How to tell which one you're being offered.
 

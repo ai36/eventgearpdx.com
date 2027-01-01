@@ -10,8 +10,8 @@ categories: ["services", "event-planning"]
 images:
   cover:
     src: "/blog/images/custom-event-av-setups/cover.jpg"
-    alt: "person playing the audio controller - EventGear PDX"
-    width: 1600
+    alt: "Brick warehouse space with long wooden tables and string lights"
+    width: 1200
     height: 900
 
 ogImage: "/blog/images/custom-event-av-setups/cover.jpg"
@@ -20,7 +20,7 @@ draft: false
 
 # AV for Backyards, Warehouses and Other Awkward Event Spaces
 
-![person playing the audio controller - EventGear PDX](/blog/images/custom-event-av-setups/cover.jpg)
+![Brick warehouse space with long wooden tables and string lights](/blog/images/custom-event-av-setups/cover.jpg)
 
 > How a custom event AV setup is planned for spaces with no equipment: backyards, warehouses, school cafeterias. What to measure and what to ask about power.
 
