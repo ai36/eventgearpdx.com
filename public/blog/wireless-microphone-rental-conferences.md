@@ -17,71 +17,91 @@ ogImage: "/blog/images/wireless-microphone-rental-conferences/cover.jpg"
 draft: false
 ---
 
-# Wireless Microphones: How Many, Which Kind, and What Goes Wrong
+# Wireless Microphone Rental: Handheld, Lavalier or Headset?
 
 ![Conference presenter speaking into a wireless handheld microphone on a professional stage](/blog/images/wireless-microphone-rental-conferences/cover.jpg)
 
-> Choosing between handhelds, lavaliers and headsets for a meeting or seminar — and the failures worth planning around.
+> Which wireless microphone to rent for a speech, panel, training or ceremony, how many you need, and what to tell people before they use one.
 
-Microphones are the part of an event people notice only when they fail, and the failures are consistent: not enough of them, the wrong type for how someone presents, or a battery that was fine at the soundcheck three hours earlier. None of it is complicated, but it does have to be decided before the day.
+The right microphone depends on what the speaker does with their hands and what they're wearing. Choose for the person, and the rest is mostly batteries.
 
-## Count Comes From the Run of Show
+## Handheld
 
-Not from the guest list. Every person who speaks at the same time needs a channel of their own, plus one for questions from the floor:
+*Best for:* toasts, panels, questions from the audience, anyone who speaks for a few minutes.
 
-- Single presenter at a lectern: one.
-- Presenter who walks: one, but a lavalier or headset rather than a handheld.
-- Panel of three with a moderator: four.
-- Any of the above with audience Q&A: add a dedicated handheld.
+It's the most forgiving type. The speaker controls the distance, it can be passed on, and it works with any clothes. The drawback is that one hand is busy, which is awkward with notes or a demonstration.
 
-Passing one microphone along a panel table looks thrifty and costs the discussion its pace. It also guarantees that the first two seconds of every answer are missing.
+## Lavalier (clip-on)
 
-## Choosing the Type
+*Best for:* presenters, trainers, wedding officiants.
 
-**Handheld.** Best for panels, questions from the floor, and anyone who will be handing the mic on. Forgiving of technique, easy to aim at whoever is speaking.
+It leaves both hands free and almost disappears. It needs somewhere to clip and somewhere to put the transmitter pack, normally a lapel and a belt. Tell people the day before. A dress without a waistband, a heavy necklace or a rustling scarf all cause trouble.
 
-**Lavalier.** Clips to a lapel and frees both hands. Good for presenters who move and for hybrid sessions where consistent level matters. Sensitive to where it's clipped and to clothing rubbing against it.
+It also picks up more of the room than a handheld, so it can squeal sooner near the speakers.
 
-**Headset.** Consistent distance from the mouth regardless of head movement, which makes it the most reliable choice for a trainer or a workshop leader who is moving and turning all day.
+## Headset
 
-## Where Wireless Actually Fails
+*Best for:* trainers and instructors who move and turn their heads all day.
 
-**Batteries.** The standard answer is fresh batteries at the start of each day and a spare for anything mission-critical. A microphone that has been on since the morning setup is not the one you want for a closing keynote.
+The microphone stays the same distance from the mouth, so the sound is the most even of the three. Some people feel they look like a pop star. Ask first.
 
-**Distance and obstructions.** Receivers in a cupboard behind a metal door, or a presenter walking into a corridor, produce dropouts. The receiver wants line of sight to where people will actually stand.
+## How many
 
-**Handling and clothing.** Lavaliers pick up jackets; handhelds pick up rings tapping the body. A minute of coaching at soundcheck prevents most of it.
+Count the people who speak in the same part of the program, and add one if the audience asks questions.
 
-**Feedback.** A microphone that wanders in front of the speakers will ring. Where the speakers stand determines where a presenter can go, which is worth agreeing before the room fills.
+- **One presenter:** 1
+- **Presenter and questions:** 2
+- **Panel of three with a moderator:** 4
+- **The same panel with questions:** 5
+- **Wedding ceremony with readings:** 2 or 3
 
-**Having only what's needed.** One spare handheld turns a dead microphone into a pause instead of a problem.
+People who speak one after another can share a handheld. For anything important, have a spare.
 
-## How We Rent Them
+## What to tell the people using them
 
-Wireless microphones go out as part of a full-service setup — delivered, set up, and tested with the people who will use them, with a technician staying for the whole event to manage channels, levels and handovers. That's the whole point of wireless: someone has to be watching it. We don't do pick-up or drop-off-only rentals.
+1. Hold a handheld two or three inches from your mouth, and keep it there when you turn your head.
+2. Don't cover the grille or the bottom end with your hand.
+3. Don't tap it or blow into it. Say a sentence.
+4. Stay behind the line of the speakers.
+5. If you're wearing a clip-on, ask how to mute it before you go to the bathroom.
 
-For events up to about 100 people around the Portland metro, usually alongside a PA, and with a dedicated audio path into the call if anyone joins remotely. Availability depends on the calendar, so book when the date is set.
+People forget number five more often than you would think.
+
+## What goes wrong
+
+**Flat batteries.** Start with fresh ones and change them at lunch on a long day.
+
+**Dropouts.** The receiver should be able to "see" the microphone. A metal door or a crowd in between weakens the signal.
+
+**Squealing.** A live microphone has come too close to a speaker, or in front of it. Step back.
+
+**Rustling.** A clip-on is rubbing against fabric. Move it an inch.
+
+## Renting wireless microphones from us
+
+They come as part of a complete setup with speakers, delivery and a technician, who watches levels, changes batteries and, if you ask, takes a microphone round to guests. One wireless microphone is in our Standard package at $259 for up to eight hours, along with sound, a projector and a screen. Others are quoted for your event. [See the packages](/#pricing).
+
+If the venue has its own sound system, we can connect to it when the venue permits and its equipment allows.
+
+We work around Portland, for events of up to about 100 people.
 
 ## FAQ
 
-**How many wireless microphones do we need?**
-One per simultaneous speaker, plus one for audience questions. A moderator and three panelists taking questions is five channels.
+**Which microphone is best for a panel discussion?**
+Handhelds, one for each person.
 
-**Lavalier or handheld?**
-Handhelds for panels and Q&A, lavaliers or headsets for presenters who move. Headsets are the most consistent for trainers who talk all day.
+**Can I rent just one wireless microphone?**
+Yes, with a speaker to hear it through. Delivery, setup and a technician are included.
 
-**Can we use rental microphones with the venue's sound system?**
-Sometimes — it depends on whether the venue permits outside AV and whether its system offers an input a technician can use. Worth confirming with the venue before the day.
+**Do wireless microphones work outdoors?**
+Yes. Use a foam cover against wind, and keep the receiver close to the speaker.
 
-**What about batteries during a long event?**
-Fresh at the start, spares on hand, and swaps at breaks for anything critical. This is part of what the technician on site is doing.
+**Can guests share one microphone for questions?**
+Yes, if someone carries it. Our technician can do that at your request.
 
-**Why does the microphone squeal in some rooms?**
-Feedback, usually when a live mic gets in front of the speakers. Speaker placement sets the boundary for where a presenter can stand, which we work out during setup.
+**How long do the batteries last?**
+It varies by model. For a full-day event, plan to change them at a break.
 
-**Do you supply a technician with the microphones?**
-Always — every booking includes setup, testing, and someone present for the whole event. Wireless without anyone watching it is how events lose sound.
+## Before the event
 
-## The Takeaway
-
-Get the count from the run of show, match the type to how each person presents, plan batteries and spares, and settle where a live microphone can safely go. Do that and wireless is unremarkable, which is exactly what you want from it.
+Ask each speaker two things: "Will you be holding anything?" and "What are you wearing?" It sounds like a strange email, and it picks the microphone for you.

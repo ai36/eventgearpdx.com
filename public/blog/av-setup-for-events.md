@@ -17,66 +17,85 @@ ogImage: "/blog/images/av-setup-for-events/cover.jpg"
 draft: false
 ---
 
-# AV Setup for an Event: What Happens, and When
+# AV Setup for an Event: A Checklist From Four Weeks Out to Doors Open
 
 ![Audio visual equipment being set up in a Portland event venue with speakers, projector, and microphone stand on stage](/blog/images/av-setup-for-events/cover.jpg)
 
-> A walkthrough of an AV setup from the decisions made weeks out to the soundcheck twenty minutes before doors — and what has to be true at each stage.
+> An event AV setup checklist by date: what to decide four weeks ahead, what to collect the week before, and how to test everything on the day.
 
-An AV setup is not an hour of plugging things in on the day. It's a sequence: decisions that have to be made while the schedule is still flexible, a load-in that depends on the venue's rules, a build that follows the room's physical limits, and a test that has to happen with the real presenter and the real slides. When events go wrong, the cause is almost always something that belonged to an earlier stage than the one where it was noticed.
+Most AV trouble on the day starts weeks earlier, with a question nobody asked. This checklist puts each question at the point where the answer can still change something.
 
-## Weeks Out: The Decisions That Can't Be Made Later
+If you have less time than this, begin at the top anyway and move faster.
 
-Four things drive everything else: headcount, the distance from the screen to the last seat, how much daylight the room has and whether you can block it, and whether anyone joins remotely. These determine the screen size, the projector, whether the room needs speech reinforcement, and how many microphone channels the program requires.
+## Four weeks before: the room
 
-Two venue questions belong here too, because they can invalidate the whole plan: whether the venue has an exclusive AV vendor or charges an outside-AV fee, and what hour the room is genuinely free for setup. Both are covered in more detail in our guide on [what to do when the venue's AV isn't enough](/blog/conference-center-audio-visual-equipment).
+1. Ask the venue whether outside AV is allowed and what it costs.
+2. Ask when the room is free for setup and when it must be empty.
+3. Pace out the distance from the screen wall to the last row.
+4. Look at the windows at the hour your event takes place.
+5. Decide whether anyone will join by video call.
+6. Book your AV company.
 
-## The Week Before: Program, Not Equipment
+The fourth point saves the most grief. A room that is pleasantly dim at ten in the morning can have sun across the screen by two.
 
-Who speaks, and from where? A seated panel, a presenter who walks, a moderator taking questions from the floor, and someone dialling in each need a different microphone and a different position in the room. Mic count comes from the run of show, not the guest count.
+## One week before: the program
 
-This is also when the laptop question gets settled: which machine is presenting, what ports it has, whether the deck lives locally or on a drive that needs the venue's Wi-Fi, and whether anyone else needs to present from their own laptop mid-session. Every one of these is cheap to solve in advance and expensive to discover live.
+By now you should know who speaks and in what order. Write down the largest number of people talking in the same session. That's your microphone count, plus one if the audience asks questions.
 
-## Load-In: The Venue's Constraints Take Over
+Then deal with the slides:
 
-Access decides the timeline. A service lift or a flight of stairs, parking at the door or a hundred metres away, a room that opens three hours before or forty-five minutes before — these set what is realistically possible, which is why the setup window gets confirmed before the equipment is packed.
+- Which laptop will they run from, and what ports does it have?
+- Is there video with sound?
+- Is the file stored on the laptop, or somewhere that needs a login?
+- Will a second person present from their own computer?
 
-## The Build: Physical Reality of the Room
+Send the answers to your AV company. An adapter is easy to pack and hard to find at seven in the evening.
 
-Screen goes where the audience already faces, ideally on the wall away from the windows. Speakers aim along the length of the room rather than across it. The projector sits at the throw distance the image size needs, on something stable, near power that isn't already carrying catering equipment. Cables that cross a walkway get taped down — a caught cable is the most common way sound dies mid-event.
+## The day before
 
-If the room is being used for a meal or a reception first, the build has to work around the furniture that will be moved, not the furniture that is there now.
+Save the final slides on the laptop and on a USB stick. Charge the laptop and pack its power supply. Text the presenters the time of the test, which should be earlier than the time they planned to arrive.
 
-## The Test: With the Real Presenter and the Real Deck
+## On the day: setting up
 
-A test pattern proves the projector works. It doesn't prove your presentation works. The full chain gets tested with the actual laptop, the actual slides, the actual microphones, and where possible the actual presenter: image readable from the back row, speech clear at the far end, hybrid audio going both ways without feedback, and clicker in the presenter's hand so they know what it does before an audience is watching.
+The usual order is screen, projector, speakers, microphones, cables. The screen goes first because everything else is positioned around it.
 
-## During and After
+Speakers stand in front of the microphones and point along the length of the room. Cables that cross a walkway are taped down. The projector and sound get a socket that isn't feeding the coffee urns.
 
-Someone needs to be in the room while it runs — for the microphone that starts cutting out, the presenter who swaps laptops between sessions, the question from the floor that needs a handheld carried over. Afterwards everything comes out, usually while the venue is already resetting the space for whatever comes next.
+If the room is used for a meal first, set up for the way it will look during the speeches. Tables that disappear after dessert change where people sit.
 
-That's how we work: every booking includes delivery, setup, testing, a technician on site for the whole event, and strike afterwards. For events up to about 100 people around the Portland metro. There's no pick-up or drop-off-only option, and availability depends on the calendar, so early dates get more room to plan.
+## On the day: the test
+
+Use the real laptop, the real file and the real presenter.
+
+1. Open the slide with the smallest text and read it from the last row.
+2. Play ten seconds of every video, with sound.
+3. Have each speaker say two sentences into the microphone they'll use.
+4. Click forward and back with the clicker from where the speaker will stand.
+5. If there's a video call, have someone outside the room join it and tell you what they hear.
+
+## During the event
+
+Someone should have nothing else to do except look after the sound and picture. On our bookings that's the technician, who is there from setup until everything is packed.
+
+We handle the delivery, setup, test and removal for events of up to about 100 people around Portland. If you're at the four-week mark, or closer, [send us the room and date](/#contact) and we'll take over from item three.
 
 ## FAQ
 
-**How long does an AV setup take?**
-It depends on the room and the access more than the equipment: a simple room with parking at the door is quick, a stadium suite through a security checkpoint is not. The binding constraint is usually when the venue makes the room available, which is worth confirming early.
+**How long does it take to set up AV for an event?**
+It depends on the equipment and how hard the room is to reach. Ask the venue for access at least two hours before guests arrive.
 
-**What has to be decided before the event week?**
-Headcount, room depth, daylight, and whether anyone is remote — those set the equipment. Then the run of show, because microphone count follows who speaks rather than how many attend.
+**What should be tested before guests come in?**
+The slides from the last row, the sound of every video, each microphone with the person who will use it, and the video call if there is one.
 
-**Why test with the presenter's own laptop?**
-Because that's where setups fail: a USB-C-only machine, an unexpected resolution, or a deck stored on a drive that needs a login. A test pattern proves the projector works, not that your presentation will.
+**Who should attend the test?**
+Every presenter who brings their own laptop, and at least one other person to sit at the back.
 
-**Do we need someone in the room during the event?**
-Yes, and that's included in every booking. Microphones need swapping, presenters change, audience questions need a handheld — the setup isn't a one-time act.
+**Can AV be set up while guests are in the room?**
+It's possible but awkward: there are cables on the floor and no quiet moment for a sound test. Plan it before they arrive.
 
-**What if the room is being used for dinner before the presentation?**
-Then the build has to plan around the layout that will exist later, not the one in the room at load-in. It's workable, but it has to be known in advance.
+**What if the program changes at the last minute?**
+Tell the technician straight away. An extra speaker is easy to manage if there's a spare microphone and a minute of warning.
 
-**Can we use the venue's equipment and only add what's missing?**
-Often, yes — if the venue permits outside AV and its equipment genuinely suits the audience size. Supplementing is normal; the article on [venue AV](/blog/conference-center-audio-visual-equipment) covers what to verify first.
+## If you only do three things
 
-## The Takeaway
-
-The setup that goes smoothly is the one where nothing was left to the day: the room was understood weeks out, the program decided the microphones, the venue's access rules shaped the timeline, and the chain was tested with the real deck before anyone sat down. Everything after that is just running the room.
+Look at the room at the right hour, count the people who will speak, and get the presenter to come early. Those cover most of what can go wrong.

@@ -17,76 +17,78 @@ ogImage: "/blog/images/guide-to-evaluating-av-equipment/cover.jpg"
 draft: false
 ---
 
-# A Practical Guide to Evaluating AV Equipment Before Your Event
+# Can You Use the AV Equipment You Already Have? A 30-Minute Test
 
 ![Event planner reviewing AV equipment setup in a Portland conference room](/blog/images/guide-to-evaluating-av-equipment/cover.jpg)
 
-> Learn how to evaluate AV equipment before your event: what specs matter, what to test, and how to avoid costly surprises on the day of your presentation.
+> How to evaluate AV equipment you own or can borrow before an event: test the projector, speakers and microphones, then decide what to keep.
 
-You've confirmed the venue, locked in the agenda, and sent out invitations. Then someone asks: what's the AV situation? For corporate event planners and conference coordinators in Portland, that question can open a rabbit hole fast. Do you use the venue's built-in system? Rent your own? How do you even know if the equipment is adequate for your room size, audience, and content? Evaluating AV equipment isn't complicated once you know what to look for — but most planners only learn the hard way, after a presentation falls apart or a speaker goes unheard in the back row. This guide walks through exactly what to assess, in the order it matters, so you can make a confident call before the day of your event.
+There's a projector in the office cupboard. A colleague has speakers. The church has two microphones, and one of them works. Before you rent anything, find out whether some of it will do.
 
-## What "Good AV" Actually Means for Your Specific Event
+Set aside half an hour in the room where the event will take place, and take one other person with you.
 
-The phrase "good AV equipment" is meaningless without context. A wireless lapel mic that performs flawlessly in a 40-person boardroom becomes inadequate the moment you move to a 300-seat ballroom. A 3,500-lumen projector that looks sharp in a dim breakout room washes out completely under the fluorescent lights of a hotel pre-function space.
+## The projector: ten minutes
 
-Before evaluating any piece of equipment, define your event's actual requirements:
+Turn it on with the room lights as they'll be on the day.
 
-- **Room size and layout** — square footage, ceiling height, fixed seating versus open floor
-- **Ambient light conditions** — windows, ceiling lighting, time of day
-- **Audience size** — how many people need to hear and see clearly
-- **Content type** — slides, video playback, live streaming, panel discussion, keynote
-- **Speaker count and format** — one presenter, multiple panelists, Q&A with roaming mics
+- **Brightness.** Open a slide with a white background and dark text. If the white looks grey, the room is too bright or the projector too weak.
+- **Sharpness.** Look at the smallest text from the last row. Adjust the focus before you judge it.
+- **Color.** A yellow or dim picture often means an old lamp. The menu usually shows the lamp hours.
+- **Connection.** Plug in the laptop that will actually be used.
+- **Noise.** Some projectors have loud fans. If it stands among the chairs, sit beside it for a minute.
 
-These parameters determine the minimum spec thresholds for every piece of gear you evaluate. Without them, you're comparing equipment in a vacuum.
+*Fails if:* you can't read the text from the back. More tweaking rarely fixes that.
 
-## The Four Areas That Cause the Most Problems
+## The speakers: ten minutes
 
-### Projection and Display
+- Connect a microphone. Many home and Bluetooth speakers have no input for one.
+- Have your companion speak while you walk to the back. Listen for words, not loudness.
+- Turn it up until it distorts, then go back a little. If that isn't loud enough in an empty room, it won't be in a full one.
 
-Lumen output is the number most planners underestimate. For a controlled, low-light environment, 3,500–5,000 lumens is workable. For a room with natural light or overhead fluorescents you can't fully dim, you need 6,000 lumens or more. Check the throw distance against the screen size — a projector placed too close to a large screen produces a dim, soft image even at high lumen ratings.
+*Fails if:* you lose words, or the sound breaks up before it reaches the last row.
 
-Also confirm the projector's native resolution matches your presenter's laptop output. A mismatch between 1080p content and an XGA projector means degraded text sharpness — a real problem for slides with data tables or fine print.
+## The microphones: ten minutes
 
-### Audio and Sound Coverage
+- Put in new batteries before you test.
+- Walk to every spot where someone will speak, and listen for dropouts.
+- Switch on all of them at the same time. Two that work alone may interfere with each other.
+- Look at the label on older wireless sets. In the US, microphones that operate at 617 to 652 MHz or 663 to 698 MHz may no longer be used.
 
-The most common failure at corporate events isn't a broken mic — it's uneven sound coverage. A single speaker cluster aimed at the front half of the room leaves the back rows straining. Evaluate PA systems by asking: how many speakers, where are they positioned, and what's the maximum room depth they're rated for?
+*Fails if:* the sound cuts out, crackles or squeals where people will stand.
 
-For wireless microphones, verify the frequency band is licensed for use in Oregon and that the system supports the number of simultaneous channels you need. Two panelists sharing one mic is a presentation killer.
+## Then decide
 
-### Cable Management and Signal Path
+**Everything passed.** Use it. You need someone to run it, extra batteries and an hour for setup.
 
-This one gets skipped entirely until something fails. Before your event, trace every signal path: laptop to switcher, switcher to projector, audio console to speakers, confidence monitor feed. Identify where adapters are required — HDMI to DisplayPort, USB-C to VGA — and confirm those adapters are physically present, not just assumed. A missing $12 adapter has derailed more presentations than equipment failure.
+**The projector passed and the sound didn't.** This is a frequent result, since office equipment is bought for small rooms. Keep the projector and rent the rest.
 
-### Equipment Age and Maintenance State
+**Nothing passed, or you ran out of patience.** Rent the set and give yourself the day off.
 
-New-looking gear isn't the same as tested gear. Ask specifically: when was this equipment last serviced, and what's the failure protocol if something goes wrong during the event? Projector lamps degrade over time — a unit rated at 5,000 lumens at full lamp life may be delivering 3,200 after heavy use. Any reputable AV rental provider tests equipment before delivery and can confirm lamp hours remaining on projectors.
+There's one more test that has nothing to do with the equipment. Who will stand beside it for the whole event? If the answer is you, and you're also greeting guests and giving a speech, that may settle the question.
 
-## What to Ask When Renting AV Equipment in Portland
+## Mixing yours with ours
 
-If you're renting from a local AV company rather than relying on a venue's in-house system, the evaluation conversation shifts. You're not just assessing specs — you're assessing the rental process itself.
+We can work with equipment that passed and bring what didn't: microphones, a PA, a screen, a camera for remote guests. A technician comes with it, sets everything up and stays. [Tell us what you have](/#contact), with model names if you can find them, and we'll say what we'd keep.
 
-Ask whether the equipment will be tested before delivery, not just pulled from a shelf. Confirm that delivery timing accounts for your venue load-in window, not just your event start time. If your conference runs a full day, ask whether a technician is available on-site or on-call if something needs adjustment mid-event.
-
-For larger setups — full PA systems, multi-projector configurations, wireless mic arrays — request a channel-by-channel rundown of what's included and what requires additional rental. Gaps between what you assume is included and what's actually in the quote create expensive last-minute additions.
-
----
+We serve the Portland area, for events of up to about 100 people.
 
 ## FAQ
 
-**How do I know if a venue's in-house AV system is adequate, or if I should rent my own?**
-Ask the venue for the projector model number and lamp hours, the PA system brand and speaker placement diagram, and whether their AV technician is on-site during your event or on-call. If they can't answer those questions specifically, that's informative. Many hotel ballroom systems are dated, undersized for large configurations, or designed for a single static layout that doesn't match your room setup.
+**How do I know if my projector is bright enough?**
+Test it in the real room at the real hour. If white slides look white and small text can be read from the last row, it's bright enough.
 
-**What's the most important spec to check on a wireless microphone system?**
-Channel count and frequency licensing. In Oregon, certain UHF frequency bands are shared with broadcast or wireless carriers — a system operating on an unlicensed or congested band will drop out unpredictably. For any event with more than one wireless mic in use simultaneously, confirm the system supports independent channels without interference between them.
+**Can I use a home stereo for a speech?**
+Usually not. Most have no microphone input, and they are made for a living room.
 
-**Is it worth renting separate AV equipment if the venue already has a projector and speakers?**
-Depends on the event. For a 30-person internal meeting, the venue system is often fine. For a 150-person conference with video playback, a live panel, and breakout sessions, the venue system almost certainly won't cover all your needs cleanly. The cost of a rental upgrade is almost always less than the reputational cost of a presentation that didn't land.
+**How old is too old for a projector?**
+Age matters less than the picture. Check the lamp hours, the connections and whether text is sharp.
 
-**What's a realistic timeline for evaluating and reserving AV equipment in the Portland metro?**
-Book as soon as the date is fixed. Two to three weeks ahead gives comfortable time to confirm the equipment list and arrange setup around your venue's load-in window; anything that needs a site visit or an unusual configuration wants longer. Availability depends on the schedule rather than a fixed turnaround, so an early date is worth more than a finished specification — the details can be adjusted later.
+**Can I combine my equipment with rented equipment?**
+Yes, if the connections match. Send photos of the sockets on the back.
 
----
+**What should I test first if I only have ten minutes?**
+The sound. Guests cope with an average picture better than with words they can't hear.
 
-## Get the Right Setup Confirmed Before Your Event
+## Test early
 
-If you've worked through this guide and still have open questions about your specific room, content, or audience size, describe your event to the EventGear PDX team. We'll review your requirements and recommend a tested, delivery-ready setup for your Portland-area venue — no guesswork on the day.
+Do it two or three weeks before the event. A test the night before can only tell you that you have a problem.
