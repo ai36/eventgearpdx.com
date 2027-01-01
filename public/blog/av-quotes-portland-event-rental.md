@@ -9,8 +9,8 @@ categories: ["event-planning", "services"]
 images:
   cover:
     src: "/blog/images/av-quotes-portland-event-rental/cover.jpg"
-    alt: "Event planner reviewing AV rental quote documents at a desk with a laptop"
-    width: 1600
+    alt: "Open notebook with a pen next to a laptop on a white desk"
+    width: 1200
     height: 900
 
 ogImage: "/blog/images/av-quotes-portland-event-rental/cover.jpg"
@@ -19,7 +19,7 @@ draft: false
 
 # How to Request an AV Quote in Portland (Copy-and-Paste Template)
 
-![Event planner reviewing AV rental quote documents at a desk with a laptop](/blog/images/av-quotes-portland-event-rental/cover.jpg)
+![Open notebook with a pen next to a laptop on a white desk](/blog/images/av-quotes-portland-event-rental/cover.jpg)
 
 > What to put in an AV quote request, a template you can copy, and how to compare two quotes for the same event when the totals don't match.
 

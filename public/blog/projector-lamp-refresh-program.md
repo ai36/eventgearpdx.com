@@ -9,8 +9,8 @@ categories: ["news", "equipment"]
 images:
   cover:
     src: "/blog/images/projector-lamp-refresh-program/cover.jpg"
-    alt: "Projector maintenance"
-    width: 1600
+    alt: "Close-up of a projector lens with the lamp on"
+    width: 1200
     height: 900
   gallery:
     - src: "/blog/images/projector-lamp-refresh-program/projector-service.jpg"
@@ -28,7 +28,7 @@ draft: false
 
 # EventGear completes annual projector lamp refresh
 
-![Projector maintenance](/blog/images/projector-lamp-refresh-program/cover.jpg)
+![Close-up of a projector lens with the lamp on](/blog/images/projector-lamp-refresh-program/cover.jpg)
 
 > We've checked our projectors before the winter season and replaced lamps that were near the end of their life. Here's why it matters.
 

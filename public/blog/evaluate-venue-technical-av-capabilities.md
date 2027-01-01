@@ -10,8 +10,8 @@ categories: ["event-planning", "tips"]
 images:
   cover:
     src: "/blog/images/evaluate-venue-technical-av-capabilities/cover.jpg"
-    alt: "Empty theater with rows of seats and stage - EventGear PDX"
-    width: 1600
+    alt: "Empty community hall with two blocks of folding chairs"
+    width: 1200
     height: 900
 
 ogImage: "/blog/images/evaluate-venue-technical-av-capabilities/cover.jpg"
@@ -20,7 +20,7 @@ draft: false
 
 # Venue AV Checklist: What to Test Before You Sign the Contract
 
-![Empty theater with rows of seats and stage - EventGear PDX](/blog/images/evaluate-venue-technical-av-capabilities/cover.jpg)
+![Empty community hall with two blocks of folding chairs](/blog/images/evaluate-venue-technical-av-capabilities/cover.jpg)
 
 > A venue walkthrough checklist for event organizers: power, sound, screen, internet and AV fees, with quick tests you can do without a technician.
 

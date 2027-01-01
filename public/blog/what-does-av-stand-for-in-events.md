@@ -9,8 +9,8 @@ categories: ["event-planning", "equipment"]
 images:
   cover:
     src: "/blog/images/what-does-av-stand-for-in-events/cover.jpg"
-    alt: "Event planner reviewing AV setup with projector screen and speaker system in a Portland conference room"
-    width: 1600
+    alt: "Microphone on a stand in front of blurred event guests"
+    width: 1200
     height: 900
 
 ogImage: "/blog/images/what-does-av-stand-for-in-events/cover.jpg"
@@ -19,7 +19,7 @@ draft: false
 
 # What Does AV Stand For? AV Rooms, AV Needs and AV Inputs Explained
 
-![Event planner reviewing AV setup with projector screen and speaker system in a Portland conference room](/blog/images/what-does-av-stand-for-in-events/cover.jpg)
+![Microphone on a stand in front of blurred event guests](/blog/images/what-does-av-stand-for-in-events/cover.jpg)
 
 > AV stands for audiovisual: sound and picture. What the letters mean in "AV room," "AV needs," "AV technician" and on the back of a projector.
 

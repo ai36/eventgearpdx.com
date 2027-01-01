@@ -9,8 +9,8 @@ categories: ["news", "industry"]
 images:
   cover:
     src: "/blog/images/winter-meeting-trends-pnw/cover.jpg"
-    alt: "Winter meetings"
-    width: 1600
+    alt: "Presenter pointing at charts on a large display during an office meeting"
+    width: 1200
     height: 900
   gallery:
     - src: "/blog/images/winter-meeting-trends-pnw/meeting-room-setup.jpg"
@@ -28,7 +28,7 @@ draft: false
 
 # Winter meeting trends we are seeing in the Pacific Northwest
 
-![Winter meetings](/blog/images/winter-meeting-trends-pnw/cover.jpg)
+![Presenter pointing at charts on a large display during an office meeting](/blog/images/winter-meeting-trends-pnw/cover.jpg)
 
 > What companies in Portland and Southwest Washington are asking for in early 2026: simpler rooms, larger screens and compact sound.
 

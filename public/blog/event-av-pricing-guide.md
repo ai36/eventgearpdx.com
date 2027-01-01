@@ -10,8 +10,8 @@ categories: ["services", "event-planning"]
 images:
   cover:
     src: "/blog/images/event-av-pricing-guide/cover.jpg"
-    alt: "black flat screen tv turned on on white table - EventGear PDX"
-    width: 1600
+    alt: "Speaker presenting to a group in a brick-walled event space"
+    width: 1200
     height: 900
 
 ogImage: "/blog/images/event-av-pricing-guide/cover.jpg"
@@ -20,7 +20,7 @@ draft: false
 
 # Event AV Pricing: What 6 Common Events Cost to Equip
 
-![black flat screen tv turned on on white table - EventGear PDX](/blog/images/event-av-pricing-guide/cover.jpg)
+![Speaker presenting to a group in a brick-walled event space](/blog/images/event-av-pricing-guide/cover.jpg)
 
 > Event AV pricing worked through for six real-life occasions, from an office training to a backyard wedding, with our package prices and what adds to them.
 

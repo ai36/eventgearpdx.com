@@ -9,8 +9,8 @@ categories: ["event-planning", "equipment"]
 images:
   cover:
     src: "/blog/images/av-equipment-rental-for-events/cover.jpg"
-    alt: "Event setup with projector screen and PA speakers in a Portland conference room"
-    width: 1600
+    alt: "Small seminar with a speaker at a lectern and slides on a projector screen"
+    width: 1200
     height: 900
 
 ogImage: "/blog/images/av-equipment-rental-for-events/cover.jpg"
@@ -19,7 +19,7 @@ draft: false
 
 # AV Equipment Rental for Events in Spaces That Have None
 
-![Event setup with projector screen and PA speakers in a Portland conference room](/blog/images/av-equipment-rental-for-events/cover.jpg)
+![Small seminar with a speaker at a lectern and slides on a projector screen](/blog/images/av-equipment-rental-for-events/cover.jpg)
 
 > AV equipment rental for one-off events of up to 100 people around Portland: who we work with, what you get, and when another company would suit you better.
 

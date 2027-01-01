@@ -10,8 +10,8 @@ categories: ["event-planning", "corporate"]
 images:
   cover:
     src: "/blog/images/av-for-venues-not-built-for-presentations/cover.jpg"
-    alt: "A woman in a suit reviewing charts on a bed in a hotel room - EventGear PDX"
-    width: 1600
+    alt: "Restaurant dining room with set tables and pendant lights"
+    width: 1200
     height: 900
 
 ogImage: "/blog/images/av-for-venues-not-built-for-presentations/cover.jpg"
@@ -20,7 +20,7 @@ draft: false
 
 # Presenting in a Restaurant, Winery, Hotel Room or Stadium Suite
 
-![A woman in a suit reviewing charts on a bed in a hotel room - EventGear PDX](/blog/images/av-for-venues-not-built-for-presentations/cover.jpg)
+![Restaurant dining room with set tables and pendant lights](/blog/images/av-for-venues-not-built-for-presentations/cover.jpg)
 
 > How to run a presentation in a private dining room, winery, airport hotel or stadium suite: where the screen goes, what the sound does, what to ask.
 

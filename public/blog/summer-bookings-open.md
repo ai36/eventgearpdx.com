@@ -9,8 +9,8 @@ categories: ["news", "seasonal"]
 images:
   cover:
     src: "/blog/images/summer-bookings-open/cover.jpg"
-    alt: "Summer events"
-    width: 1600
+    alt: "Two people watching an outdoor projector screen in a backyard at dusk"
+    width: 1200
     height: 900
   gallery:
     - src: "/blog/images/summer-bookings-open/01.jpg"
@@ -28,7 +28,7 @@ draft: false
 
 # Summer event bookings are now open across the Portland metro area
 
-![Summer events](/blog/images/summer-bookings-open/cover.jpg)
+![Two people watching an outdoor projector screen in a backyard at dusk](/blog/images/summer-bookings-open/cover.jpg)
 
 > Summer bookings are open for company events, presentations and gatherings in Portland and Vancouver, WA. What to plan for outdoors.
 
