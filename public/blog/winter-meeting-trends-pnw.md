@@ -30,8 +30,16 @@ draft: false
 
 ![Winter meetings](/blog/images/winter-meeting-trends-pnw/cover.jpg)
 
-> During the first weeks of 2026, EventGear has observed several clear patterns in how organizations across Portland and Southwest Washington are planning winter meetings. Clients are favoring streamlined room layouts with larger confidence screens and simplified presenter workflows
+> What companies in Portland and Southwest Washington are asking for in early 2026: simpler rooms, larger screens and compact sound.
 
-There is also steady demand for compact audio systems that can be deployed quickly in flexible meeting spaces. Many planners are optimizing for shorter setup windows and minimal room disruption, especially in active corporate offices.
+These are impressions from our own requests in the first weeks of the year, not a survey.
 
-These trends highlight the continued shift toward efficient, presentation focused environments. EventGear is aligning inventory and staffing to support this direction while maintaining the production quality our clients expect.
+**Simpler layouts.** People want fewer things in the room and an easy path for the presenter.
+
+**Larger screens.** Slides have to be readable from the last row, and a television often isn't big enough.
+
+**Compact sound.** Small speakers and a microphone or two, which fit into an office that's in use the same day.
+
+**Less disruption.** Many meetings take place at work, so setup has to happen around people at their desks. Early morning is usually the best time.
+
+If that sounds like your next meeting, our Basic package covers up to four hours with a projector, a screen and a technician. [Compare it with the others](/#pricing).

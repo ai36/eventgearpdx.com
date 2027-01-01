@@ -30,8 +30,14 @@ draft: false
 
 ![Spring events preparation](/blog/images/spring-event-season-prep/cover.jpg)
 
-> As we move toward the busy spring calendar, the EventGear team is seeing increased demand from corporate planners and local venues across Portland, Oregon and Vancouver, Washington. Many organizations are already locking in dates for conferences, trainings, and community gatherings
+> Planning a spring meeting, training or community event in Portland or Vancouver, WA? What to decide now, and what can wait.
 
-Our warehouse has been fully stocked with refreshed inventory, including high brightness projectors, wireless microphone systems, and large format displays. We have also expanded our delivery scheduling to better support multi day events throughout the metro area.
+Dates for spring trainings, company meetings and community gatherings are already coming in. Our projectors, screens, speakers and wireless microphones are ready for them.
 
-If you are planning a spring meeting or product launch, now is the right time to reserve equipment. Early booking helps ensure availability and gives our technicians time to tailor the setup to your venue. EventGear remains committed to reliable service, on time delivery, and professional onsite support for every client we serve.
+**Decide now:** the date, the place and the approximate number of guests. That's enough to check whether we're available.
+
+**Decide later:** the exact program, the number of microphones and the seating. We can work these out together once the room is booked.
+
+If part of the event is outdoors, plan for both rain and sun. Rain needs a roof over the equipment, and a screen in daylight needs shade.
+
+We work with events of up to about 100 people. [Send us your spring date](/#contact).

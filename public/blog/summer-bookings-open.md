@@ -30,8 +30,15 @@ draft: false
 
 ![Summer events](/blog/images/summer-bookings-open/cover.jpg)
 
-> With warmer months approaching, EventGear is officially opening priority booking for summer events throughout Portland, Oregon and nearby Vancouver, Washington. Presentations, company events, and association meetings are already appearing on the calendar
+> Summer bookings are open for company events, presentations and gatherings in Portland and Vancouver, WA. What to plan for outdoors.
 
-Our team has prepared weather aware AV packages that perform reliably in outdoor and mixed environments. From portable sound systems to high brightness displays, we help organizers maintain professional production quality even outside traditional venues.
+Summer is when events move to backyards, parks and patios. The equipment can move too, with a few conditions.
 
-Summer dates tend to fill quickly, especially for weekends and multi day programs. We encourage planners to reach out early so we can reserve the right equipment and coordinate logistics. EventGear looks forward to supporting another active season of events across the region.
+- **Power.** Find the nearest outlet and measure the distance to it.
+- **Light.** A projected picture is hard to see before sunset. For a daytime event, put the screen indoors or in deep shade.
+- **Weather.** Electronics need a roof or a tent, and a plan B if it rains.
+- **Neighbors.** Ask the venue or the city until what hour you can use speakers.
+
+Weekends usually go first, so write to us once you have a date. We bring the equipment, set it up, run it and take it away.
+
+[Ask about your summer date](/#contact).

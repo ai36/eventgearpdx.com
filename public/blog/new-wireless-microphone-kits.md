@@ -26,12 +26,16 @@ ogImage: "/blog/images/new-wireless-microphone-kits/cover.jpg"
 draft: false
 ---
 
-# EventGear adds new wireless microphone kits to the rental fleet
+# EventGear adds new wireless microphone kits
 
 ![Wireless microphones](/blog/images/new-wireless-microphone-kits/cover.jpg)
 
-> Clear audio remains one of the most critical elements of any successful presentation. In response to client feedback, EventGear has added a new line of professional wireless microphone kits to our rental inventory in Portland and Vancouver
+> New wireless microphone kits are available for events in Portland and Vancouver, WA, with a more stable signal and longer battery life.
 
-The updated systems offer improved signal stability, longer battery life, and simplified frequency coordination for busy RF environments. They are well suited for corporate meetings, hotel ballrooms, and hybrid events where reliability is essential.
+Compared with our earlier sets, the new ones hold their signal better, run longer on a charge and are easier to set up where many wireless devices are in use, such as hotels and office buildings.
 
-Our technicians have already deployed the new kits at several recent conferences in the Portland metro area with excellent results. Clients reported cleaner sound and easier presenter transitions. The new microphone packages are now available for all upcoming bookings, and our team is ready to recommend the best configuration for your event.
+They suit company meetings, panels and events with remote guests, where a dropout would be heard by everyone.
+
+You don't need to know which type to ask for. Tell us who will speak and whether the audience will ask questions. If you'd like to choose yourself, read our [comparison of handheld, lavalier and headset microphones](/blog/wireless-microphone-rental-conferences).
+
+One wireless microphone is included in the Standard package, and more can be added. [Compare the packages](/#pricing).

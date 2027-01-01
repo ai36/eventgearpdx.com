@@ -30,8 +30,16 @@ draft: false
 
 ![Hybrid event support](/blog/images/support-for-hybrid-events/cover.jpg)
 
-> Hybrid meetings continue to be a priority for many organizations in the Portland and Vancouver business community. Over the past month, EventGear has supported an increasing number of events that combine in room audiences with remote participants
+> More Portland and Vancouver companies are asking for events with guests both in the room and online. What a hybrid setup needs to work.
 
-To meet this demand, we have refined our standard hybrid packages, integrating reliable switching, confidence monitors, and optimized audio routing. Our goal is to help presenters communicate clearly with both live and virtual attendees without adding complexity for event planners.
+In a hybrid meeting, the people online are easily forgotten. They hear the speaker but not the question from the third row, and they see a slide but not who is talking.
 
-Clients across technology, healthcare, and education sectors are using these solutions for quarterly meetings and regional briefings. As hybrid formats evolve, EventGear will continue investing in practical, scalable setups that keep events running smoothly from load in to final wrap.
+Three things fix most of it:
+
+- Everyone who speaks uses a microphone, including the audience.
+- The sound goes from the microphones into the call directly, not through a laptop on a table.
+- One person watches the call and speaks up for those who join remotely.
+
+We bring the microphones, speakers, screen and camera, and a technician who runs them during the event. Streaming is quoted separately, since it depends on the room and its internet connection.
+
+[See what we provide](/#services).

@@ -107,7 +107,9 @@
 - Результат: владелец запросил индексирование каждого адреса через «Проверку URL»;
   квота примерно 10–12 адресов в сутки. Запрашивать только после выпуска новой версии
   в production, иначе Google увидит старый текст.
-- Можно запрашивать, новые версии на сайте с 31.12.2026 (9):
+- Новые версии всех 31 статьи на сайте (проверено 31.12.2026), можно запрашивать сверху вниз,
+  примерно по 10 в день.
+- Первая очередь (9):
   - [ ] https://eventgearpdx.com/blog/av-cost-for-a-conference
   - [ ] https://eventgearpdx.com/blog/event-av-pricing-guide
   - [ ] https://eventgearpdx.com/blog/what-is-av-equipment-explained
@@ -117,7 +119,7 @@
   - [ ] https://eventgearpdx.com/blog/av-meaning-explained
   - [ ] https://eventgearpdx.com/blog/av-dictionary-event-terms-glossary
   - [ ] https://eventgearpdx.com/blog/what-is-av-experience
-- После слияния партии 1 в `main`, коммит `0764630` (8):
+- Партия 1 (8):
   - [ ] https://eventgearpdx.com/blog/projector-rental-portland
   - [ ] https://eventgearpdx.com/blog/av-equipment-rental-for-events
   - [ ] https://eventgearpdx.com/blog/av-quotes-portland-event-rental
@@ -126,7 +128,7 @@
   - [ ] https://eventgearpdx.com/blog/av-setup-portland-event-rental
   - [ ] https://eventgearpdx.com/blog/conference-av-rental-portland
   - [ ] https://eventgearpdx.com/blog/corporate-event-equipment-rental-oregon-city
-- После слияния партии 2 в `main`, коммит `d88616d` (7):
+- Партия 2 (7):
   - [ ] https://eventgearpdx.com/blog/what-are-av-costs-event-rental
   - [ ] https://eventgearpdx.com/blog/av-setup-for-events
   - [ ] https://eventgearpdx.com/blog/av-set-up-meaning
@@ -134,7 +136,7 @@
   - [ ] https://eventgearpdx.com/blog/av-for-venues-not-built-for-presentations
   - [ ] https://eventgearpdx.com/blog/turn-any-room-into-meeting-room-for-a-day
   - [ ] https://eventgearpdx.com/blog/how-to-estimate-av-equipment-needs-corporate-events
-- После слияния партии 3 в `main` (7):
+- Партия 3 (7):
   - [ ] https://eventgearpdx.com/blog/commercial-av-installation-near-me
   - [ ] https://eventgearpdx.com/blog/guide-to-evaluating-av-equipment
   - [ ] https://eventgearpdx.com/blog/professional-av-setup-for-galas
@@ -146,89 +148,6 @@
 - Связанные задачи: BL-001, BL-011.
 
 ## Потом
-
-### BL-011 — Переработать статьи блога и добавить по одной контекстной ссылке на услуги
-
-- Приоритет: Позже.
-- Состояние: в работе по партиям; готово 31 из 41 (31.12.2026).
-  - Готово в BL-014 и BL-018 (9):
-    - [x] `av-cost-for-a-conference`
-    - [x] `event-av-pricing-guide`
-    - [x] `av-meaning-explained`
-    - [x] `what-is-av-equipment-explained`
-    - [x] `what-is-av-experience`
-    - [x] `av-dictionary-event-terms-glossary`
-    - [x] `custom-event-av-setups`
-    - [x] `evaluate-venue-technical-av-capabilities`
-    - [x] `projection-setup-equipment-guide`
-  - Партия 1, сервисные статьи о Портленде (8), готова, в `dev`:
-    - [x] `projector-rental-portland`
-    - [x] `av-equipment-rental-for-events`
-    - [x] `av-quotes-portland-event-rental`
-    - [x] `presentation-rental-portland`
-    - [x] `event-gear-rental-portland`
-    - [x] `av-setup-portland-event-rental`
-    - [x] `conference-av-rental-portland`
-    - [x] `corporate-event-equipment-rental-oregon-city`
-  - Партия 2, гайды по подготовке (7), готова, в `dev`:
-    - [x] `av-setup-for-events`
-    - [x] `av-set-up-meaning`
-    - [x] `conference-center-audio-visual-equipment`
-    - [x] `av-for-venues-not-built-for-presentations`
-    - [x] `turn-any-room-into-meeting-room-for-a-day`
-    - [x] `how-to-estimate-av-equipment-needs-corporate-events`
-    - [x] `what-are-av-costs-event-rental`
-  - Партия 3, остальные гайды (7), готова:
-    - [x] `commercial-av-installation-near-me`
-    - [x] `guide-to-evaluating-av-equipment`
-    - [x] `professional-av-setup-for-galas`
-    - [x] `projection-equipment-presenting-guidelines`
-    - [x] `questions-to-ask-av-company-before-event`
-    - [x] `what-does-av-stand-for-in-events`
-    - [x] `wireless-microphone-rental-conferences`
-  - Партия 4, новости (10): не переписывать целиком, добавить ссылку и проверить обещания:
-    - [ ] `december-onsite-support-highlights`
-    - [ ] `expanded-delivery-coverage`
-    - [ ] `holiday-event-rush-preparation`
-    - [ ] `new-wireless-microphone-kits`
-    - [ ] `new-year-inventory-audit`
-    - [ ] `projector-lamp-refresh-program`
-    - [ ] `spring-event-season-prep`
-    - [ ] `summer-bookings-open`
-    - [ ] `support-for-hybrid-events`
-    - [ ] `winter-meeting-trends-pnw`
-- Проблема: по оценке владельца статьи блога выглядят как шаблонный нейросетевой
-  текст; каждая статья должна содержать осмысленный переход к покупке услуг.
-- Результат: все статьи блога отредактированы для ясности, конкретности и пользы
-  целевому клиенту. В основном тексте каждой статьи есть ровно одна внутренняя
-  ссылка на подходящий по смыслу раздел сайта, ведущий к продаже услуг.
-- Редакторский ориентир: [Wikipedia: Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing).
-  Учитывать применимые к коммерческому блогу признаки: пустые обобщения,
-  поверхностные объяснения, преувеличения, неподтверждённые утверждения,
-  шаблонные противопоставления, повторяющиеся структуры и неестественную лексику.
-  Использовать материал как ориентир редакторской проверки, а не как доказательство
-  происхождения текста или требование пройти AI-детектор.
-- Готово, когда:
-  - Составлен полный список статей и для каждой отмечено завершение редакторской
-    проверки. Статьи сохраняют свою тему и отвечают на конкретные вопросы клиента.
-  - Убраны шаблонные вступления и выводы, повторы и общие фразы без полезного
-    содержания; добавлена конкретика там, где она подтверждена. Не выдуманы
-    опыт компании, отзывы, кейсы, характеристики оборудования или обещания услуг.
-  - В каждой статье ровно одна контекстная коммерческая ссылка, например
-    `/#services`, `/#pricing` или `/#contact`: цель выбрана по теме статьи,
-    анкор описывает переход, ссылка естественно встроена в текст. Ссылки
-    из общего header и футера, ссылки изображений и технические метаданные
-    не засчитываются в это требование.
-  - Проверены количество таких ссылок в каждой статье, существование целевого
-    раздела и переход из блога к нему. Нет дополнительных дублирующих
-    коммерческих ссылок в теле той же статьи.
-  - Сохранены URL статей и корректность front matter; проверены отображение
-    текста, заголовков, списков и ссылок на страницах блога.
-- Перед переносом в «Следом»: составить список статей и разделить переработку
-  на небольшие партии с отдельными задачами и проверкой каждой статьи.
-- Ограничения: соблюдать `_agents/domain-expertise.md`, учитывать завершённую
-  переработку из `docs/content-restructure-plan.md`.
-- Связанная задача: BL-002 — проверка пробелов в контенте для целевых клиентов.
 
 ### BL-005 — Заменить некачественные нейросетевые картинки фотографиями с фотостоков
 
@@ -280,6 +199,12 @@
 новая разметка на сайте подтверждена. До выпуска проверены линтером,
 production-сборкой и в headless Chrome на ширинах 320, 375, 639, 640, 767, 768 и 1024 px.
 
+- **BL-011 — Переработка статей блога и ссылки на услуги** (31.12.2026). Отредактированы
+  все 41 статья: 31 гайд переписан с отдельной темой для каждого, 10 новостей очищены
+  от неподтверждённых обещаний, оставшиеся факты подтвердил владелец. В каждой статье
+  ровно одна ссылка на `/#services`, `/#pricing` или `/#contact` (проверено скриптом).
+  Адреса и front matter прежние, линтер и сборка прошли, страницы открываются.
+  Партии 1–3 влиты в `main`, новости — в `dev`. Переиндексация — BL-021.
 - **BL-020 — deploy-agent затирал правки в статьях** (31.12.2026). Агент копировал
   поверх `main` все файлы из `shared/blog`; 24.09.2026 он вернул старые версии шести
   статей, переработанных 23.09. Теперь он добавляет только файлы, которых в `main`

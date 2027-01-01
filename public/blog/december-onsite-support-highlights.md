@@ -30,8 +30,10 @@ draft: false
 
 ![Onsite support](/blog/images/december-onsite-support-highlights/cover.jpg)
 
-> December has brought a noticeable increase in requests for full onsite technical support throughout the Portland metro area. Many organizations are prioritizing live technician presence to ensure smooth execution of year end meetings and executive presentations
+> December brought more requests for AV with a technician on site around Portland, mostly for year-end meetings and company presentations.
 
-EventGear field teams have supported a wide range of venues, from downtown conference centers to corporate campuses in Vancouver, Washington. Recent deployments focused on fast presenter transitions, real time audio management, and coordinated show cues.
+Our technicians have been working in Portland and across the river in Vancouver, Washington. Most of the work has been the same: changing from one presenter to the next, keeping the sound level steady and starting videos on time.
 
-The trend reflects a broader shift toward higher production expectations, even for internal meetings. EventGear will continue expanding technician availability to match client needs as we move into the new year.
+Year-end meetings tend to have several speakers, each with their own laptop. If yours does, collect the slides the day before and put them on one computer. It removes most of the pauses.
+
+A technician is included in every booking, whatever its size. They set up, test with your presenters and stay until the end. [See what each package includes](/#pricing).
