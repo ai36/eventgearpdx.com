@@ -30,8 +30,12 @@ draft: false
 
 ![Delivery service](/blog/images/expanded-delivery-coverage/cover.jpg)
 
-> To better support growing client demand, EventGear has expanded its delivery and pickup coverage throughout the greater Portland metropolitan area and Southwest Washington. The update allows for more flexible scheduling and faster response times for last minute requests
+> EventGear now delivers AV equipment across the greater Portland area and Southwest Washington, with setup, pickup and a technician included.
 
-Our logistics team has added new routing capacity and refined staging procedures to keep equipment moving efficiently between venues. This improvement is especially valuable for clients managing multi location programs or tight setup windows.
+We deliver to Portland, Beaverton, Hillsboro, Tigard, Lake Oswego, Gresham and Vancouver, Washington. If your event is elsewhere within about 50 miles, ask us.
 
-Reliable delivery remains a core part of the EventGear experience. Whether supporting a downtown Portland conference or a corporate meeting in Vancouver, Washington, our team is focused on keeping every event on schedule and fully equipped.
+Delivery and pickup are part of every package. So are setup and a technician who stays for the event, so nobody on your team has to carry a screen or return a van.
+
+When you write, mention anything that affects unloading: stairs, a freight elevator, limited parking, or a time before which the building is closed. We'll agree the arrival time with you in advance and keep to it.
+
+[Send us the address and date](/#contact) to check whether we can be there.

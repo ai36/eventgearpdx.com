@@ -26,12 +26,20 @@ ogImage: "/blog/images/holiday-event-rush-preparation/cover.jpg"
 draft: false
 ---
 
-# Preparing for the year end event rush
+# Preparing for the year-end event rush
 
 ![Holiday event preparation](/blog/images/holiday-event-rush-preparation/cover.jpg)
 
-> As the holiday season approaches, EventGear is entering one of the busiest periods of the year across Portland, Oregon and Vancouver, Washington. Corporate celebrations, nonprofit galas, and internal town halls are already filling the calendar for November and December
+> November and December are busy months for events in Portland and Vancouver, WA. What we've done to prepare, and what to settle early for yours.
 
-Our operations team has completed a full preventive maintenance cycle on core inventory to ensure consistent performance during peak demand. Additional staging space has also been activated to support faster turnaround between back to back events.
+Company parties, fundraising dinners and all-hands meetings are filling the calendar. Before the season we went through our main equipment and did the maintenance, so that it's ready for the busy weeks.
 
-Clients planning holiday programs are encouraged to confirm technical requirements early. Advance coordination allows our crew to recommend the right audio visual configuration and avoid last minute adjustments. EventGear is ready to support a smooth and professional finish to the 2025 event season.
+If you're planning a holiday event, three things are worth settling early:
+
+- **The date and hours,** including when we can get into the room.
+- **Who will speak,** and whether anyone does so from a table.
+- **Any video or photo slideshow,** because its sound has to go through the speakers.
+
+The guest list and the menu can change later without affecting the equipment much. Dates are harder, since availability depends on our schedule.
+
+[Tell us about your holiday event](/#contact), even if some details are still open.

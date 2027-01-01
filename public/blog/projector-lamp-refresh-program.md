@@ -30,8 +30,12 @@ draft: false
 
 ![Projector maintenance](/blog/images/projector-lamp-refresh-program/cover.jpg)
 
-> To maintain consistent image quality across our rental fleet, EventGear has completed the annual projector lamp refresh program ahead of the winter conference season. This initiative focuses on brightness stability and color accuracy for high impact presentations
+> We've checked our projectors before the winter season and replaced lamps that were near the end of their life. Here's why it matters.
 
-Each unit in our Portland and Vancouver inventory underwent runtime analysis and optical inspection. Lamps approaching performance thresholds were proactively replaced, and systems were recalibrated under controlled test conditions.
+Projector lamps fade gradually. Nobody notices from one event to the next, but after enough hours white slides begin to look grey and colors turn dull.
 
-For clients, this means more predictable screen brightness and fewer technical risks during critical presentations. Our technical services group will continue monitoring usage metrics throughout the season to ensure every deployed projector meets EventGear performance standards.
+This year's check covered the running hours and the optics of our projectors. Lamps close to their limit were replaced, and the picture was adjusted afterwards.
+
+A fresh lamp doesn't solve everything. Direct sunlight on the screen will still win, so tell us about windows when you book. Photos of the room taken at the hour of your event help most.
+
+Every package includes a projector, a screen and a technician who tests them with your slides. [See the packages](/#pricing).
